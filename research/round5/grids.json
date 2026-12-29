@@ -1,0 +1,70 @@
+{
+  "row_cost": {
+    "budget": 5,
+    "counts": {
+      "can_change": 670,
+      "certain": 668,
+      "groups": 670,
+      "strict_gain_over_cheapest": 132,
+      "strict_gain_over_entropy": 119,
+      "strict_gain_over_fixed": 72,
+      "strict_gain_over_myopic": 62,
+      "strict_gain_over_optimal": 0,
+      "strict_gain_over_stop": 662,
+      "worlds": 1932
+    },
+    "depths": {},
+    "example_grids": [
+      "0010100001111100",
+      "0110110100001110",
+      "1011011000001110",
+      "1101101100001110"
+    ],
+    "example_question": "r1c1",
+    "max_myopic_regret": "3/2",
+    "mean_cost_per_world": {
+      "cheapest": "848/483",
+      "entropy": "555/322",
+      "fixed": "513/322",
+      "myopic": "778/483",
+      "optimal": "1439/966",
+      "stop": "776/161"
+    }
+  },
+  "unit_cost": {
+    "budget": 3,
+    "counts": {
+      "can_change": 670,
+      "certain": 670,
+      "groups": 670,
+      "strict_gain_over_cheapest": 163,
+      "strict_gain_over_entropy": 167,
+      "strict_gain_over_fixed": 40,
+      "strict_gain_over_myopic": 26,
+      "strict_gain_over_optimal": 0,
+      "strict_gain_over_stop": 668,
+      "worlds": 1932
+    },
+    "depths": {
+      "1": 624,
+      "2": 44,
+      "3": 2
+    },
+    "example_grids": [
+      "0010110101111001",
+      "1011110100111101",
+      "1101001111010110",
+      "1101011110010110"
+    ],
+    "example_question": "r1c2",
+    "max_myopic_regret": "2",
+    "mean_cost_per_world": {
+      "cheapest": "767/483",
+      "entropy": "1417/966",
+      "fixed": "194/161",
+      "myopic": "403/322",
+      "optimal": "359/322",
+      "stop": "776/161"
+    }
+  }
+}

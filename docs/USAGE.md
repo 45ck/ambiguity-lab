@@ -1,5 +1,7 @@
 # Modelling a case
 
+This page covers `solve` and `rank`, which require an acceptable outcome in every remaining world. For noisy answers, costs of mistakes or the cheapest evidence against a current choice, see [the observation planner](OBSERVE.md).
+
 A world is one candidate interpretation or underlying situation. Give it a unique ID, a list of acceptable outputs, and one deterministic answer to every question. Set the price of each question in the same units. The names below are arbitrary.
 
 ```json

@@ -6,6 +6,18 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Find the cheapest observation that could change a decision
+
+```sh
+python3 -m ambiguity_lab observe examples/inspection.json --compare
+```
+
+A one-unit screen can change the decision from dispatch to rework. The result that does it occurs 14% of the time in [this model](examples/inspection.json). A four-unit bench test has the lowest expected total cost. With just one unit to spend, the screen becomes the best choice.
+
+The `observe` command prices individual answers and combinations, reports when a switch is guaranteed, and recommends a next observation or a stopping action. Supply possible situations, losses, prices and how reliable each observation is. The command runs locally with Python 3.9+.
+
+[Use your own case](docs/OBSERVE.md) · [Check the experiments](research/round5/README.md) · [See a case that needs two answers](examples/paired.json)
+
 ## 128 studies of ambiguity
 
 [Browse the fourth series](research/round4/README.md) or [jump to the results by idea](research/round4/INDEX.md). Every proposal has a computational check. Thirty-one are preliminary tests of materials for future reader studies. No new human participants were enrolled.

@@ -1,0 +1,204 @@
+{
+  "boolean": {
+    "prices": {
+      "counts": {
+        "first_cannot_flip_alone": 2,
+        "needs_multiple": 144,
+        "observes": 54,
+        "possible": 254,
+        "stop_despite_possible": 200,
+        "strict_gain_over_cheapest": 242,
+        "strict_gain_over_entropy": 242,
+        "strict_gain_over_fixed": 0,
+        "strict_gain_over_myopic": 2,
+        "strict_gain_over_optimal": 0,
+        "strict_gain_over_stop": 54,
+        "tasks": 256
+      },
+      "means": {
+        "cheapest": "607/128",
+        "entropy": "607/128",
+        "fixed": "171/64",
+        "myopic": "343/128",
+        "optimal": "171/64",
+        "stop": "93/32"
+      }
+    },
+    "skew": {
+      "counts": {
+        "first_cannot_flip_alone": 0,
+        "needs_multiple": 126,
+        "observes": 116,
+        "possible": 254,
+        "stop_despite_possible": 138,
+        "strict_gain_over_cheapest": 250,
+        "strict_gain_over_entropy": 250,
+        "strict_gain_over_fixed": 8,
+        "strict_gain_over_myopic": 0,
+        "strict_gain_over_optimal": 0,
+        "strict_gain_over_stop": 116,
+        "tasks": 256
+      },
+      "means": {
+        "cheapest": "607/128",
+        "entropy": "607/128",
+        "fixed": "593/336",
+        "myopic": "37/21",
+        "optimal": "37/21",
+        "stop": "703/336"
+      }
+    },
+    "uniform": {
+      "counts": {
+        "first_cannot_flip_alone": 136,
+        "needs_multiple": 144,
+        "observes": 206,
+        "possible": 254,
+        "stop_despite_possible": 48,
+        "strict_gain_over_cheapest": 160,
+        "strict_gain_over_entropy": 160,
+        "strict_gain_over_fixed": 192,
+        "strict_gain_over_myopic": 200,
+        "strict_gain_over_optimal": 0,
+        "strict_gain_over_stop": 206,
+        "tasks": 256
+      },
+      "means": {
+        "cheapest": "303/128",
+        "entropy": "303/128",
+        "fixed": "19/8",
+        "myopic": "311/128",
+        "optimal": "63/32",
+        "stop": "93/32"
+      }
+    }
+  },
+  "direct_oracle": {
+    "already_suboptimal": 35,
+    "cases": 200,
+    "certainty": 40,
+    "checks": 1000,
+    "guaranteed": 37,
+    "observes": 71
+  },
+  "prior_regret": {
+    "10_to_1": "0",
+    "10_to_10": "0",
+    "10_to_30": "8/5",
+    "10_to_50": "4",
+    "1_to_1": "0",
+    "1_to_10": "0",
+    "1_to_30": "8/5",
+    "1_to_50": "4",
+    "30_to_1": "47/25",
+    "30_to_10": "4/5",
+    "30_to_30": "0",
+    "30_to_50": "0",
+    "50_to_1": "47/25",
+    "50_to_10": "4/5",
+    "50_to_30": "0",
+    "50_to_50": "0"
+  },
+  "shared_source": {
+    "1_0": {
+      "assumed_independent": "6",
+      "regret": "0",
+      "true_optimum": "6"
+    },
+    "1_100": {
+      "assumed_independent": "6",
+      "regret": "0",
+      "true_optimum": "6"
+    },
+    "1_25": {
+      "assumed_independent": "6",
+      "regret": "0",
+      "true_optimum": "6"
+    },
+    "1_50": {
+      "assumed_independent": "6",
+      "regret": "0",
+      "true_optimum": "6"
+    },
+    "1_75": {
+      "assumed_independent": "6",
+      "regret": "0",
+      "true_optimum": "6"
+    },
+    "3_0": {
+      "assumed_independent": "87/20",
+      "regret": "0",
+      "true_optimum": "87/20"
+    },
+    "3_100": {
+      "assumed_independent": "127/20",
+      "regret": "7/20",
+      "true_optimum": "6"
+    },
+    "3_25": {
+      "assumed_independent": "97/20",
+      "regret": "0",
+      "true_optimum": "97/20"
+    },
+    "3_50": {
+      "assumed_independent": "107/20",
+      "regret": "0",
+      "true_optimum": "107/20"
+    },
+    "3_75": {
+      "assumed_independent": "117/20",
+      "regret": "0",
+      "true_optimum": "117/20"
+    },
+    "6_0": {
+      "assumed_independent": "24/7",
+      "regret": "0",
+      "true_optimum": "24/7"
+    },
+    "6_100": {
+      "assumed_independent": "44/7",
+      "regret": "19/7",
+      "true_optimum": "25/7"
+    },
+    "6_25": {
+      "assumed_independent": "29/7",
+      "regret": "4/7",
+      "true_optimum": "25/7"
+    },
+    "6_50": {
+      "assumed_independent": "34/7",
+      "regret": "9/7",
+      "true_optimum": "25/7"
+    },
+    "6_75": {
+      "assumed_independent": "39/7",
+      "regret": "2",
+      "true_optimum": "25/7"
+    },
+    "9_0": {
+      "assumed_independent": "5/2",
+      "regret": "0",
+      "true_optimum": "5/2"
+    },
+    "9_100": {
+      "assumed_independent": "5/2",
+      "regret": "0",
+      "true_optimum": "5/2"
+    },
+    "9_25": {
+      "assumed_independent": "5/2",
+      "regret": "0",
+      "true_optimum": "5/2"
+    },
+    "9_50": {
+      "assumed_independent": "5/2",
+      "regret": "0",
+      "true_optimum": "5/2"
+    },
+    "9_75": {
+      "assumed_independent": "5/2",
+      "regret": "0",
+      "true_optimum": "5/2"
+    }
+  }
+}

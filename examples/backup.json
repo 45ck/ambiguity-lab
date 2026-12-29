@@ -1,0 +1,7 @@
+{
+  "questions": {"Read destination": 3},
+  "worlds": [
+    {"id":"east","losses":{"central":2,"east":0,"west":10},"answers":{"Read destination":"east"}},
+    {"id":"west","losses":{"central":2,"east":10,"west":0},"answers":{"Read destination":"west"}}
+  ]
+}

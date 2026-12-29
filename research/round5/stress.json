@@ -1,0 +1,193 @@
+{
+  "calibration": {
+    "15_to_15": "5/2",
+    "15_to_30": "5/2",
+    "15_to_45": "5/2",
+    "15_to_5": "5/2",
+    "30_to_15": "5/2",
+    "30_to_30": "5/2",
+    "30_to_45": "5/2",
+    "30_to_5": "5/2",
+    "45_to_15": "5/2",
+    "45_to_30": "5/2",
+    "45_to_45": "5/2",
+    "45_to_5": "5/2",
+    "5_to_15": "5/2",
+    "5_to_30": "4",
+    "5_to_45": "11/2",
+    "5_to_5": "3/2"
+  },
+  "inspection": {
+    "0": {
+      "certain": false,
+      "first": null,
+      "saving": "0",
+      "switch": null,
+      "total": "10"
+    },
+    "1": {
+      "certain": false,
+      "first": "Quick screen",
+      "saving": "19/10",
+      "switch": {
+        "advantage": "145/7",
+        "best": [
+          "rework"
+        ],
+        "cost": "1",
+        "evidence": {
+          "Quick screen": "flag"
+        },
+        "probability": "7/50"
+      },
+      "total": "81/10"
+    },
+    "2": {
+      "certain": false,
+      "first": "Quick screen",
+      "saving": "19/10",
+      "switch": {
+        "advantage": "145/7",
+        "best": [
+          "rework"
+        ],
+        "cost": "1",
+        "evidence": {
+          "Quick screen": "flag"
+        },
+        "probability": "7/50"
+      },
+      "total": "81/10"
+    },
+    "3": {
+      "certain": false,
+      "first": "Quick screen",
+      "saving": "19/10",
+      "switch": {
+        "advantage": "145/7",
+        "best": [
+          "rework"
+        ],
+        "cost": "1",
+        "evidence": {
+          "Quick screen": "flag"
+        },
+        "probability": "7/50"
+      },
+      "total": "81/10"
+    },
+    "4": {
+      "certain": true,
+      "first": "Bench test",
+      "saving": "9/2",
+      "switch": {
+        "advantage": "145/7",
+        "best": [
+          "rework"
+        ],
+        "cost": "1",
+        "evidence": {
+          "Quick screen": "flag"
+        },
+        "probability": "7/50"
+      },
+      "total": "11/2"
+    },
+    "5": {
+      "certain": true,
+      "first": "Bench test",
+      "saving": "9/2",
+      "switch": {
+        "advantage": "145/7",
+        "best": [
+          "rework"
+        ],
+        "cost": "1",
+        "evidence": {
+          "Quick screen": "flag"
+        },
+        "probability": "7/50"
+      },
+      "total": "11/2"
+    }
+  },
+  "omission": {
+    "claimed_loss": "0",
+    "contradiction_rejected": true,
+    "correct_model_loss_of_same_action": "10"
+  },
+  "widths": {
+    "4": {
+      "diagnostic": 3,
+      "event": {
+        "advantage": "20/7",
+        "best": [
+          "1"
+        ],
+        "cost": "1",
+        "evidence": {
+          "q000": "yes"
+        },
+        "probability": "7/20"
+      },
+      "grouped_states": 15,
+      "saving": "73/50",
+      "ungrouped_diagnostic": 9,
+      "ungrouped_limit_1024": 48
+    },
+    "12": {
+      "diagnostic": 3,
+      "event": {
+        "advantage": "20/7",
+        "best": [
+          "1"
+        ],
+        "cost": "1",
+        "evidence": {
+          "q000": "yes"
+        },
+        "probability": "7/20"
+      },
+      "grouped_states": 91,
+      "saving": "30425533/19531250",
+      "ungrouped_diagnostic": 25,
+      "ungrouped_limit_1024": "limit"
+    },
+    "64": {
+      "diagnostic": 3,
+      "event": {
+        "advantage": "20/7",
+        "best": [
+          "1"
+        ],
+        "cost": "1",
+        "evidence": {
+          "q000": "yes"
+        },
+        "probability": "7/20"
+      },
+      "grouped_states": 2145,
+      "saving": "67603194284390270356525686408835007210876077/43368086899420177360298112034797668457031250",
+      "ungrouped_diagnostic": 129,
+      "ungrouped_limit_1024": "limit"
+    },
+    "256": {
+      "diagnostic": 3,
+      "event": {
+        "advantage": "20/7",
+        "best": [
+          "1"
+        ],
+        "cost": "1",
+        "evidence": {
+          "q000": "yes"
+        },
+        "probability": "7/20"
+      },
+      "grouped_states": 33153,
+      "saving": "10769810198117778003422979970080498288685835748591127374264853736227000770251511744875277584833765722583320284657204359798480059094136908518550279564259219158052744716533963179437/6908934844075555700309081490240319656892800291549025108018962776134873442529941646377206002777830581248437835156919730877596079157465557354922403021646459819748997688293457031250",
+      "ungrouped_diagnostic": 513,
+      "ungrouped_limit_1024": "limit"
+    }
+  }
+}
