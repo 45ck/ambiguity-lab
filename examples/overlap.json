@@ -1,0 +1,8 @@
+{
+  "questions": {"Who can review?": 1},
+  "worlds": [
+    {"id": "first", "actions": ["A", "B"], "answers": {"Who can review?": "unknown"}},
+    {"id": "second", "actions": ["B", "C"], "answers": {"Who can review?": "unknown"}},
+    {"id": "third", "actions": ["A", "C"], "answers": {"Who can review?": "unknown"}}
+  ]
+}

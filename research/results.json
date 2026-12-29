@@ -1,0 +1,370 @@
+{
+  "boolean_sweep": {
+    "first_maximum_mask": 85,
+    "functions": 256,
+    "maximum_entropy_gap": "2",
+    "mean": {
+      "best_order": "133/64",
+      "entropy": "303/128",
+      "fixed": "45/16",
+      "identity": "3",
+      "optimal": "65/32"
+    },
+    "optimal_cost_histogram": {
+      "0": 2,
+      "1": 6,
+      "11/4": 16,
+      "2": 54,
+      "3": 2,
+      "3/2": 24,
+      "5/2": 40,
+      "7/4": 64,
+      "9/4": 48
+    },
+    "strict_improvement": {
+      "below_best_order": 24,
+      "below_entropy": 136,
+      "below_fixed": 240
+    }
+  },
+  "causality": {
+    "observed_pairs": {
+      "X causes Y": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "Y causes X": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "probability_y1_if_set_x1": {
+      "X causes Y": "1",
+      "Y causes X": "1/2"
+    }
+  },
+  "compression": {
+    "both": {
+      "first_code": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_symbols": 1,
+      "solutions": 1
+    },
+    "colour": {
+      "first_code": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "minimum_symbols": 2,
+      "solutions": 4
+    },
+    "none": {
+      "first_code": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "minimum_symbols": 4,
+      "solutions": 24
+    },
+    "shape": {
+      "first_code": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "minimum_symbols": 2,
+      "solutions": 4
+    }
+  },
+  "creativity": {
+    "distinct_pairs": 6,
+    "drafts": 8,
+    "eligible": 4,
+    "pairs_after_two_extra_defaults": 0
+  },
+  "handover": {
+    "cases": 16,
+    "distinguishing_suite": [
+      [
+        true,
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        false
+      ]
+    ],
+    "errors": {
+      "all_held": {
+        "first_difference": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "wrong_exclusions": 1,
+        "wrong_inclusions": 0
+      },
+      "exact": {
+        "first_difference": null,
+        "wrong_exclusions": 0,
+        "wrong_inclusions": 0
+      },
+      "omit_links": {
+        "first_difference": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "wrong_exclusions": 0,
+        "wrong_inclusions": 1
+      },
+      "omit_protections": {
+        "first_difference": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "wrong_exclusions": 0,
+        "wrong_inclusions": 3
+      }
+    },
+    "fields": [
+      "old",
+      "draft",
+      "linked",
+      "pinned"
+    ]
+  },
+  "omitted_world": {
+    "after_adding_amber": {
+      "actions": [],
+      "expected_cost": null,
+      "indistinguishable_conflict": [
+        "amber",
+        "red"
+      ],
+      "status": "unresolved",
+      "worlds": [
+        "amber",
+        "red"
+      ],
+      "worst_cost": null
+    },
+    "original": {
+      "actions": [
+        "red"
+      ],
+      "expected_cost": "0",
+      "status": "settled",
+      "worlds": [
+        "red"
+      ],
+      "worst_cost": 0
+    }
+  },
+  "ordering": [
+    {
+      "better_than_prefix": 24,
+      "better_than_skip": 0,
+      "bits": 3,
+      "first_strict_mask": null,
+      "functions": 256,
+      "mean_questions": {
+        "adaptive": "65/32",
+        "fixed_prefix": "133/64",
+        "fixed_skip_irrelevant": "65/32"
+      },
+      "skip_minus_adaptive": {
+        "0": 256
+      }
+    },
+    {
+      "better_than_prefix": 35416,
+      "better_than_skip": 13792,
+      "bits": 4,
+      "first_strict_mask": 361,
+      "functions": 65536,
+      "mean_questions": {
+        "adaptive": "23505/8192",
+        "fixed_prefix": "49471/16384",
+        "fixed_skip_irrelevant": "187/64"
+      },
+      "skip_minus_adaptive": {
+        "0": 51744,
+        "1/4": 13792
+      }
+    }
+  ],
+  "parity": {
+    "none": {
+      "accuracy": "1/2",
+      "net": "1/2"
+    },
+    "x": {
+      "accuracy": "1/2",
+      "net": "2/5"
+    },
+    "xy": {
+      "accuracy": "1",
+      "net": "4/5"
+    },
+    "y": {
+      "accuracy": "1/2",
+      "net": "2/5"
+    }
+  },
+  "ranking": {
+    "June original / titles": {
+      "first": "Rank by",
+      "fixed_questions": 3,
+      "identify_reading": "3",
+      "mean_questions": "7/4",
+      "outputs": {
+        "Lighthouse": 1,
+        "Night Train": 4,
+        "Paper Plane": 2,
+        "Tide Pool": 1
+      },
+      "worst_questions": 3
+    },
+    "June original / titles and scores": {
+      "first": "Rank by",
+      "fixed_questions": 3,
+      "identify_reading": "3",
+      "mean_questions": "7/4",
+      "outputs": {
+        "Lighthouse | 28000 June views": 1,
+        "Night Train | 1600 June watch hours": 4,
+        "Paper Plane | 90000 June views": 2,
+        "Tide Pool | 46000 June views": 1
+      },
+      "worst_questions": 3
+    },
+    "June with Night Train leading / titles": {
+      "first": null,
+      "fixed_questions": 0,
+      "identify_reading": "3",
+      "mean_questions": "0",
+      "outputs": {
+        "Night Train": 8
+      },
+      "worst_questions": 0
+    },
+    "June with Night Train leading / titles and scores": {
+      "first": "Rank by",
+      "fixed_questions": 1,
+      "identify_reading": "3",
+      "mean_questions": "1",
+      "outputs": {
+        "Night Train | 104000 June views": 4,
+        "Night Train | 1600 June watch hours": 4
+      },
+      "worst_questions": 1
+    },
+    "June with Tide Pool rising / titles": {
+      "first": "Rank by",
+      "fixed_questions": 3,
+      "identify_reading": "3",
+      "mean_questions": "9/4",
+      "outputs": {
+        "Lighthouse": 1,
+        "Night Train": 2,
+        "Paper Plane": 2,
+        "Tide Pool": 3
+      },
+      "worst_questions": 3
+    },
+    "June with Tide Pool rising / titles and scores": {
+      "first": "Rank by",
+      "fixed_questions": 3,
+      "identify_reading": "3",
+      "mean_questions": "9/4",
+      "outputs": {
+        "Lighthouse | 28000 June views": 1,
+        "Night Train | 1600 June watch hours": 2,
+        "Paper Plane | 90000 June views": 2,
+        "Tide Pool | 2100 June watch hours": 2,
+        "Tide Pool | 46000 June views": 1
+      },
+      "worst_questions": 3
+    }
+  },
+  "scope": {
+    "counts": {
+      "both": 7,
+      "distributed_only": 2,
+      "neither": 7,
+      "shared_only": 0
+    },
+    "distributed": "Each reviewer read at least one paper, possibly different papers.",
+    "papers": 2,
+    "reviewers": 2,
+    "sentence": "Every reviewer read a paper.",
+    "shared": "There is a paper every reviewer read.",
+    "smallest_difference": [
+      {
+        "paper": 2,
+        "reviewer": 1
+      },
+      {
+        "paper": 1,
+        "reviewer": 2
+      }
+    ]
+  },
+  "vocabulary": {
+    "channels": {
+      "both": {
+        "best_accuracy": "1",
+        "referent_bits": 0.0
+      },
+      "colour": {
+        "best_accuracy": "1/2",
+        "referent_bits": 1.0
+      },
+      "colour_twice": {
+        "best_accuracy": "1/2",
+        "referent_bits": 1.0
+      }
+    },
+    "dictionary_bits": [
+      2.0,
+      1.0,
+      0.0
+    ],
+    "grounded_dictionary_counts": [
+      4,
+      2,
+      1
+    ],
+    "ungrounded_pair_distributions": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "questions": {"Look from above": 1, "Look from the side": 3, "Read the tag": 8},
+  "worlds": [
+    {"id": "marble", "weight": 1, "actions": ["round stand"], "answers": {"Look from above": "circle", "Look from the side": "circle", "Read the tag": "M"}},
+    {"id": "can", "weight": 1, "actions": ["flat stand"], "answers": {"Look from above": "circle", "Look from the side": "rectangle", "Read the tag": "C"}},
+    {"id": "box", "weight": 6, "actions": ["flat stand"], "answers": {"Look from above": "square", "Look from the side": "rectangle", "Read the tag": "B"}}
+  ]
+}

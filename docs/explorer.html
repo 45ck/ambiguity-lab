@@ -1,0 +1,482 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is ambiguity? | The part, the whole and the observer</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#faf8f1;--ink:#152f31;--soft:#425d5a;--teal:#006653;--wash:#d6ede4;--line:#c1cec5;--rust:#aa411c;--dark:#103938;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.065rem/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,footer{width:min(1120px,92%);margin:auto}
+h1,h2,h3,p,figure,ol,dl{margin:0}
+h1,h2,.serif,blockquote{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.3vw,4.85rem);letter-spacing:-.045em;line-height:1.04;margin:1.85rem 0 1.05rem}
+h1 i,h2 i{color:var(--rust);font-weight:400}
+h2{line-height:1.1;font-size:clamp(2rem,4.2vw,3.35rem);letter-spacing:-.036em;margin:.65rem 0 1.2rem}
+h3{font-size:1.1rem;line-height:1.3;margin:1.55rem 0 .4rem}
+p+p{margin-top:.9rem}a{color:var(--teal);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}:focus-visible, label:has(input:focus-visible){outline:3px solid #ae480a;outline-offset:3px}
+.eyebrow,.spine,.kicker{font:600 .765rem/1.4 var(--mono);letter-spacing:.095em;text-transform:uppercase;color:var(--teal)}
+.spine{display:flex;justify-content:space-between;gap:1rem;padding:1.35rem 0 .85rem;border-bottom:1.5px solid var(--ink)}
+.spine span:last-child{color:var(--soft);text-align:right}
+header>p{max-width:50rem;font:1.25rem/1.48 Georgia,serif}
+.lab{margin:2rem 0 1rem;border:1px solid var(--line);background:#fffef9;border-radius:12px;box-shadow:0 4px 0 #173e3310}
+.pad{padding:1.45rem 1.6rem}
+.grid{display:grid;grid-template-columns:1fr 1.13fr;gap:clamp(1.2rem,3.5vw,3rem)}
+.lab .eyebrow{margin-bottom:.95rem}
+#controls{display:grid;gap:.52rem}
+fieldset{min-width:0;border:0;margin:0;padding:0}legend{color:var(--soft);font-weight:600;font-size:.86rem;padding:0;margin-bottom:.25rem}
+.switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+label,button,summary{cursor:pointer;touch-action:manipulation}
+label,button{font:600 .9rem/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+label{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;padding:.48rem .2rem;text-align:center;border:1px solid #acbfb6;border-radius:6px;overflow-wrap:anywhere}
+label:hover,button:hover{background:#e9f4ed}
+label:has(input:checked){background:var(--dark);color:white;border-color:var(--dark)}
+label:has(input:checked):hover{background:#1c5550}
+label:active,button:active{box-shadow:inset 0 0 0 2px #e58c49}
+input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+button{background:transparent;color:var(--teal);border:0;min-height:44px;padding:0 .5rem;text-decoration:underline;text-underline-offset:.22em;border-radius:5px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;line-height:1.35}
+th,td{text-align:right;padding:.62rem .32rem;border-bottom:1px solid #dce4da;font-size:.94rem}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{font-size:.78rem;color:var(--soft);vertical-align:bottom;padding-top:0;font-weight:600}
+th:last-child,td:last-child{padding-right:0}
+.film{display:flex;align-items:center;gap:.78rem}
+.film svg{width:clamp(58px,6.4vw,85px);flex:none;border-radius:4px}
+.film span{display:block}
+.film small{display:block;color:var(--soft);font-weight:400;font-size:.79rem;margin-top:.12rem}
+td:last-child{font-weight:700;color:var(--teal);min-width:3.1em}
+.win{display:inline-flex;align-items:center;justify-content:flex-end;gap:.45rem}
+.marks{display:flex;gap:2px;height:1rem;align-items:end}
+.mark{width:5px;height:100%;background:var(--teal);border-radius:1px}
+td.changed{background:#fff0cf;color:#7a330f;font-weight:700}
+tr.sole th span{color:var(--teal);text-decoration:underline;text-underline-offset:.2em}
+.caption,.fine,footer{font-size:.92rem;line-height:1.52;color:var(--soft)}
+.caption{margin-top:.75rem}.fine{font-size:.84rem}
+.outcome{background:var(--wash);display:grid;grid-template-columns:1fr 1.13fr;gap:.4rem 2.3rem;padding:1.18rem 1.6rem;align-items:center}
+#answer{font:400 clamp(1.55rem,2.6vw,2.05rem)/1.17 Georgia,serif;letter-spacing:-.02em}
+#advice{font-size:1rem;margin:0}
+.change{display:grid;grid-template-columns:1.12fr 1fr auto;align-items:center;gap:1.4rem;padding:1rem 1.6rem}
+.change .fine{margin:0}
+details{border-top:1px solid var(--line);padding:0}
+summary{font-size:1rem;font-weight:620;min-height:48px;padding:.9rem 0;color:var(--teal);line-height:1.35}
+summary:hover{color:var(--rust)}
+details[open] summary{padding-bottom:.6rem}
+details>p:last-child,details>table:last-child{margin-bottom:1.1rem}
+.lab details{margin:0 1.6rem}
+.note{max-width:47rem;margin:1.25rem auto 0}
+section{display:grid;grid-template-columns:minmax(0, .68fr) minmax(0,1.15fr);gap:clamp(1.6rem,6vw,6rem);padding:3.75rem 0;border-top:1px solid var(--line);margin-top:0}
+section:first-of-type{margin-top:3.75rem}
+section>*{min-width:0}
+.intro{font:1.22rem/1.47 Georgia,serif;color:var(--soft);max-width:34ch}
+section h3:first-child{margin-top:0}
+.blocks{display:grid;grid-template-columns:repeat(8,1fr);gap:.33rem;margin:1rem 0 1.35rem}
+.blocks>div{height:6.55rem;display:flex;flex-direction:column-reverse;gap:.2rem}
+.blocks b{flex:none;height:1.55rem;border-radius:3px;background:var(--teal)}
+.blocks div:nth-child(n+5) b{background:#4572a1}
+.blocks div:nth-child(n+7) b{background:var(--rust)}
+.blocks span{font:600 .85rem/1.3 var(--mono);text-align:center}
+.legend{display:flex;justify-content:space-between;font:600 .85rem/1.45 var(--mono);gap:1rem}
+.comp{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.55rem 0}
+.comp>div,.callout{border-top:2px solid var(--teal);padding:.7rem 0 0}
+.comp b,.callout b{display:block;color:var(--teal);margin-bottom:.25rem}
+.callout{margin-top:1.4rem}
+.sample{background:var(--dark);color:#fffef7;border-radius:9px;padding:1.35rem 1.5rem;margin:1.3rem 0;font:1.02rem/1.68 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.sample strong{color:#a0efd5}
+.term{font-family:var(--mono);font-size:.93em;background:#e2eee5;padding:.1em .22em}
+dl{margin:1.2rem 0}
+dt{font-weight:680;color:var(--teal);margin-top:1rem}
+dd{margin:.12rem 0 0}
+.ideas>div{border-top:1px solid var(--line);padding:1.1rem 0 .5rem}
+.ideas>div:first-child{padding-top:0;border:0}
+.ideas h3{margin:0 0 .45rem}
+footer{border-top:2px solid var(--ink);padding:1.7rem 0 4rem}
+footer ol{padding:0 0 0 1.3rem;max-width:55rem;margin-top:1.1rem}footer li{margin-bottom:.75rem}
+footer a{font-weight:600}footer .eyebrow{margin-bottom:1rem}
+.trials{margin-top:1.4rem}
+[hidden]{display:none!important}
+@media(max-width:1000px){.grid{grid-template-columns:.95fr 1.05fr;gap:1.45rem}.film svg{display:none}.change{grid-template-columns:1fr auto;gap:.5rem .9rem}.change .fine{grid-row:2;grid-column:1/-1}.pad{padding:1.2rem}.change{padding:1rem 1.2rem}label{font-size:.84rem}}
+@media(max-width:780px){main,footer{width:min(92%,620px)}h1{font-size:clamp(2.55rem,8.9vw,3.7rem)}.spine{font-size:.68rem}.grid,section,.outcome{display:flex;flex-direction:column;align-items:stretch;gap:1.2rem}.film svg{display:block;width:68px}.lab .eyebrow{margin-bottom:.55rem}section{padding:2.65rem 0}section:first-of-type{margin-top:2.8rem}.outcome{padding:1.15rem 1.2rem;gap:.45rem}.intro{max-width:none}h2{margin-bottom:.75rem}.lab details{margin:0 1.2rem}.lab{margin-top:1.45rem}header>p{font-size:1.14rem}.change{display:block}.change .fine{margin-top:.8rem}.change button{margin:.15rem 0 -.35rem -.5rem}.grid{gap:1.45rem}#controls{gap:.42rem}legend{margin-bottom:.15rem}.sample{padding:1rem;font-size:.95rem}}
+@media(max-width:530px){body{font-size:1rem}.pad{padding:1rem .8rem}main,footer{width:93%}.spine{font-size:.65rem;letter-spacing:.05em}.film{gap:.4rem}.film svg{width:44px}.film small{font-size:.71rem}.marks{display:none}.win{gap:0}.outcome,.change{padding:1rem .8rem}.lab details{margin:0 .8rem}td,th{font-size:.84rem;padding:.55rem .24rem}thead th{font-size:.72rem}td:last-child{min-width:0}.comp{grid-template-columns:1fr}.eyebrow{font-size:.7rem}.caption{font-size:.85rem}header>p{font-size:1.1rem}.intro{font-size:1.12rem}.sample{font-size:.87rem}.legend{font-size:.75rem}.switch label{font-size:.82rem}.rules th,.rules td{font-size:.77rem;overflow-wrap:anywhere}.rules{table-layout:fixed}.rules th:last-child,.rules td:last-child{width:26%}}
+@media(max-width:365px){.film svg{display:none}.switch label{font-size:.77rem}h1{font-size:2.25rem}.pad,.change,.outcome{padding:.9rem .65rem}th,td{font-size:.79rem}.lab details{margin:0 .65rem}}
+@media(forced-colors:active){label:has(input:checked){border:3px solid Highlight}.blocks b,.mark{border:2px solid CanvasText}}
+@media print{.lab{break-inside:avoid}.change button{display:none}body{font-size:11pt}.lab,section{box-shadow:none}section{display:block;padding:1rem 0}h2{font-size:23pt}details>*{display:block!important}table{break-inside:avoid}.sample,.sample strong{color:black}}
+.pair{grid-template-columns:1fr 1fr}
+#expect{margin:.25rem 0 .85rem}
+@media(min-width:781px){.grid>div:nth-child(2){display:flex;flex-direction:column}.grid>div:nth-child(2) table{margin:auto 0}.grid td,.grid tbody th{padding-top:.82rem;padding-bottom:.82rem}}
+body{overflow-wrap:anywhere}
+.data{container-type:inline-size; min-width:0}
+.quick{color:var(--teal);margin:.95rem 0 0;font-weight:650;font-size:1rem;line-height:1.3;padding-left:.68rem;border-left:3px solid var(--teal)}
+@container(max-width: 17rem){
+ #ranking thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+ #ranking tbody,#ranking tr,#ranking th{display:block}
+ #ranking tr{padding:.42rem 0;border-bottom:1px solid var(--line)}
+ #ranking th{padding:.25rem 0;border:0}
+ #ranking td{border:none;padding:.11rem 0;display:flex;justify-content:space-between;gap:.2rem}
+ #ranking td:before{content:"Views";font-size:.92em;color:var(--soft);font-weight:400}
+ #ranking td:nth-child(3):before{content:"Watch hours"}
+ #ranking td:nth-child(4):before{content:"Rules won"}
+ .marks,.film svg{display:none}
+}
+@media(min-width:781px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.13fr)}}
+@media(min-width:781px) and (max-width:1000px){.grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}}
+
+
+@container (min-width: 17rem) and (max-width: 20rem){.film svg{display:none}}
+@media(max-width:365px){.pad,.change,.outcome{padding:.8rem .55rem}}
+
+#draft{margin:.4rem 0 1rem;line-height:1.53}
+@media(min-width:781px){#draft{columns:2;column-gap:1.5rem}}
+@media(min-width:781px) and (max-width:970px){#draft{columns:1}}
+.whole{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:7%;align-items:center;padding:3rem 0 2.8rem}
+.question h1{font-size:clamp(4.2rem,7.8vw,6.45rem);margin:0 0 1.5rem;line-height:.99;letter-spacing:-.05em}
+.question h1 i{display:block}
+.lead{font:clamp(1.2rem,2vw,1.52rem)/1.42 Georgia,serif;max-width:40ch}
+#meaning{max-width:46ch;min-height:4.8em;color:var(--soft);margin-top:1.3rem}
+.glyph{width:100%;max-width:420px;justify-self:center}
+.glyph svg{display:block;width:100%;height:auto}
+.glyph .fine{font-size:.8rem;margin-top:.7rem;text-align:center}
+#angle{margin-top:1rem}
+.thesis{background:var(--dark);color:var(--paper);padding:2rem clamp(1.25rem,6vw,5.8rem);border-radius:10px;font:clamp(1.18rem,2vw,1.52rem)/1.5 Georgia,serif}
+.thesis b{font-weight:normal;color:#b6f4d4}
+.thesis a{color:white;font: .95rem var(--mono)}
+section.broad:first-of-type{margin-top:0;border-top:0}
+.bridge{border-top:2px solid var(--ink);padding-top:3.25rem}
+.bridge h2{font-size:clamp(2.2rem,5.7vw,4.7rem);margin-top:1rem}
+.bridge .lead{max-width:56ch}
+.lab+.note+section{margin-top:3.5rem}
+@media(max-width:780px){.whole{display:flex;flex-direction:column;gap:1rem;padding:2rem 0 1.65rem;align-items:stretch}.question h1{font-size:clamp(2.18rem,8.7vw,3.5rem);margin:0 0 .85rem}.question h1 i{display:inline}.glyph{margin:auto}.glyph svg{max-height:265px}#meaning{min-height:0;margin-top:.7rem}.bridge{padding-top:2.2rem}.glyph .fine{font-size:.8rem}.lab+.note+section{margin-top:2.4rem}}
+@media(max-width:365px){.question h1{font-size:1.99rem}.lead{font-size:1.08rem}}
+</style></head>
+<body><main>
+<div class="opening">
+<div class="spine"><span>Ambiguity Lab &nbsp; / &nbsp; Perception</span><span>Two experiments</span></div>
+<div class="whole">
+<div class="question">
+<h1>What is <i>ambiguity?</i></h1>
+<p class="lead">Read across the row. Now read down the column. What is the mark in the middle?</p>
+<p id="meaning" role="status" aria-live="polite">Across, it completes A, B, C. Down, it completes 12, 13, 14. Seeing the whole reveals why both readings work.</p>
+</div>
+<figure class="glyph">
+<svg id="cross" viewBox="0 0 420 318" role="img" aria-labelledby="symbolTitle symbolDesc">
+<title id="symbolTitle">One mark seen in two sequences</title>
+<desc id="symbolDesc">The same centre mark sits between A and C across, and between 12 and 14 down.</desc>
+<g id="across" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="111" width="392" height="96" rx="10" fill="#d4ece2"/>
+<path stroke="#006653" stroke-width="7" fill="none" d="M56 182 L76 135 L96 182 M64 165 H88 M363 140 C336 119 315 158 334 177 Q348 190 363 177"/>
+</g>
+<g id="down" stroke-linecap="round" stroke-linejoin="round">
+<rect x="154" y="6" width="112" height="306" rx="10" fill="#fae2cc"/>
+<path stroke="#9e3b18" stroke-width="6.6" fill="none" d="M181 39 L191 31 V76 M177 76 H201 M215 42 C215 27 244 26 244 42 Q244 49 235 56 L214 76 H246 M181 251 L191 243 V287 M177 287 H201 M238 287 V243 L211 274 H248"/>
+</g>
+<rect x="154" y="111" width="112" height="96" rx="10" fill="#153c3b"/>
+<path id="one-mark" fill="none" stroke="#fffaf0" stroke-linecap="round" stroke-width="7" d="M192 134 V184 M203 134 H215 C236 134 238 157 216 158 H205 M216 158 C241 158 238 184 215 184 H203"/>
+</svg>
+<fieldset id="angle" hidden aria-label="Choose a view"><div class="switch">
+<label><input type="radio" id="angle0" name="angle" value="0" checked autocomplete="off">Whole</label>
+<label><input type="radio" id="angle1" name="angle" value="1" autocomplete="off">Row</label>
+<label><input type="radio" id="angle2" name="angle" value="2" autocomplete="off">Column</label>
+</div></fieldset>
+<figcaption class="fine">An original drawing based on the B/13 figure studied by Bruner and Minturn. <a href="#s6">[6]</a></figcaption>
+</figure></div>
+<div class="thesis">
+<p><b>Ambiguity exists when the same expression or pattern supports more than one distinct, defensible interpretation.</b> The rules of a language, the surrounding situation and the question being asked all affect which readings count. <a href="#s7">[7]</a></p>
+</div>
+<section class="broad"><div><div class="kicker">The part and the whole</div><h2>Why a wider view can reveal <i>more</i> meanings.</h2>
+<p class="intro">Someone shown only the row may be completely confident. Someone shown the whole may see a second reading. Which person understands more?</p></div>
+<div>
+<p>The row suggests a letter. Once you read the mark as B, you see an alphabetic sequence. The sequence helps you read the mark, and the mark helps you recognise the sequence. This back-and-forth between the part and the whole is one form of the <a href="#s8">hermeneutic circle</a>.</p>
+<p>Now call the diagram a puzzle in which one mark must complete both sequences. The purpose is clear and the mark remains double. Understanding the design means being able to explain both readings.</p>
+<h3>Three different questions about the same mark</h3>
+<dl>
+<dt>What shape is on the page?</dt><dd>A vertical stroke beside two curved lobes. We can trace the shape exactly.</dd>
+<dt>What does the shape mean?</dt><dd>The row supports B. The column supports 13. Neither supports the letter Q under the ordinary conventions of these sequences.</dd>
+<dt>What should I do with it?</dt><dd>Copying the drawing requires no choice. Reading the column aloud requires “thirteen”. Explaining the puzzle requires both meanings.</dd>
+</dl>
+<div class="callout"><b>Two observers can agree on every visible fact.</b>They can still answer differently if they are reading in different directions. Before correcting either observer, find out which question each one answered.</div>
+</div></section>
+<section class="broad"><div><div class="kicker">Where the difference lives</div><h2>What would settle it?</h2>
+<p class="intro">The right response depends on whether you need to recover a fact, interpret a sign, choose a standard or live with two truths.</p></div>
+<div>
+<h3>Sometimes a better view is enough.</h3>
+<p>A cylinder seen end-on can leave a circular outline, as can a sphere. A second view from the side separates them. The evidence left the object <a href="#s9">underdetermined</a>. This is a useful analogy to ambiguity in language, with a different cause.</p>
+<h3>Sometimes the drawing itself permits both readings.</h3>
+<p>In a Necker cube, the apparent front and back can swap while every line stays fixed. You may have the entire drawing and still lack a unique depth interpretation. Adding a cue could favour one orientation. <a href="#s10">[10]</a></p>
+<h3>Sometimes the standard has yet to be chosen.</h3>
+<p>Imagine a town choosing its “best” public square. The busiest square, the quietest and the easiest to reach may be three different places. Perfect counts would help describe them. Deciding what a public square should offer requires judgement.</p>
+<h3>Sometimes both descriptions are true at once.</h3>
+<p>A person can describe what they meant to do. Other people live with the consequences. Both perspectives matter, even when the intention and its effects diverge. Beauvoir’s <i>Ethics of Ambiguity</i> explores the tension in being free to act while situated among others whose freedom also matters. That is an existential use of “ambiguity”. A dictionary cannot remove this tension. <a href="#s11">[11]</a></p>
+</div></section>
+<div class="bridge"><div class="kicker">Apply it &nbsp; / &nbsp; Human and AI</div>
+<h2>Which video did <i>best</i> last month?</h2>
+<p class="lead">Here the missing piece is the standard for “best”. Let an agent explore several possible standards before asking you to choose.</p></div>
+<p class="caption">Four videos could each be the right answer. Choose <b>Watch hours</b> and see why the other two questions can stay open.</p>
+</div>
+<div class="lab">
+<div class="grid pad">
+<div id="panel" hidden><div class="eyebrow">Choose what you mean</div><div id="controls"></div><div class="quick" aria-hidden="true" id="quick"></div></div>
+<div class="data">
+<div class="eyebrow">June 2026 &nbsp; / &nbsp; Fictional channel</div>
+<table id="ranking" aria-label="June video performance and number of compatible rules won"><thead><tr><th scope="col">Video</th><th scope="col">Views</th><th scope="col">Watch<br>hours</th><th scope="col">Rules<br>won</th></tr></thead><tbody>
+<tr><th scope="row"><div class="film"><svg aria-hidden="true" viewBox="0 0 120 72"><rect width="120" height="72" fill="#ffce87"/><circle cx="91" cy="23" r="15" fill="#ffeec1"/><path d="M0 42H120V72H0" fill="#398282"/><path d="M0 48q38-3 68 1t52-1M8 54h57M0 59h80" fill="none" stroke="#9bdbbd" stroke-width="2"/><path d="M32 50l5-32h11l5 32" fill="#fff8df"/><path d="M36 24h13l1 6H35M34 37h17l1 6H33M34 18v-7l8-5 9 5v7" fill="#c94e2d"/><path fill="#173b40" d="M32 12l10-7 11 7zm0 5h21v3H32zM0 57l19-13 42 4 18 14 24 10H0z"/><path stroke="#fff6cb" stroke-width="3" d="M42 13v4"/></svg><span>Lighthouse<small>Long, June</small></span></div></th><td>28,000</td><td>980</td><td>1</td></tr>
+<tr><th scope="row"><div class="film"><svg aria-hidden="true" viewBox="0 0 120 72"><rect width="120" height="72" fill="#223954"/><circle cx="89" cy="20" r="12" fill="#fbe6b0"/><path d="M0 33l18-17 18 21 24-10 28 14 32-24v54H0z" fill="#386684"/><path d="M0 36l19 3 20-11 26 10 55-3v37H0" fill="#0d2b39"/><path d="M0 47h68q17 1 20 11H0" fill="#cc613b"/><path stroke="#ffe89a" stroke-width="5" stroke-dasharray="8 4" d="M0 52h75"/><path stroke="#89a6ae" d="M0 62h120M0 64h120"/><path d="M84 53l36-9v17z" fill="#fdda85" opacity=".6"/><path stroke="#bdeaea" stroke-width="2" d="M14 11h2M36 19h2M54 6h2M108 12h2"/></svg><span>Night Train<small>Long, June</small></span></div></th><td>16,000</td><td>1,600</td><td>4</td></tr>
+<tr><th scope="row"><div class="film"><svg aria-hidden="true" viewBox="0 0 120 72"><rect width="120" height="72" fill="#63b5a3"/><path d="M0 0h60l-7 18-23 8-6 14L0 50zM120 25l-22 4-16 19-21 9-16 15h75" fill="#16605e"/><path d="M0 0h37l-9 15L0 30zm120 40l-15 5-19 22-13 5h47z" fill="#1d3b42"/><path d="M0 60Q36 48 38 39T66 18T78 0M70 72Q84 62 94 44T120 33" stroke="#cef4cf" stroke-width="2" fill="none"/><path fill="#ffd98d" d="M62 23l5 10 12-1-10 8 3 11-10-7-11 7 4-12-10-6 13-1z"/><circle cx="27" cy="56" r="4" fill="#efeeac"/></svg><span>Tide Pool<small>Long, older</small></span></div></th><td>46,000</td><td>1,150</td><td>1</td></tr>
+<tr><th scope="row"><div class="film"><svg aria-hidden="true" viewBox="0 0 120 72"><rect width="120" height="72" fill="#f5a575"/><circle cx="30" cy="36" r="21" fill="#fabc78"/><path d="M0 64Q37 73 40 38T3 36Q4 58 34 43" fill="none" stroke="#994026" stroke-width="2" stroke-dasharray="4 3"/><path d="M35 35l72-24-29 48-20-15z" fill="#fff8dc"/><path d="M59 43l48-32-39 39-7 12z" fill="#6c9796"/><path d="M61 62l7-12 5 4z" fill="#093c4a"/></svg><span>Paper Plane<small>Short, June</small></span></div></th><td>90,000</td><td>300</td><td>2</td></tr>
+
+</tbody></table>
+<p class="caption">All figures cover June. “June only” limits entries to June releases. “Rules won” counts how many interpretations pick each video.</p>
+</div></div>
+<div class="outcome" role="status" aria-live="polite" aria-atomic="true"><div id="answer">8 readings, 4 winners</div><p id="advice">Night Train wins on watch hours however you set the other two choices. Views can pick three different winners.</p></div>
+<div id="experiment" class="change" hidden><div id="conditions"></div><p class="fine" id="hint"></p><button id="reset" type="button">Reset ranking</button></div>
+<details id="reason" hidden><summary id="readout">Inspect the rules</summary>
+<pre id="draft" class="sample"></pre>
+<p class="fine" id="expect"></p>
+<table class="rules" aria-label="Matching rules"><thead><tr><th>Measure</th><th>Format</th><th>Release</th><th>Winner</th></tr></thead><tbody id="variants"></tbody></table></details>
+</div>
+<p class="note">In “Tide Pool rises”, <i>Tide Pool</i> earns 2,100 watch hours. It beats <i>Night Train</i> unless you limit the contest to June releases. The words stayed the same. A change in the data made an extra question worth asking.</p>
+<section>
+<div><div class="kicker">01 &nbsp; / &nbsp; The experiment</div>
+<h2>How little do we need to ask?</h2><p class="intro">An agent can calculate all eight outcomes before asking you to choose a definition.</p></div>
+<div>
+<p>Suppose you want one title for a slide. The agent can ask about the measure, format or release date, one at a time. Each question has two possible answers. For the original figures, here is the shortest strategy on average.</p>
+<figure class="trials">
+<div class="legend"><span>Questions per reading</span><span>Original figures</span></div>
+<div class="blocks" aria-hidden="true">
+<div><b></b><span>1</span></div><div><b></b><span>1</span></div><div><b></b><span>1</span></div><div><b></b><span>1</span></div>
+<div><b></b><b></b><span>2</span></div><div><b></b><b></b><span>2</span></div>
+<div><b></b><b></b><b></b><span>3</span></div><div><b></b><b></b><b></b><span>3</span></div></div>
+<figcaption class="caption">Four readings need one question, two need two and two need three. That gives 14 questions across eight equally weighted cases, or <b>1.75 per case</b>. Asking every question would take 24.</figcaption>
+</figure>
+<dl>
+<dt>1 &nbsp; Watch hours or views?</dt>
+<dd>Choosing watch hours settles four readings at once. Night Train leads with 1,600 hours and qualifies under every filter.</dd>
+<dt>2 &nbsp; If views, do Shorts count?</dt>
+<dd>If yes, Paper Plane leads with 90,000 views. It was released in June, so both date rules give the same result.</dd>
+<dt>3 &nbsp; If long videos only, can older releases win?</dt>
+<dd>If yes, Tide Pool wins with 46,000 views. Otherwise Lighthouse wins with 28,000.</dd>
+</dl>
+<details><summary>What makes that strategy optimal here?</summary>
+<p>At each fork, try every unanswered question. Count one for asking it, then add the average cost of its two branches, weighted by how many readings each branch contains. A branch costs zero when all remaining readings return the same set of winners. The page calculates this recursively.</p>
+<p>Each question resolves one field and costs the same. The answers are accurate, all eight readings have equal weight, and the only result required is the winning title or tied titles. The worst case still takes three questions. A menu showing all four conditional answers could avoid another turn entirely.</p>
+<p>Revenue, retention and subscriber growth are outside this model. The June interval is fixed to the calendar month in UTC. Replace the assumptions, and the shortest route can change.</p></details>
+</div></section>
+<section><div><div class="kicker">02 &nbsp; / &nbsp; What language can fix</div><h2>A clear sentence can still mislead.</h2>
+<p class="intro">“I photographed the owl with the camera” has two readings. “Rank by views” has a different problem. Which views enter the count?</p></div>
+<div><p>Controlled natural language restricts vocabulary or grammar. An attachment rule can specify which part of a sentence the phrase “with the camera” modifies.</p>
+<div class="comp"><div><b>The instrument</b>I used the camera to photograph the owl.</div><div><b>The subject</b>The owl was carrying the camera when I photographed it.</div></div>
+<p>Some controlled languages help people read instructions. Others define how a machine must interpret each accepted sentence. Attempto Controlled English uses explicit interpretation rules. A consistent parser can still choose a reading that surprises the writer. <a href="#s2">[2]</a> <a href="#s3">[3]</a></p>
+<h3>Different gaps need different repairs</h3>
+<dl><dt>Ambiguity &nbsp; / &nbsp; Several readings</dt><dd>“Last month’s videos” could mean videos released in June or videos viewed in June. Show one older video that would change the answer.</dd>
+<dt>Vagueness &nbsp; / &nbsp; A fuzzy boundary</dt><dd>“A short video” needs a cut-off if length matters. A platform’s format label and a duration test are different definitions.</dd>
+<dt>Missing evidence &nbsp; / &nbsp; A fact is unavailable</dt><dd>The watch-hour column is missing. Read the authorised source if available. A blank cell cannot justify a zero.</dd>
+<dt>Conflict &nbsp; / &nbsp; Conditions cannot all hold</dt><dd>“Return one title” and “return all tied titles” conflict on a tie. Show the tie and resolve the priority before selecting.</dd>
+<dt>Discretion &nbsp; / &nbsp; Several answers are welcome</dt><dd>“Choose any two different openings” delegates a choice. A useful agent can make it without asking which one the author secretly prefers.</dd></dl>
+<p>Ordinary speech is economical when both people share context. A useful design for AI keeps that economy and makes the hidden assumptions inspectable when they affect the result. <a href="#s1">[1]</a></p>
+</div></section>
+<section><div><div class="kicker">03 &nbsp; / &nbsp; A small language</div><h2>Let the agent write the precise version.</h2><p class="intro">You speak normally. The agent shows what it would count, what it would leave out and how you could spot a mistake.</p></div>
+<div>
+<p>Open “See the controlled English” below the experiment to see your choices translated. Here is a fully specified example. This proposed dialect has six lines in a fixed order. Each line does one job. It only describes a ranking.</p>
+<pre class="sample"><strong>Use</strong> June original.
+<strong>Consider</strong> long videos.
+<strong>Allow</strong> any release date.
+<strong>Rank by</strong> June views.
+<strong>Return</strong> every leader.
+<strong>Show</strong> titles and scores.</pre>
+<p><b>Show what the rule changes.</b> Tide Pool wins with 46,000 views. Paper Plane had 90,000, but it is a Short. Requiring a June release would switch the winner to Lighthouse.</p>
+<details><summary>See the exact vocabulary and failure cases</summary>
+<p>Use the six lines above in order. Each choice below replaces the words after the bold verb and ends with a full stop. The examples on this page use an invented, closed vocabulary.</p>
+<dl>
+<dt>Use</dt><dd>June original / June with Tide Pool rising / June with Night Train leading. These name the three fictional tables above.</dd>
+<dt>Consider</dt><dd>long videos / both formats / unresolved.</dd>
+<dt>Allow</dt><dd>any release date / June releases only / unresolved.</dd>
+<dt>Rank by</dt><dd>June views / June watch hours / unresolved.</dd>
+<dt>Return</dt><dd>every leader. Select all eligible rows with the largest score. No eligible rows gives an empty answer.</dd>
+<dt>Show</dt><dd>titles / titles and scores. A score includes the metric and unit.</dd></dl>
+<p>Expand each unresolved field into both alternatives. Compare the <em>requested output</em> for every completion. If they agree, report that output and the open choices. If they differ, present the alternatives or ask. Treat missing required data as unknown. Reject duplicates, unsupported terms and contradictions. No line grants permission for an external action.</p>
+<p>The controls implement both output choices for the three tables. The six-line text is a design specification. The companion Python command parses the six-line dialect. The page works offline from the controls.</p></details>
+<div class="callout"><b>Try a stronger requirement.</b>Choose “Night Train leads” and leave all three questions open. Switch from “Title” to “Title and score”. Even when Night Train wins under all eight rules, its score could be 104,000 views or 1,600 hours. Asking for the score changes what the agent needs to know.</div>
+</div></section>
+<section><div><div class="kicker">04 &nbsp; / &nbsp; Delegation</div><h2>What can an agent do before you reply?</h2><p class="intro">Keep a question open only as long as the next useful step still fits every plausible reading.</p></div>
+<div>
+<p>If you ask for a shortlist of “the cheapest suppliers”, the agent can calculate unit prices and delivered totals from the same permitted quotes. It can show the first place where those rankings disagree.</p>
+<div class="comp"><div><b>Supplier A</b>$80 a unit, plus $50 delivery for one unit. Total $130.</div><div><b>Supplier B</b>$95 a unit, delivered free. Total $95.</div></div>
+<p>“For a one-unit order, should B beat A once delivery is included?” A concrete case makes the distinction visible. If both rankings are short, give both. Neither calculation gives the agent permission to buy.</p>
+<h3>Sometimes even pairwise agreement misleads</h3>
+<p>Three possible briefs permit different drafts. The first allows A or B, the second B or C, the third A or C. Every pair shares an option. No single draft satisfies all three. Check the intersection across the whole set before claiming a shared answer.</p>
+<h3>Open questions need different labels</h3>
+<dl><dt>Unknown</dt><dd>The answer matters and evidence is missing. Look it up within scope or ask whoever can supply it.</dd><dt>Free to choose</dt><dd>The person explicitly delegated this decision. Exercise judgement within the boundaries.</dd><dt>Irrelevant here</dt><dd>The choice cannot change this particular result. Keep it open when you save a reusable rule.</dd><dt>Forbidden</dt><dd>The proposed step is out of bounds even if everyone understands it. A prediction about intent cannot authorise it.</dd></dl>
+<p>A brief asking for three radically different endings already grants freedom over the plot. Asking the writer to specify each ending before drafting would defeat the purpose.</p>
+</div></section>
+<section><div><div class="kicker">05 &nbsp; / &nbsp; Research directions</div><h2>Six research questions.</h2><p class="intro">Can someone judge a borderline example more easily than they can define a whole category?</p></div>
+<div class="ideas">
+<div><h3>01 &nbsp; Ask about the exception</h3><p>When someone says “clean up old drafts”, show the oldest draft still linked by a live page. Ask whether it belongs in the proposed list. Keep the work at preview. Example-based questions have a precedent in programming by example. <a href="#s4">[4]</a></p></div>
+<div><h3>02 &nbsp; Save the disagreement with the definition</h3><p>Keep a positive case, a near miss and the decision that separated them. If a future tool changes its meaning of “draft”, replay those cases before relying on the new tool.</p></div>
+<div><h3>03 &nbsp; Search for the cheapest observation</h3><p>Two theories predict the same measurements so far. Find the least costly observation on which their predictions diverge. If there is none in the available data, report what the theories agree on and what remains undecidable.</p></div>
+<div><h3>04 &nbsp; Test what survives a handover</h3><p>Give one agent the full conversation and another a short handover. Ask which items each would change. Compare the actual lists, especially exceptions, before trusting the summary.</p></div>
+<div><h3>05 &nbsp; Protect creative uncertainty</h3><p>For “make the ending surprising”, hold the established facts fixed. Try a reversal of motive, a change of narrator and a shift in time. Let the author compare the actual endings. A precise word count cannot stand in for surprise.</p></div>
+<div><h3>06 &nbsp; Let a simulation invent its vocabulary</h3><p>Give two agents a world with several blue objects, a cost per word and different views of the room. Change which features they share. Test whether they invent a word for “the one you can see but I can’t”. Compare successful references, message length and repairs.</p></div>
+</div></section>
+<section><div><div class="kicker">06 &nbsp; / &nbsp; Testing the idea</div><h2>Can you predict the action?</h2><p class="intro">Ask two people if an instruction is clear and both may say yes. Ask them to mark the rows they expect to change and the disagreement becomes measurable.</p></div>
+<div><p>Before showing an agent’s response, have the task owner privately mark acceptable outputs, forbidden effects and genuinely open choices. Use fresh tasks from several domains, including clear requests and tasks where ambiguity is intentional.</p>
+<h3>Compare four conditions</h3>
+<ol style="padding-left:1.25rem"><li>Ordinary instructions.</li><li>A controlled restatement.</li><li>The restatement plus a contrasting example.</li><li>Both, with questions limited to consequential differences.</li></ol>
+<p style="margin-top:1rem">Give each condition the same evidence, tools, model and time allowance. Permit clarification throughout. Randomise assignment across matched tasks. Keep expected results out of the agent’s context. Use a sandbox for actions.</p>
+<p>Count wrong actions, useful completions, correction time, avoidable interruptions and the user’s ability to predict the result. Score creative variety separately. A method that avoids errors by doing nothing has failed.</p>
+<div class="callout"><b>When would plain English suffice?</b>If one plain sentence and a preview work as well, use them. Reserve the formal dialect for decisions that recur, transfer between people or carry a high cost of misunderstanding.</div>
+<p class="caption">This is a proposed study. The experiment above enumerates rules in a toy world. It cannot show that people or language models will find all the relevant readings. Existing work on tool use gives a reason to test clarification, with its own benchmark and evaluation limits. <a href="#s5">[5]</a></p>
+</div></section>
+
+</main>
+<footer><div class="eyebrow">Reading notes &nbsp; / &nbsp; Evidence and limits</div>
+<p>The channel data are fictional. The six-line language is a proposal. The Python package reproduces both the decisions and the question costs.</p>
+<ol>
+<li id="s1"><a href="https://doi.org/10.1016/j.cognition.2011.10.004">Piantadosi, Tily &amp; Gibson, 2012</a>. Why efficient communication can reuse words when context carries information. Their linguistic evidence does not measure agent performance.</li>
+<li id="s2"><a href="https://aclanthology.org/J14-1005/">Kuhn, 2014</a>. A survey of 100 English-based controlled languages. Precision, expressiveness, naturalness and simplicity vary independently enough to merit separate consideration.</li>
+<li id="s3"><a href="https://nlp.stanford.edu/nlaspAbs/fuchs.shtml">Fuchs on Attempto Controlled English</a>. A formal interpretation can sit beneath familiar-looking prose. The ranking dialect here is an independent proposal.</li>
+<li id="s4"><a href="https://www.microsoft.com/en-us/research/publication/user-interaction-models-for-disambiguation-in-programming-by-example/">Mayer and colleagues, 2015</a>. Directed examples helped participants disambiguate synthesised programs. Transfer to open-ended instructions remains a hypothesis.</li>
+<li id="s5"><a href="https://aclanthology.org/2025.emnlp-main.1104/">Wang and colleagues, 2025</a>. In a tool-use benchmark, agents sometimes supplied missing arguments themselves. The authors tested an approach that asks users for missing information.</li>
+<li id="s6"><a href="https://www.nature.com/articles/s41598-024-74693-x">Scientific Reports, 2024</a>. The introduction discusses Bruner and Minturn’s letter–number figure. The crossing sequences here are an illustration, not a replication of an experiment.</li>
+<li id="s7"><a href="https://plato.stanford.edu/entries/ambiguity/">Stanford Encyclopedia of Philosophy, Ambiguity</a>. A narrower linguistic account distinguishes multiple meanings from related phenomena such as vagueness.</li>
+<li id="s8"><a href="https://plato.stanford.edu/entries/hermeneutics/">Hermeneutics, section 1.3</a>. How parts and wholes can inform one another in interpretation.</li>
+<li id="s9"><a href="https://plato.stanford.edu/entries/scientific-underdetermination/">Underdetermination of Scientific Theory</a>. More than one explanation can fit the available evidence.</li>
+<li id="s10"><a href="https://pubmed.ncbi.nlm.nih.gov/15695180/">The Necker cube and perceptual reversal</a>. One ambiguous figure can lead to different percepts.</li>
+<li id="s11"><a href="https://plato.stanford.edu/entries/beauvoir/">Simone de Beauvoir</a>. On the lived tension between freedom, situation and other people.</li>
+</ol></footer>
+
+<script>
+const films = [
+  {title:'Lighthouse',kind:'long',new:true,views:28000,hours:980},
+  {title:'Night Train',kind:'long',new:true,views:16000,hours:1600},
+  {title:'Tide Pool',kind:'long',new:false,views:46000,hours:1150},
+  {title:'Paper Plane',kind:'short',new:true,views:90000,hours:300}
+];
+const axes = [
+  {key:'metric',label:'Measure',terms:['Watch hours','Views'],ask:'Should we count watch hours or views?'},
+  {key:'format',label:'Format',terms:['Both formats','Long only'],ask:'Should Shorts compete with long videos?'},
+  {key:'cohort',label:'Release',terms:['Any date','June only'],ask:'Can an older release win on its June performance?'}
+];
+const changes = ['Original','Tide Pool rises','Night Train leads'];
+const cases = [films, films.map(f=>f.title==='Tide Pool'?{...f,hours:2100}:f), films.map(f=>f.title==='Night Train'?{...f,views:104000}:f)];
+function enumerate(data, filters, scored=false) {
+  if(!data.length || new Set(data.map(f=>f.title)).size!==data.length ||
+    data.some(f=>typeof f.title!=='string'||!f.title.trim()||!['long','short'].includes(f.kind)||typeof f.new!=='boolean'||
+    [f.views,f.hours].some(v=>!Number.isFinite(v)||v<0))) throw Error('Incomplete or invalid example');
+  if(filters.length!==axes.length||filters.some(v=>![-1,0,1].includes(v))) throw Error('Unknown choice');
+  let options = [[]];
+  filters.forEach(v=>{options=options.flatMap(row=>(v===-1?[0,1]:[v]).map(c=>row.concat(c)))});
+  return options.map(bits=>{
+    const [m,f,c]=bits, field=m?'views':'hours';
+    const eligible=data.filter(x=>(!f||x.kind==='long')&&(!c||x.new));
+    const best=Math.max(...eligible.map(x=>x[field]));
+    const titles=eligible.filter(x=>x[field]===best).map(x=>x.title).sort();
+    const score=scored&&titles.length ? best.toLocaleString('en-US')+' '+(m?'views':'watch hours'):'';
+    return {bits,titles,score,id:JSON.stringify([titles,score])};
+  });
+}
+function solve(rows) {
+  const distinct=new Set(rows.map(x=>x.id)).size;
+  if(distinct===1)return {mean:0,worst:0,axis:null,distinct};
+  let plan=null;
+  axes.forEach((axis,i)=>{
+    const sets=[0,1].map(n=>rows.filter(r=>r.bits[i]===n));
+    if(sets.some(s=>!s.length))return;
+    const sub=sets.map(s=>solve(s));
+    const mean=1+sub.reduce((n,r,j)=>n+r.mean*sets[j].length/rows.length,0);
+    const worst=1+Math.max(...sub.map(r=>r.worst));
+    if(!plan || mean<plan.mean || (mean===plan.mean && worst<plan.worst))plan={mean,worst,axis:i,distinct};
+  });
+  return plan;
+}
+
+function describe(index, options, scored){
+  const nouns=['June original','June with Tide Pool rising','June with Night Train leading'];
+  const text=[['unresolved','June watch hours','June views'],
+              ['unresolved','both formats','long videos'],
+              ['unresolved','any release date','June releases only']];
+  const [metric,format,release]=options.map((n,i)=>text[i][n+1]);
+  return ['Use '+nouns[index] +'.','Consider '+format+'.','Allow '+release+'.','Rank by '+metric+'.',
+          'Return every leader.',scored?'Show titles and scores.':'Show titles.'].join('\n');
+}
+
+const get = id=>document.getElementById(id);
+const nameNum = n=>n.toLocaleString('en-US');
+const exampleNotes=['With Watch hours selected, try “Tide Pool rises”.','Only Tide Pool changes, from 1,150 to 2,100 hours.','Only Night Train changes, from 16,000 to 104,000 views. Try “Title and score”.'];
+function radio(parent,key,legend,choices,first) {
+  const group=document.createElement('fieldset');
+  const head=document.createElement('legend');
+  head.textContent=legend;group.append(head);
+  const line=document.createElement('div');line.className='switch'+(choices.length===2?' pair':'');
+  choices.forEach((term,i)=>{
+    const lab=document.createElement('label');
+    const input=document.createElement('input');
+    input.type='radio';input.name=key;input.id=key+i;input.value=String(first+i);input.checked=i===0;
+    input.autocomplete='off';input.addEventListener('change',render);
+    lab.append(input,document.createTextNode(term));line.append(lab);
+  });
+  group.append(line);get(parent).append(group);
+}
+function chosen(key){return Number(document.querySelector('input[name="'+key+'"]:checked').value)}
+function render(){
+  const index=chosen('world'),data=cases[index],scored=chosen('show')===1;
+  const options=axes.map(a=>chosen(a.key));
+  const rows=enumerate(data,options,scored),plan=solve(rows);
+  const titles=new Set(rows.flatMap(row=>row.titles));
+  const rank=get('ranking').tBodies[0];
+  data.forEach((film,i)=>{
+    const tr=rank.rows[i];
+    const wins=rows.filter(r=>r.titles.includes(film.title)).length;
+    for (const [j,k] of [[1,'views'],[2,'hours']]) {
+      tr.cells[j].textContent=nameNum(film[k]);
+      tr.cells[j].classList.toggle('changed',film[k]!==films[i][k]);
+    }
+    tr.cells[3].innerHTML='<span class="win"><span class="marks" aria-hidden="true">'+'<span class="mark"></span>'.repeat(wins)+'</span>'+wins+'</span>';
+    tr.classList.toggle('sole',wins===rows.length);
+  });
+  const total=rows.length+' reading'+(rows.length===1?'':'s');
+  const yes=plan.distinct===1;
+  const first=rows[0];
+  const answer=yes?first.titles.join(' and ')+(first.score?' — '+first.score:''):
+        titles.size===1?first.titles[0]+', two possible scores':total+', '+titles.size+' winners';
+  get('answer').textContent=answer;
+  get('quick').textContent=answer;
+  let hint=yes ? (rows.length===1?'All three choices are set.': 'All '+rows.length+' remaining readings agree on the requested output. You can stop here.') :
+    axes[plan.axis].ask;
+  if(!yes && titles.size===1)hint='The title is settled. '+axes[plan.axis].ask;
+  get('advice').textContent=hint;
+  get('hint').textContent=index===0&&options[0]===1?'Try “Night Train leads” to change the view count.':exampleNotes[index];
+  get('readout').textContent='See the controlled English and '+total;
+  get('draft').textContent=describe(index,options,scored);
+  get('expect').textContent=yes?(rows.length===1?'The rule is fully specified.':'No further question is needed for this output. The rules below still differ.'):
+    'Assuming equal weight per reading, the shortest strategy needs '+plan.mean+' more question'+(plan.mean===1?'':'s')+' on average (up to '+plan.worst+'). Each question settles one choice.';
+  get('variants').replaceChildren();
+  rows.forEach(r=>{
+    const tr=document.createElement('tr');
+    [...r.bits.map((v,i)=>axes[i].terms[v]),r.titles.join(' and ')+(r.score?' — '+r.score:'')].forEach((t,i)=>{
+      const cell=document.createElement(i?'td':'th');cell.textContent=t;if(!i)cell.scope='row';tr.append(cell);
+    });
+    get('variants').append(tr);
+  });
+}
+axes.forEach(a=>radio('controls',a.key,a.label,['Open',...a.terms],-1));
+radio('controls','show','What goes on the slide?',['Title','Title and score'],0);
+radio('conditions','world','Change one figure',changes,0);
+get('reset').addEventListener('click',()=>{
+  [...axes.map(a=>a.key),'world','show'].forEach(k=>get(k+'0').checked=true);
+  get('reason').open=false;render();
+});
+render();
+['panel','experiment','reason'].forEach(k=>get(k).hidden=false);
+
+const readings=[
+  'Across, it completes A, B, C. Down, it completes 12, 13, 14. Seeing the whole reveals why both readings work.',
+  'The neighbours suggest B. This crop makes the letter look obvious while hiding the number sequence.',
+  'The neighbours suggest 13. The very same strokes now complete a run of numbers.'
+];
+function showAngle(){
+  const view=chosen('angle');
+  get('across').style.visibility=view===2?'hidden':'visible';
+  get('down').style.visibility=view===1?'hidden':'visible';
+  get('meaning').textContent=readings[view];
+  get('symbolDesc').textContent=readings[view];
+}
+document.querySelectorAll('input[name="angle"]').forEach(el=>el.addEventListener('change',showAngle));
+showAngle();get('angle').hidden=false;
+</script>
+</body></html>

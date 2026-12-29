@@ -1,0 +1,6 @@
+Use June original.
+Consider unresolved.
+Allow unresolved.
+Rank by unresolved.
+Return every leader.
+Show titles.
