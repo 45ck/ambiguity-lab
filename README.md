@@ -6,6 +6,16 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Results across seven research directions
+
+[Read the second series](research/round2/README.md) for the experiments, counterexamples and remaining questions. The project now includes seven offline studies and reanalyses of AmbiEnt, Learning to Ask and HANNA.
+
+* **Where to rewrite.** In a replay of 542 annotation rows, rewriting when three votes disagreed produced 75.27% agreement on the other votes. Random selection at the same rewrite rate gave 72.92% in expectation. This measures agreement and can reward a shared mistake.
+* **When to ask.** On 50 archived requests with missing information, one tool agent succeeded on 25 with the clarification method and 13 without it. Recorded steps rose from 132 to 187.
+* **When to change the observation.** Two frequencies gave the same signs at every original sample time. Measuring at a different time resolved the ambiguity in the noiseless model.
+
+From a checkout, run `python3 -m research.round2.run` for all seven offline experiments. See [public input pins and reproduction instructions](research/round2/README.md#reproduce) to repeat the archival analysis.
+
 ## Try it in a minute
 
 Python 3.9 or newer. The source runs with the standard library. No keys, account, model or installation required.
@@ -20,7 +30,7 @@ python3 -m ambiguity_lab scope
 
 The first command starts with eight interpretations. The second leaves four of them open and still resolves the requested title to **Night Train**. The last command finds a scene where every reviewer read some paper yet no single paper was read by everyone.
 
-## Early finding
+## First series
 
 When should the next question depend on the previous answer? We computed minimum expected question counts for every binary decision on three and four independent fair bits. Each question reveals one bit at unit cost. Every policy must get every answer right.
 
@@ -29,7 +39,7 @@ When should the next question depend on the previous answer? We computed minimum
 | Three bits | 256 | 24 | 0 |
 | Four bits | 65,536 | 35,416 | 13,792 |
 
-In each of those 13,792 four-bit cases the gain over the stronger baseline was exactly **one quarter of a question on average**. The result is exhaustive for these finite models. It makes no prediction about the proportion of real conversations that would benefit.
+In each of those 13,792 four-bit cases the gain over the stronger baseline was exactly **one quarter of a question on average**. The result is exhaustive for these finite models. [Unequal probabilities change the three-bit result](research/round2/README.md#3-clarification). It makes no prediction about the proportion of real conversations that would benefit.
 
 [Read the calculation, independent check and limits](research/FINDINGS.md) or [inspect the machine-readable results](research/results.json).
 
@@ -64,6 +74,6 @@ An optional Node.js test checks the offline explorer against Python. All other t
 
 ## Scope
 
-Ambiguity Lab is an exact reference tool for small, explicit cases. People supply the candidate readings, observation model and acceptable outcomes. An omitted reading, mistaken label or noisy answer can overturn the conclusion. The program cannot infer arbitrary intent from free text, confer authority or execute actions. Tests and examples use synthetic data. The research programme distinguishes computed results from hypotheses for future studies.
+Ambiguity Lab is an exact reference tool for small, explicit cases. People supply the candidate readings, observation model and acceptable outcomes. An omitted reading, mistaken label or noisy answer can overturn the conclusion. The program cannot infer arbitrary intent from free text, confer authority or execute actions. The offline solver examples are synthetic. The second series separately analyses archived judgements. The research programme distinguishes computed results from hypotheses for future studies.
 
 Released under the [MIT License](LICENSE).

@@ -1,6 +1,8 @@
 # Proposed evaluation of human and AI clarification
 
-**Status** — Design only. No people recruited, models queried or external actions performed for this study. The interactive example and deterministic tests are development fixtures.
+**Evidence to date.** [The executable sandbox](round2/clarification.py) ran 11 policies over all seven case families under two information conditions. [The archived comparisons](round2/README.md#3-clarification) analyse six existing tool-agent evaluations. These runs test decisions and historical associations. The prospective, randomised wording trial below has no participants or new model runs yet.
+
+**What the sandbox can measure.** The environment supplies exact acceptable outputs, retrieval results and deterministic user replies. It scores success, prohibitions, abandonment, user questions, lookups and an assumed time cost. Its forecast assumes the default private preference. A policy that ignores a user's choice can be predictable and still wrong. The simulation cannot evaluate whether the wording below changes behaviour or whether anyone would welcome an interruption.
 
 ## Question
 

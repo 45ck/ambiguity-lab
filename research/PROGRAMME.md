@@ -1,6 +1,6 @@
 # Research programme
 
-The question connecting these projects is **which distinctions must an observer recover to answer well, and which should remain open?** A programme item is open unless the linked evidence says precisely what was computed. Findings from a cited paper and results of this repository are separate.
+The question connecting these projects is **which distinctions must an observer recover to answer well, and which should remain open?** [The second series](round2/README.md) examines every direction below. The original questions are preserved alongside the results and limits. Findings from a cited paper and results of this repository are separate.
 
 ## 1. Whole, view and perspective
 
@@ -8,7 +8,9 @@ The row and column in the [explorer](../docs/explorer.html) share one mark. The 
 
 **Computed.** The vocabulary and omitted-world studies distinguish learning within a fixed model from gaining another description. The fieldwork example separates shape identification from choosing a stand.
 
-**Open experiment.** Construct two observation tables for the same world IDs. Compare the joint partition with each single view. Add a redundant sensor, then a genuinely complementary sensor. With exact, aligned data, adding a view cannot reduce the common output set for a fixed true state. Test what breaks after swapping two IDs, withholding a view or revealing a previously absent world. Record false settlements and worlds left out. Preserve a counterexample where two observers agree for the wrong reason.
+**[Second series](round2/README.md#1-perspective).** Two views jointly resolved 540 models that neither could resolve alone across every state. Mistaken joins and missing candidates produced false agreement. A real sensor study remains open.
+
+**Original research question.** Construct two observation tables for the same world IDs. Compare the joint partition with each single view. Add a redundant sensor, then a genuinely complementary sensor. With exact, aligned data, adding a view cannot reduce the common output set for a fixed true state. Test what breaks after swapping two IDs, withholding a view or revealing a previously absent world. Record false settlements and worlds left out. Preserve a counterexample where two observers agree for the wrong reason.
 
 ## 2. Ambiguous language, scope and formalisation
 
@@ -16,7 +18,9 @@ The row and column in the [explorer](../docs/explorer.html) share one mark. The 
 
 **Computed.** The six-line compiler enumerates completions and rejects unsupported clauses. The scope study constructs a minimal relation separating two interpretations of a quantified sentence.
 
-**Open experiment.** For each new construction, publish two logical forms, an example that fails to distinguish them and a minimal example that does. Extend to negation, collective versus distributive predicates, attachment, pronouns, temporal cut-offs and units. Compare evidence that models can predict preferred readings on [scope tasks](https://aclanthology.org/2024.tacl-1.41/) with difficulty generating different valid readings on [AmbiEnt](https://aclanthology.org/2023.emnlp-main.51/). Score finding alternatives separately from choosing the most likely one. Never assume a dataset is licensed for redistribution.
+**[Second series](round2/README.md#2-language).** Seven countermodels, lexical retrieval, archived generation, probe consistency and a split-vote rewrite test. Free generation of semantically valid alternatives still needs independent review.
+
+**Original research question.** For each new construction, publish two logical forms, an example that fails to distinguish them and a minimal example that does. Extend to negation, collective versus distributive predicates, attachment, pronouns, temporal cut-offs and units. Compare evidence that models can predict preferred readings on [scope tasks](https://aclanthology.org/2024.tacl-1.41/) with difficulty generating different valid readings on [AmbiEnt](https://aclanthology.org/2023.emnlp-main.51/). Score finding alternatives separately from choosing the most likely one. Never assume a dataset is licensed for redistribution.
 
 ## 3. Clarification, cost and automation
 
@@ -24,7 +28,9 @@ The row and column in the [explorer](../docs/explorer.html) share one mark. The 
 
 **Computed.** The planner compares expected and worst-case cost with an entropy heuristic, fixed query sets and identity recovery. The parity example shows a useful pair of questions whose members have no immediate predictive value. The [ordering study](FINDINGS.md) separates early stopping from changing the next question.
 
-**Open experiment.** Run the [agent protocol](PROTOCOL.md). Compare asking, retrieving, offering conditional outputs and making reversible preparations. Include a no-question control. Evaluate the user's effort, evidence availability and accuracy of their expectation about what will happen.
+**[Second series](round2/README.md#3-clarification).** Eleven simulated strategies, eight cost and probability settings and six comparisons of archived agent evaluations. User time, expectation and prospective prompt effects remain open.
+
+**Original research question.** Run the [agent protocol](PROTOCOL.md). Compare asking, retrieving, offering conditional outputs and making reversible preparations. Include a no-question control. Evaluate the user's effort, evidence availability and accuracy of their expectation about what will happen.
 
 ## 4. Discovery and the limits of observation
 
@@ -32,7 +38,9 @@ The row and column in the [explorer](../docs/explorer.html) share one mark. The 
 
 **Computed.** Two causal models agree on observed pairs but predict different consequences of one simulated intervention. The solver returns an obstruction if even the full observation vector cannot settle a decision.
 
-**Open experiment.** Given finite predictions and measurement costs, find the cheapest experiment that can distinguish decision-relevant theories. Compare it with identifying every theory. Then introduce measurement error, repeated readings and missing models. Start with synthetic physical systems such as oscillators. Report the conditional model and residual alternatives. No real intervention follows from a simulated calculation.
+**[Second series](round2/README.md#4-discovery).** Noisy and repeated measurements, a withheld frequency and a new sampling time. The result is conditional on the oscillator model.
+
+**Original research question.** Given finite predictions and measurement costs, find the cheapest experiment that can distinguish decision-relevant theories. Compare it with identifying every theory. Then introduce measurement error, repeated readings and missing models. Start with synthetic physical systems such as oscillators. Report the conditional model and residual alternatives. No real intervention follows from a simulated calculation.
 
 ## 5. How vocabularies emerge
 
@@ -40,13 +48,17 @@ The row and column in the [explorer](../docs/explorer.html) share one mark. The 
 
 **Computed.** Exhaustive four-object code search establishes the smallest one-token alphabet given different listener views. Learning a dictionary and identifying an object are separate.
 
-**Open experiment.** Let two agents negotiate words for objects while seeing different properties. Charge for tokens, errors and repairs. Change their shared context after learning. Compare learned codes with the exact small-case optimum, a fixed dictionary and an ungrounded control. Test whether relational descriptions emerge. Repeat with new object sets and swapped roles before attributing generalisation.
+**[Second series](round2/README.md#5-vocabulary).** Exact small codebooks, negotiation from every three-symbol starting table, changed views, swapped conventions and withheld objects. Transfer beyond this board is unknown.
+
+**Original research question.** Let two agents negotiate words for objects while seeing different properties. Charge for tokens, errors and repairs. Change their shared context after learning. Compare learned codes with the exact small-case optimum, a fixed dictionary and an ungrounded control. Test whether relational descriptions emerge. Repeat with new object sets and swapped roles before attributing generalisation.
 
 ## 6. Handover, policy drift and evidence
 
 **Computed.** A rule over 16 draft descriptions is compared with three lossy versions. A minimal two-example suite catches those particular changes. The overlap fixture shows why comparing only pairs of permissions fails.
 
-**Open experiment.** Store positive, negative and boundary examples alongside a definition. Change the classifier, reference date, tool vocabulary or visibility. Ask separate readers to predict the affected records from the original and the summary. Compare actual lists. Distinguish missing evidence, different interpretation, conflicting requirements and lack of authority. Hold back new mutations when designing the probes. A quoted command is evidence of text, never a new permission.
+**[Second series](round2/README.md#6-handover).** Two readers implemented as rules agree on 96 rows. Six tests catch only three of twelve new interaction errors. Human interpretation of summaries remains open.
+
+**Original research question.** Store positive, negative and boundary examples alongside a definition. Change the classifier, reference date, tool vocabulary or visibility. Ask separate readers to predict the affected records from the original and the summary. Compare actual lists. Distinguish missing evidence, different interpretation, conflicting requirements and lack of authority. Hold back new mutations when designing the probes. A quoted command is evidence of text, never a new permission.
 
 ## 7. Creativity, values and identity
 
@@ -54,9 +66,11 @@ Some ambiguity is welcome. A work can sustain several readings, and a person may
 
 **Computed.** A small constraint model counts how many distinct pairs of draft descriptors survive additional defaults. It says nothing about whether a reader enjoys them.
 
-**Open experiment.** Ask creators to mark factual constraints, preferences and deliberately open dimensions. Compare a fully prescribed brief, a free brief and a brief with only hard constraints. Blindly assess factual failures, meaningful differences and creator preference separately. Preserve dissenting judgements. If an apparent reduction in ambiguity merely suppresses valid viewpoints, count that cost.
+**[Second series](round2/README.md#7-creativity).** A finite brief model and analysis of 3,168 archived story-rating rows. The causal effect of brief constraints on real creators remains open.
 
-## Recommended sequence
+**Original research question.** Ask creators to mark factual constraints, preferences and deliberately open dimensions. Compare a fully prescribed brief, a free brief and a brief with only hard constraints. Blindly assess factual failures, meaningful differences and creator preference separately. Preserve dissenting judgements. If an apparent reduction in ambiguity merely suppresses valid viewpoints, count that cost.
+
+## Extending the experiments
 
 1. Add a small falsifying case and its expected answer before extending an algorithm.
 2. Stress the perfect-answer assumption with an explicit noisy channel, a new observation budget and abstention. Compare with [work on noisy active learning](https://arxiv.org/abs/1010.3091). Report expected loss and calibration separately from the exact solver's guarantees.

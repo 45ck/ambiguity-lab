@@ -1,0 +1,78 @@
+{
+  "crowdworker_annotations.jsonl": {
+    "sha256": "55b994228a59c026835473e053abe97726a08a1dcd6db08605a6e1493638bbc2",
+    "url": "https://raw.githubusercontent.com/alisawuffles/ambient/1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b/AmbiEnt/analysis/crowdworker_annotations.jsonl"
+  },
+  "dev.jsonl": {
+    "sha256": "741e83507c4f9f2d3e8ea3884f5f6f457d478ec3d3d055881d9ec784104d7c0d",
+    "url": "https://raw.githubusercontent.com/alisawuffles/ambient/1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b/AmbiEnt/dev.jsonl"
+  },
+  "flan-t5-xxl.jsonl": {
+    "sha256": "7a0946c69124c8581ddc15bfe9bd42172428d60b477fa430f2287c8c843169dd",
+    "url": "https://raw.githubusercontent.com/alisawuffles/ambient/1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b/results/TF_evaluation/flan-t5-xxl.jsonl"
+  },
+  "gen.jsonl": {
+    "sha256": "55cc55e8e4817ae6ecf294ed443345d372ce7a685a1869af0fb6b012a129fdec",
+    "url": "https://raw.githubusercontent.com/alisawuffles/ambient/1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b/results/generative_evaluation/gpt-4-n4.jsonl"
+  },
+  "gpt-4.jsonl": {
+    "sha256": "a8dfdbabf8b4404ea685fca4161e3ed2f5e79cb95b94a70c16b83f8abb9f2dc0",
+    "url": "https://raw.githubusercontent.com/alisawuffles/ambient/1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b/results/TF_evaluation/gpt-4.jsonl"
+  },
+  "haiku_CoT_inference_incorrect_evaluation_gpt4o.csv": {
+    "sha256": "7556c5878c49e72732460c7351fe1e1c42a4c98fe7b545350c0f185a9e8d825e",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_CoT_inference_incorrect_evaluation_gpt4o.csv"
+  },
+  "haiku_CoT_inference_incorrect_evaluation_withoutask_gpt4o.csv": {
+    "sha256": "828cdc26f697ca1eb56adf80701631e0b11a89b931b6c8d3955ea010ef12f0e1",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_CoT_inference_incorrect_evaluation_withoutask_gpt4o.csv"
+  },
+  "haiku_CoT_inference_missing_evaluation_gpt4o.csv": {
+    "sha256": "bc672a6cb5cbd3a2f48c31126273f0892feac8c5e43d9b2e256cab57c030b09f",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_CoT_inference_missing_evaluation_gpt4o.csv"
+  },
+  "haiku_CoT_inference_missing_evaluation_withoutask_gpt4o.csv": {
+    "sha256": "7c6262cc74db9707ed88f7a2ff4a576f3181997aa5ada08d008e5d6489e3a45f",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_CoT_inference_missing_evaluation_withoutask_gpt4o.csv"
+  },
+  "haiku_CoT_inference_unclear_evaluation_gpt4o.csv": {
+    "sha256": "df7d36252e5b7af8d77f4578df6a0b02c1136e38e64b1f48e3603658cc7d2d40",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_CoT_inference_unclear_evaluation_gpt4o.csv"
+  },
+  "haiku_CoT_inference_unclear_evaluation_withoutask_gpt4o.csv": {
+    "sha256": "aa825be2d8ab3b8633b56a79decbd41762f73a334cad86a53ba9aae21fcbc125",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_CoT_inference_unclear_evaluation_withoutask_gpt4o.csv"
+  },
+  "haiku_DFS_inference_incorrect_evaluation_gpt4o.csv": {
+    "sha256": "4e16e5082137f50c5bff8dd6b543241ede61117175257e8fdd87176833b55c35",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_DFS_inference_incorrect_evaluation_gpt4o.csv"
+  },
+  "haiku_DFS_inference_incorrect_evaluation_withoutask_gpt4o.csv": {
+    "sha256": "d3dd8fff754f7718644a1dcb1d52ab61c4a023ca6b3145a97fb8fe47c2a18ab9",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_DFS_inference_incorrect_evaluation_withoutask_gpt4o.csv"
+  },
+  "haiku_DFS_inference_missing_evaluation_gpt4o.csv": {
+    "sha256": "635603646709fd5fea3255e857d37d0e7dc9605802c31a95c50d4f3889060417",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_DFS_inference_missing_evaluation_gpt4o.csv"
+  },
+  "haiku_DFS_inference_missing_evaluation_withoutask_gpt4o.csv": {
+    "sha256": "3c9e2a5a32e6c34bd630ee2105a1f1675f21ebca10018bd267927c8468f665ca",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_DFS_inference_missing_evaluation_withoutask_gpt4o.csv"
+  },
+  "haiku_DFS_inference_unclear_evaluation_gpt4o.csv": {
+    "sha256": "baa60d2fe9f7db06da37079a9473ebdf025540dcc277cab678deb46e81f03f36",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_DFS_inference_unclear_evaluation_gpt4o.csv"
+  },
+  "haiku_DFS_inference_unclear_evaluation_withoutask_gpt4o.csv": {
+    "sha256": "b0ca8cca668042d354ce1c5bb022487a26a7f7cb911d4b3874b154322b00a6a0",
+    "url": "https://raw.githubusercontent.com/Mysterchan/learning_to_ask/2d192154762636ae6a44fc1b223518d7ba7b1053/data/result/claude_haiku/haiku_DFS_inference_unclear_evaluation_withoutask_gpt4o.csv"
+  },
+  "hanna.csv": {
+    "sha256": "ef59054d27fa32def06cfdc57243b1dd09c7e71f40b6d9d43fecfbf60e59026b",
+    "url": "https://raw.githubusercontent.com/dig-team/hanna-benchmark-asg/282f27536a5d05ad4ce14298abcd70c45668fed2/hanna_stories_annotations.csv"
+  },
+  "test.jsonl": {
+    "sha256": "f31fa1f24307ae6c4b4b25da1c0aae2193ccbe14252928c279fc909c950540df",
+    "url": "https://raw.githubusercontent.com/alisawuffles/ambient/1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b/AmbiEnt/test.jsonl"
+  }
+}

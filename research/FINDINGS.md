@@ -51,4 +51,6 @@ On three bits, the generic planner also beats a fixed **set** without early stop
 
 ## What could overturn the practical recommendation?
 
+[The second series](round2/README.md) now tests dependence, unequal costs, omitted alternatives, repeated errors and conditional responses. Its outcomes are specific to the stated models and archived tasks.
+
 Question costs may depend on who answers. Correlated attributes can change which order is good. An agent may fail to propose a key interpretation. A user may prefer two conditional answers over any interruption. Evaluate total correction time, wrong commitments and useful completions in the [proposed study](PROTOCOL.md) before claiming an improvement in real use.
