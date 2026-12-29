@@ -87,7 +87,7 @@ if __name__ == "__main__":
     cli.add_argument("checkpoint", choices=("small", "base"))
     cli.add_argument("--cache", type=Path, default=HERE/"cache")
     args = cli.parse_args()
-    outputs = greedy(args.cache, args.checkpoint)
     saved = json.loads((HERE/(args.checkpoint+".json")).read_text())
+    outputs = greedy(args.cache, args.checkpoint)
     print(json.dumps(dict(outputs=outputs, summary=summarise(outputs, saved["responses"])),
                      sort_keys=True, indent=2))

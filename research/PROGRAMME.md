@@ -2,6 +2,8 @@
 
 The question connecting these projects is **which distinctions must an observer recover to answer well, and which should remain open?** [The second series](round2/README.md) examines every direction below. The original questions are preserved alongside the results and limits. Findings from a cited paper and results of this repository are separate.
 
+[The third series](round3/README.md) tested additional human annotations, two local language model checkpoints, a live battery sensor and archived phone measurements. It includes an offline prospective pilot rehearsal. Human completion time, new participant outcomes and creator preferences remain open.
+
 ## 1. Whole, view and perspective
 
 The row and column in the [explorer](../docs/explorer.html) share one mark. The [letter–number paradigm](https://www.nature.com/articles/s41598-024-74693-x) and [Necker cube](https://pubmed.ncbi.nlm.nih.gov/15695180/) illustrate different ways in which a stimulus permits multiple readings. The computational analogue is a partition of candidate states by what an observer can distinguish.

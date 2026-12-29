@@ -1,0 +1,80 @@
+{
+  "mnli_m": {
+    "items": 1599,
+    "panels": {
+      "10": {
+        "baseline": "1821511/3957525",
+        "flag_rate": "4376756038923929/4613197470141260",
+        "flagged_disagreement": "24714684127824101798/52586723807671006935",
+        "flagged_share_of_disagreements": "398623937545550029/411473870800519618",
+        "jackknife_se": 0.000724474,
+        "lift_per_review": "4991813415635691246793/513859936140625189433175",
+        "random_captured": "419595224695598149301/960886543053725788500",
+        "targeted_captured": "398623937545550029/893993025866890950",
+        "unflagged_disagreement": "265565287269371506/946947932025410655"
+      },
+      "2": {
+        "baseline": "1821511/3957525",
+        "flag_rate": "1821511/3957525",
+        "flagged_disagreement": "4242279084/8657641783",
+        "flagged_share_of_disagreements": "4242279084/8657641783",
+        "jackknife_se": 0.001320453,
+        "lift_per_review": "1018935790112987/34262833797267075",
+        "random_captured": "3317902323121/15662004125625",
+        "targeted_captured": "1414093028/6270038775",
+        "unflagged_disagreement": "4415362699/10152474542"
+      },
+      "3": {
+        "baseline": "1821511/3957525",
+        "flag_rate": "3788167/5745740",
+        "flagged_disagreement": "10754327819/22047131940",
+        "flagged_share_of_disagreements": "96788950371/138522268528",
+        "jackknife_se": 0.001270533,
+        "lift_per_review": "160095190315109/5816805055389900",
+        "random_captured": "6900187860337/22738909693500",
+        "targeted_captured": "10754327819/33440206800",
+        "unflagged_disagreement": "41733318157/102537673740"
+      }
+    },
+    "votes": 159900
+  },
+  "snli": {
+    "items": 1514,
+    "panels": {
+      "10": {
+        "baseline": "213602/624525",
+        "flag_rate": "2684515630476061/3275976064631270",
+        "flagged_disagreement": "32927868072749634947/86011880800452994440",
+        "flagged_share_of_disagreements": "32927868072749634947/35899525977358933344",
+        "jackknife_se": 0.00190527,
+        "lift_per_review": "146131136359707016460153/3581104657126860423509400",
+        "random_captured": "286708953850473790861/1022964475881921948375",
+        "targeted_captured": "32927868072749634947/104962273110785890800",
+        "unflagged_disagreement": "2971657904609298397/18950392310332896360"
+      },
+      "2": {
+        "baseline": "213602/624525",
+        "flag_rate": "213602/624525",
+        "flagged_disagreement": "631145983/1522875459",
+        "flagged_share_of_disagreements": "631145983/1522875459",
+        "jackknife_se": 0.002500365,
+        "lift_per_review": "7653022359973/105674866225775",
+        "random_captured": "45625814404/390031475625",
+        "targeted_captured": "1262291966/8905101975",
+        "unflagged_disagreement": "1783458952/5859351057"
+      },
+      "3": {
+        "baseline": "213602/624525",
+        "flag_rate": "122648243/244813800",
+        "flagged_disagreement": "4910424841/11896879571",
+        "flagged_share_of_disagreements": "701489263/1160286064",
+        "jackknife_se": 0.002452768,
+        "lift_per_review": "525485803700783/7429898714078775",
+        "random_captured": "13098955000643/76446169222500",
+        "targeted_captured": "701489263/3392419800",
+        "unflagged_disagreement": "3211577607/11850059029"
+      }
+    },
+    "votes": 151400
+  }
+}

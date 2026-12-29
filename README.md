@@ -6,6 +6,16 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Fresh model runs, human judgements and sensor measurements
+
+[The third series](research/round3/README.md) tests what changes when we leave a perfect-answer simulator.
+
+* Changing answer order changed the selected meaning on 55 of 56 ordinary FLAN-T5 Small cases and all 56 Base cases. The effect of longer instructions differed between models.
+* In 311,300 archived human judgements, an initial disagreement helped identify items likely to divide two other readers. A [prospective pilot](research/round3/PILOT.md) is ready for evaluation with new participants. Only its scripted rehearsal has run.
+* A live ten-minute battery trace contained 12 updates in 121 polls. Joining recorded phone sensors helped at one sampling rate and hurt at another.
+
+[Reproduce the scores offline](research/round3/REPRODUCE.md) or run `python3 -m research.round3.compare` from the checkout. Downloading weights is optional.
+
 ## Results across seven research directions
 
 [Read the second series](research/round2/README.md) for the experiments, counterexamples and remaining questions. The project now includes seven offline studies and reanalyses of AmbiEnt, Learning to Ask and HANNA.

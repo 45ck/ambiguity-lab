@@ -1,0 +1,4 @@
+# Optional reproduction environment for fresh inference and the motion replay.
+numpy==2.3.5
+onnxruntime==1.22.1
+tokenizers==0.21.4

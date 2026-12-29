@@ -1,4 +1,4 @@
-"""Read only three battery fields. Output relative changes, never registry dumps."""
+"""Read three battery fields. Retain relative times and equality of measurements only."""
 
 import argparse
 import json
@@ -37,6 +37,13 @@ def capture(count=121, period=5):
         yield [round(time.monotonic() - origin, 2)] + [a-b for a, b in zip(item, first)]
 
 
+def anonymise(trace):
+    """Preserve equality of the two channels jointly, without saving electrical values."""
+    ids = {}
+    return [None if row is None else row[:2] + [ids.setdefault(tuple(row[2:]), len(ids))]
+            for row in trace]
+
+
 def analyse(trace):
     valid = [row for row in trace if row is not None]
     if len(valid) < 2:
@@ -57,6 +64,8 @@ def analyse(trace):
         samples = [r for r in trace[::step] if r is not None]
         policies[str(step)] = dict(polls=len(samples), updates=len({v[1] for v in samples}),
                                    distinct_pairs=len({tuple(v[2:]) for v in samples}))
+        policies[str(step)]["all_phase_counts"] = [
+            len({v[1] for v in trace[offset::step] if v is not None}) for offset in range(step)]
     return dict(summary=out, stride=policies)
 
 
@@ -64,4 +73,5 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--capture", action="store_true", required=True, help="sample every 5s for 10 minutes")
     cli.parse_args()
-    print(json.dumps(list(capture()), indent=1))
+    trace = anonymise(list(capture()))
+    print(json.dumps(dict(trace=trace, analysis=analyse(trace)), indent=1))

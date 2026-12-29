@@ -1,0 +1,14 @@
+{
+  "incomplete_sessions_rejected": 80,
+  "mode_counts": {
+    "controlled": 112,
+    "detailed": 112,
+    "example": 112,
+    "forced": 112,
+    "ordinary": 112
+  },
+  "new_participant_sessions": 0,
+  "slots": 80,
+  "synthetic": true,
+  "unique_assignments": 560
+}

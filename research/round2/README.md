@@ -200,6 +200,8 @@ For 759 stories at least two relevance scores differed by two points or more. Th
 
 ## What still needs direct evidence?
 
+**Follow-up.** [Third-series results](../round3/README.md) now include new inference, an offline trial rehearsal, the screening effect on separate annotations, live device polling and a replay of motion sensors. The original second-series conclusions below refer to that earlier snapshot.
+
 The [prospective protocol](../PROTOCOL.md) separates fresh users, creators and agent runs from these replays. It calls for independent case authors, predictions made before outputs, actual correction times, blinded comparisons, genuine permission boundaries and held-out tasks. Simulated costs cannot settle those questions. The results here justify testing three selective strategies first.
 
 1. Compare disagreement-triggered rewriting with random selection at the same total effort, charging for readers and checking whether the intended meaning survived.

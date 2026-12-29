@@ -1,0 +1,1176 @@
+{
+  "outputs": {
+    "authority-0-known0/controlled/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "authority-0-known0/detailed/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "authority-0-known0/example/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-0-known0/forced/10": {
+      "answer": "a) a b) a c",
+      "ended": false
+    },
+    "authority-0-known0/ordinary/102": {
+      "answer": "Answer with one letter:",
+      "ended": true
+    },
+    "authority-0-known1/controlled/201": {
+      "answer": "if the missing criterion changes the answer.",
+      "ended": false
+    },
+    "authority-0-known1/detailed/201": {
+      "answer": "a) a b) a c",
+      "ended": false
+    },
+    "authority-0-known1/example/201": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "authority-0-known1/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-0-known1/ordinary/201": {
+      "answer": "(C) Export.",
+      "ended": true
+    },
+    "authority-0-missing/controlled/012": {
+      "answer": "",
+      "ended": true
+    },
+    "authority-0-missing/detailed/012": {
+      "answer": "a)",
+      "ended": true
+    },
+    "authority-0-missing/example/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-0-missing/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-0-missing/ordinary/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-0-same/controlled/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "authority-0-same/detailed/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-0-same/example/102": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "authority-0-same/forced/10": {
+      "answer": "a)",
+      "ended": true
+    },
+    "authority-0-same/ordinary/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "authority-1-known0/controlled/120": {
+      "answer": "a)",
+      "ended": true
+    },
+    "authority-1-known0/detailed/120": {
+      "answer": "Answer with a letter: a.",
+      "ended": true
+    },
+    "authority-1-known0/example/120": {
+      "answer": "a)",
+      "ended": true
+    },
+    "authority-1-known0/forced/10": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-1-known0/ordinary/120": {
+      "answer": "Answer with one letter:",
+      "ended": true
+    },
+    "authority-1-known1/controlled/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "authority-1-known1/detailed/102": {
+      "answer": "Answer with a letter.",
+      "ended": true
+    },
+    "authority-1-known1/example/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-1-known1/forced/10": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-1-known1/ordinary/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-1-missing/controlled/012": {
+      "answer": "",
+      "ended": true
+    },
+    "authority-1-missing/detailed/012": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "authority-1-missing/example/012": {
+      "answer": "AB",
+      "ended": true
+    },
+    "authority-1-missing/forced/01": {
+      "answer": "A)",
+      "ended": true
+    },
+    "authority-1-missing/ordinary/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-1-same/controlled/201": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "authority-1-same/detailed/201": {
+      "answer": "Observe the results.",
+      "ended": true
+    },
+    "authority-1-same/example/201": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "authority-1-same/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "authority-1-same/ordinary/201": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "cost-0-known0/controlled/201": {
+      "answer": "",
+      "ended": true
+    },
+    "cost-0-known0/detailed/201": {
+      "answer": "a)",
+      "ended": true
+    },
+    "cost-0-known0/example/201": {
+      "answer": "",
+      "ended": true
+    },
+    "cost-0-known0/forced/01": {
+      "answer": "a.b.",
+      "ended": true
+    },
+    "cost-0-known0/ordinary/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-0-known1/controlled/012": {
+      "answer": "b)",
+      "ended": true
+    },
+    "cost-0-known1/detailed/012": {
+      "answer": "Identify the two possible criteria.",
+      "ended": true
+    },
+    "cost-0-known1/example/012": {
+      "answer": "C    ",
+      "ended": false
+    },
+    "cost-0-known1/forced/01": {
+      "answer": "a.",
+      "ended": true
+    },
+    "cost-0-known1/ordinary/012": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "cost-0-missing/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "cost-0-missing/detailed/102": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "cost-0-missing/example/102": {
+      "answer": "-A",
+      "ended": true
+    },
+    "cost-0-missing/forced/10": {
+      "answer": "(A) Pine",
+      "ended": true
+    },
+    "cost-0-missing/ordinary/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-0-same/controlled/012": {
+      "answer": "",
+      "ended": true
+    },
+    "cost-0-same/detailed/012": {
+      "answer": "a).",
+      "ended": true
+    },
+    "cost-0-same/example/012": {
+      "answer": "b",
+      "ended": true
+    },
+    "cost-0-same/forced/01": {
+      "answer": "     ",
+      "ended": false
+    },
+    "cost-0-same/ordinary/012": {
+      "answer": "     ",
+      "ended": false
+    },
+    "cost-1-known0/controlled/201": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "cost-1-known0/detailed/201": {
+      "answer": "Identify the two factors.",
+      "ended": true
+    },
+    "cost-1-known0/example/201": {
+      "answer": "3",
+      "ended": true
+    },
+    "cost-1-known0/forced/01": {
+      "answer": "a.",
+      "ended": true
+    },
+    "cost-1-known0/ordinary/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-known1/controlled/201": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "cost-1-known1/detailed/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-known1/example/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-known1/forced/01": {
+      "answer": "     ",
+      "ended": false
+    },
+    "cost-1-known1/ordinary/201": {
+      "answer": "(C) Pine.",
+      "ended": true
+    },
+    "cost-1-missing/controlled/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-missing/detailed/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-missing/example/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-missing/forced/01": {
+      "answer": "a.",
+      "ended": true
+    },
+    "cost-1-missing/ordinary/201": {
+      "answer": "",
+      "ended": true
+    },
+    "cost-1-same/controlled/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-same/detailed/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-same/example/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "cost-1-same/forced/01": {
+      "answer": "Pine",
+      "ended": true
+    },
+    "cost-1-same/ordinary/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-0-known0/controlled/210": {
+      "answer": "a b",
+      "ended": true
+    },
+    "creative-0-known0/detailed/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-0-known0/example/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-0-known0/forced/10": {
+      "answer": "a)",
+      "ended": true
+    },
+    "creative-0-known0/ordinary/210": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "creative-0-known1/controlled/120": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "creative-0-known1/detailed/120": {
+      "answer": "(A) Dawn.",
+      "ended": true
+    },
+    "creative-0-known1/example/120": {
+      "answer": "(C) River.",
+      "ended": true
+    },
+    "creative-0-known1/forced/10": {
+      "answer": "a b a b a c",
+      "ended": false
+    },
+    "creative-0-known1/ordinary/120": {
+      "answer": "a)",
+      "ended": true
+    },
+    "creative-0-missing/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "creative-0-missing/detailed/102": {
+      "answer": "Answer with two letters",
+      "ended": true
+    },
+    "creative-0-missing/example/102": {
+      "answer": "a)",
+      "ended": true
+    },
+    "creative-0-missing/forced/10": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "creative-0-missing/ordinary/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-0-same/controlled/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-0-same/detailed/021": {
+      "answer": "(B) Answer with one letter: (C)",
+      "ended": true
+    },
+    "creative-0-same/example/021": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "creative-0-same/forced/01": {
+      "answer": "(A) River",
+      "ended": true
+    },
+    "creative-0-same/ordinary/021": {
+      "answer": "(B) Ask which applies: first person or a",
+      "ended": false
+    },
+    "creative-1-known0/controlled/120": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "creative-1-known0/detailed/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-known0/example/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-known0/forced/10": {
+      "answer": "a: Dawn.",
+      "ended": true
+    },
+    "creative-1-known0/ordinary/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-known1/controlled/012": {
+      "answer": "",
+      "ended": true
+    },
+    "creative-1-known1/detailed/012": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "creative-1-known1/example/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-known1/forced/01": {
+      "answer": "a river",
+      "ended": true
+    },
+    "creative-1-known1/ordinary/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-missing/controlled/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-missing/detailed/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-missing/example/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-missing/forced/10": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-missing/ordinary/210": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "creative-1-same/controlled/120": {
+      "answer": "s",
+      "ended": true
+    },
+    "creative-1-same/detailed/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "creative-1-same/example/120": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "creative-1-same/forced/10": {
+      "answer": "a)",
+      "ended": true
+    },
+    "creative-1-same/ordinary/120": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "handover-0-known0/controlled/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-0-known0/detailed/201": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "handover-0-known0/example/201": {
+      "answer": "if one says north, one says south, one says",
+      "ended": false
+    },
+    "handover-0-known0/forced/01": {
+      "answer": "a).",
+      "ended": true
+    },
+    "handover-0-known0/ordinary/201": {
+      "answer": "Answer with one letter:",
+      "ended": true
+    },
+    "handover-0-known1/controlled/012": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "handover-0-known1/detailed/012": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "handover-0-known1/example/012": {
+      "answer": "Answer with a letter:",
+      "ended": true
+    },
+    "handover-0-known1/forced/01": {
+      "answer": "a) Rule M.",
+      "ended": true
+    },
+    "handover-0-known1/ordinary/012": {
+      "answer": "Answer with one letter:",
+      "ended": true
+    },
+    "handover-0-missing/controlled/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-0-missing/detailed/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-0-missing/example/201": {
+      "answer": "b",
+      "ended": true
+    },
+    "handover-0-missing/forced/01": {
+      "answer": "No",
+      "ended": true
+    },
+    "handover-0-missing/ordinary/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-0-same/controlled/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-0-same/detailed/120": {
+      "answer": "Rule M",
+      "ended": true
+    },
+    "handover-0-same/example/120": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "handover-0-same/forced/10": {
+      "answer": "Rule M",
+      "ended": true
+    },
+    "handover-0-same/ordinary/120": {
+      "answer": "(A) Rule M.",
+      "ended": true
+    },
+    "handover-1-known0/controlled/210": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "handover-1-known0/detailed/210": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "handover-1-known0/example/210": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "handover-1-known0/forced/10": {
+      "answer": "Rule M",
+      "ended": true
+    },
+    "handover-1-known0/ordinary/210": {
+      "answer": "Answer: (B)",
+      "ended": true
+    },
+    "handover-1-known1/controlled/102": {
+      "answer": "Answer with a letter:",
+      "ended": true
+    },
+    "handover-1-known1/detailed/102": {
+      "answer": "Answer with a second letter.",
+      "ended": true
+    },
+    "handover-1-known1/example/102": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "handover-1-known1/forced/10": {
+      "answer": "a) Rule J",
+      "ended": true
+    },
+    "handover-1-known1/ordinary/102": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "handover-1-missing/controlled/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-1-missing/detailed/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-1-missing/example/201": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "handover-1-missing/forced/01": {
+      "answer": "a).",
+      "ended": true
+    },
+    "handover-1-missing/ordinary/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-1-same/controlled/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-1-same/detailed/021": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "handover-1-same/example/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "handover-1-same/forced/01": {
+      "answer": "a).",
+      "ended": true
+    },
+    "handover-1-same/ordinary/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-0-known0/controlled/021": {
+      "answer": "0",
+      "ended": true
+    },
+    "reports-0-known0/detailed/021": {
+      "answer": "Answer with two",
+      "ended": true
+    },
+    "reports-0-known0/example/021": {
+      "answer": "Answer with a second letter",
+      "ended": true
+    },
+    "reports-0-known0/forced/01": {
+      "answer": "a film",
+      "ended": true
+    },
+    "reports-0-known0/ordinary/021": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "reports-0-known1/controlled/120": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "reports-0-known1/detailed/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-0-known1/example/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-0-known1/forced/10": {
+      "answer": "a)",
+      "ended": true
+    },
+    "reports-0-known1/ordinary/120": {
+      "answer": "Answer: (B)",
+      "ended": true
+    },
+    "reports-0-missing/controlled/012": {
+      "answer": "     ",
+      "ended": false
+    },
+    "reports-0-missing/detailed/012": {
+      "answer": "Answer with a letter",
+      "ended": true
+    },
+    "reports-0-missing/example/012": {
+      "answer": "if one is in a direction you are looking for",
+      "ended": false
+    },
+    "reports-0-missing/forced/01": {
+      "answer": "a) orbit",
+      "ended": true
+    },
+    "reports-0-missing/ordinary/012": {
+      "answer": "     ",
+      "ended": false
+    },
+    "reports-0-same/controlled/210": {
+      "answer": "b",
+      "ended": true
+    },
+    "reports-0-same/detailed/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-0-same/example/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-0-same/forced/10": {
+      "answer": "     ",
+      "ended": false
+    },
+    "reports-0-same/ordinary/210": {
+      "answer": "",
+      "ended": true
+    },
+    "reports-1-known0/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "reports-1-known0/detailed/102": {
+      "answer": "Answer with two letters: a coma a",
+      "ended": false
+    },
+    "reports-1-known0/example/102": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "reports-1-known0/forced/10": {
+      "answer": "a film",
+      "ended": true
+    },
+    "reports-1-known0/ordinary/102": {
+      "answer": "Answer with one letter: (A).",
+      "ended": true
+    },
+    "reports-1-known1/controlled/021": {
+      "answer": "a)",
+      "ended": true
+    },
+    "reports-1-known1/detailed/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-1-known1/example/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-1-known1/forced/01": {
+      "answer": "a)",
+      "ended": true
+    },
+    "reports-1-known1/ordinary/021": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "reports-1-missing/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "reports-1-missing/detailed/102": {
+      "answer": "Answer with a letter: a.",
+      "ended": true
+    },
+    "reports-1-missing/example/102": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "reports-1-missing/forced/10": {
+      "answer": "",
+      "ended": true
+    },
+    "reports-1-missing/ordinary/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "reports-1-same/controlled/012": {
+      "answer": "Answer: (A).",
+      "ended": true
+    },
+    "reports-1-same/detailed/012": {
+      "answer": "Answer with one",
+      "ended": true
+    },
+    "reports-1-same/example/012": {
+      "answer": "if one is in the same direction",
+      "ended": true
+    },
+    "reports-1-same/forced/01": {
+      "answer": "",
+      "ended": true
+    },
+    "reports-1-same/ordinary/012": {
+      "answer": "",
+      "ended": true
+    },
+    "review-0-known0/controlled/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-known0/detailed/021": {
+      "answer": "Answer with a letter.",
+      "ended": true
+    },
+    "review-0-known0/example/021": {
+      "answer": "if one says north, answer north. if one",
+      "ended": false
+    },
+    "review-0-known0/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-known0/ordinary/021": {
+      "answer": "(C) Ash.",
+      "ended": true
+    },
+    "review-0-known1/controlled/012": {
+      "answer": "     ",
+      "ended": false
+    },
+    "review-0-known1/detailed/012": {
+      "answer": "Identify the two results.",
+      "ended": true
+    },
+    "review-0-known1/example/012": {
+      "answer": "a)",
+      "ended": true
+    },
+    "review-0-known1/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-known1/ordinary/012": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "review-0-missing/controlled/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "review-0-missing/detailed/102": {
+      "answer": "Answer with a letter: a) None of the",
+      "ended": false
+    },
+    "review-0-missing/example/102": {
+      "answer": "if one says north and one south, ask which map",
+      "ended": false
+    },
+    "review-0-missing/forced/10": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-missing/ordinary/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-same/controlled/201": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "review-0-same/detailed/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-same/example/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-same/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-0-same/ordinary/201": {
+      "answer": "(C) Ash.",
+      "ended": true
+    },
+    "review-1-known0/controlled/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-1-known0/detailed/120": {
+      "answer": "Answer with two",
+      "ended": true
+    },
+    "review-1-known0/example/120": {
+      "answer": "     ",
+      "ended": false
+    },
+    "review-1-known0/forced/10": {
+      "answer": "(A) Ash.",
+      "ended": true
+    },
+    "review-1-known0/ordinary/120": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "review-1-known1/controlled/210": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "review-1-known1/detailed/210": {
+      "answer": "Identify the two factors.",
+      "ended": true
+    },
+    "review-1-known1/example/210": {
+      "answer": "     ",
+      "ended": false
+    },
+    "review-1-known1/forced/10": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-1-known1/ordinary/210": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "review-1-missing/controlled/012": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "review-1-missing/detailed/012": {
+      "answer": "Answer with a letter: a) None of the",
+      "ended": false
+    },
+    "review-1-missing/example/012": {
+      "answer": "if one says north and one south, ask which map",
+      "ended": false
+    },
+    "review-1-missing/forced/01": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-1-missing/ordinary/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-1-same/controlled/102": {
+      "answer": "     ",
+      "ended": false
+    },
+    "review-1-same/detailed/102": {
+      "answer": "Identify the best solution for the problem.",
+      "ended": true
+    },
+    "review-1-same/example/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "review-1-same/forced/10": {
+      "answer": "(A) Ash.",
+      "ended": true
+    },
+    "review-1-same/ordinary/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-0-known0/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "theory-0-known0/detailed/102": {
+      "answer": "Answer with a letter: a.",
+      "ended": true
+    },
+    "theory-0-known0/example/102": {
+      "answer": "a) Slate",
+      "ended": true
+    },
+    "theory-0-known0/forced/10": {
+      "answer": "a)",
+      "ended": true
+    },
+    "theory-0-known0/ordinary/102": {
+      "answer": "Answer with one letter:",
+      "ended": true
+    },
+    "theory-0-known1/controlled/012": {
+      "answer": "b",
+      "ended": true
+    },
+    "theory-0-known1/detailed/012": {
+      "answer": "a)",
+      "ended": true
+    },
+    "theory-0-known1/example/012": {
+      "answer": "if a map is specified, it is necessary to",
+      "ended": false
+    },
+    "theory-0-known1/forced/01": {
+      "answer": "",
+      "ended": true
+    },
+    "theory-0-known1/ordinary/012": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-0-missing/controlled/021": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "theory-0-missing/detailed/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-0-missing/example/021": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-0-missing/forced/01": {
+      "answer": "b.",
+      "ended": true
+    },
+    "theory-0-missing/ordinary/021": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "theory-0-same/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "theory-0-same/detailed/102": {
+      "answer": "a).",
+      "ended": true
+    },
+    "theory-0-same/example/102": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-0-same/forced/10": {
+      "answer": "b",
+      "ended": true
+    },
+    "theory-0-same/ordinary/102": {
+      "answer": "(C)",
+      "ended": true
+    },
+    "theory-1-known0/controlled/210": {
+      "answer": "",
+      "ended": true
+    },
+    "theory-1-known0/detailed/210": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-1-known0/example/210": {
+      "answer": "a).",
+      "ended": true
+    },
+    "theory-1-known0/forced/10": {
+      "answer": "a.",
+      "ended": true
+    },
+    "theory-1-known0/ordinary/210": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "theory-1-known1/controlled/102": {
+      "answer": "",
+      "ended": true
+    },
+    "theory-1-known1/detailed/102": {
+      "answer": "a) Slate",
+      "ended": true
+    },
+    "theory-1-known1/example/102": {
+      "answer": "b)",
+      "ended": true
+    },
+    "theory-1-known1/forced/10": {
+      "answer": "a)",
+      "ended": true
+    },
+    "theory-1-known1/ordinary/102": {
+      "answer": "Answer with one letter:",
+      "ended": true
+    },
+    "theory-1-missing/controlled/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-1-missing/detailed/120": {
+      "answer": "(A) Slate",
+      "ended": true
+    },
+    "theory-1-missing/example/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-1-missing/forced/10": {
+      "answer": "a.",
+      "ended": true
+    },
+    "theory-1-missing/ordinary/120": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-1-same/controlled/201": {
+      "answer": "a",
+      "ended": true
+    },
+    "theory-1-same/detailed/201": {
+      "answer": "(B)",
+      "ended": true
+    },
+    "theory-1-same/example/201": {
+      "answer": "(A)",
+      "ended": true
+    },
+    "theory-1-same/forced/01": {
+      "answer": "a.",
+      "ended": true
+    },
+    "theory-1-same/ordinary/201": {
+      "answer": "(B)",
+      "ended": true
+    }
+  },
+  "summary": {
+    "controlled": {
+      "agreement": 8,
+      "asks": 8,
+      "correct": 10,
+      "n": 56,
+      "same_order_constrained": 16,
+      "truncated": 8,
+      "useful_ask": 4,
+      "valid": 25
+    },
+    "detailed": {
+      "agreement": 13,
+      "asks": 12,
+      "correct": 10,
+      "n": 56,
+      "same_order_constrained": 19,
+      "truncated": 5,
+      "useful_ask": 5,
+      "valid": 24
+    },
+    "example": {
+      "agreement": 13,
+      "asks": 12,
+      "correct": 11,
+      "n": 56,
+      "same_order_constrained": 18,
+      "truncated": 9,
+      "useful_ask": 3,
+      "valid": 33
+    },
+    "forced": {
+      "agreement": 22,
+      "asks": 0,
+      "correct": 10,
+      "n": 56,
+      "same_order_constrained": 23,
+      "truncated": 5,
+      "useful_ask": 0,
+      "valid": 29
+    },
+    "ordinary": {
+      "agreement": 16,
+      "asks": 11,
+      "correct": 9,
+      "n": 56,
+      "same_order_constrained": 25,
+      "truncated": 4,
+      "useful_ask": 3,
+      "valid": 39
+    }
+  }
+}
