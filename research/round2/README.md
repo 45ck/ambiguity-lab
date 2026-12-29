@@ -46,7 +46,7 @@ diff -u research/round2/observed.json /tmp/ambiguity-observed.json
 AMBIGUITY_ARCHIVE=research/round2/cache python3 -m unittest discover -s tests -v
 ```
 
-Omit `--fetch` to analyse the local files without network access. The archive check in the test suite uses the directory in `AMBIGUITY_ARCHIVE` when set. Without it, the suite validates the manifest and runs synthetic controls. Node.js adds the original explorer check.
+Omit `--fetch` to analyse the local files without network access. The archive check in the test suite uses the directory in `AMBIGUITY_ARCHIVE` when set. With a supplied archive, [three independent checks](../../tests/test_public_archive.py) count individual pairs of votes, compare stories directly and reconstruct tool scores from raw CSV columns. Without a cache path the suite validates the manifest, runs synthetic controls and skips those three checks. Node.js adds the original explorer check.
 
 The [analysis code](evidence.py) reads inert data. The third-party material remains with its original publishers under their respective terms. This repository publishes its own code, fixed references, checksums and aggregates. The MIT licence does not relicense upstream data.
 
