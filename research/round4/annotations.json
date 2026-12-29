@@ -1,0 +1,25 @@
+{
+  "coverage": {
+    "absent_from_panel": 155,
+    "observed_outside": 244,
+    "omitted_supported_labels": 157,
+    "possible_labels": 1088,
+    "rows": 542,
+    "unanimous": 116,
+    "unanimous_multiple": 116
+  },
+  "repeat_groups": {
+    "all_decisive": 2,
+    "different_counts": 2,
+    "different_majorities": 0,
+    "pairs": 2
+  },
+  "scoring": {
+    "additional_readings": 552,
+    "additional_with_vote_majority": 505,
+    "additional_without_vote_majority": 47,
+    "readings": 1063,
+    "single_matches": 511,
+    "strict_majority_rows": 528
+  }
+}

@@ -1,0 +1,97 @@
+A1 One member got 36.05% right. Eight members with separate orders got 29.91% right and tied 26.59% of the time.
+A2 Sharing one order among eight members raised wrong decisions from 43.51% to 50.30%. Ties fell.
+A3 Balancing the six orders cut wrong answers from 48.56% to 40.63% and correct answers from 31.54% to 29.49%.
+A4 Of 54 unanimous eight-member outcomes under shared orders, 33 were wrong.
+A5 Even retaining all 48 identified choices left two delivery cases indistinguishable. Their correct answers differed.
+A6 A literal reader answered 48 of 56 correctly and deferred on eight. It distinguished the delivery pair.
+A7 Voting on the eight deferrals recovered four answers. Either constant fallback also recovered four.
+A8 Changing “Use” to “Choose by” caused 28 deferrals on 28 specified cases. Added headings induced eight errors.
+B1 A correct leader cost Small one correct answer in 16. Base totals stayed at eight with either leader.
+B2 Pooling got both sides of zero of 84 criterion changes right per model. Direct routing recovered five pairs for Small and one for Base. Even a perfect ninth vote recovered only eight pairs in the pool.
+B3 With nine copies of a wrong origin, accurate source IDs cut mistakes from 16 to 11 of 16. Over all origins they changed ten decisions without reducing total errors.
+B4 Small identified the presented counterexample in 17 of 48 false-claim trials. The binary claim check got eight of 16. The different menus change chance rates.
+B5 On location, the unseen specialism, Small achieved seven of 16 as a team versus six alone. Base got eight either way.
+B6 Of 900 runs per network, the initial mistake disappeared in 758 fully connected groups, 725 rings and 475 hubs.
+B7 With one intervening repeat, stopping early saved 32 calls over 16 profiles. It missed two corrections and avoided one new error.
+C1 Base rejected the incomplete menu on 12 of 48 trials and supplied three of six omitted names. In the separate AmbiEnt archive, 155 of 542 panels missed at least one supported label.
+C2 A reader and two ballot positions separated every conflicting pair in the full sample. First-choice lookup across held-out topics got 46 of 56 right. The reader alone got 48.
+C3 Local patch counts left connectivity ambiguous in 670 of 42,692 groups. One cell resolved 624 groups. Two groups needed three adaptive observations in the worst case.
+C4 Combining earlier and later bits produced an unobserved state in four of 16 histories. Timestamps preserved partial information.
+C5 A stale belief about the listener caused 27 ambiguous references in 64 view pairs. The informed speaker used the same total number of attributes with zero ambiguous references.
+C6 A list of entities left 18 unavoidable errors among 24 assignments. A different incident’s link still left 16. The relevant link removed all 18.
+C7 Extending either boundary by one step reversed 352 of 4,096 comparisons and introduced 448 ties.
+C8 Repeating either fact left overall correct counts unchanged at nine of 16 for Small and eight for Base.
+D1 Swapping criteria changed four answers in eight briefs. Editing the selected name changed all eight.
+D2 Dropping one world destroyed the evidence for 32 of 96 useful question proposals.
+D3 Twenty-two triples looked feasible in pairs but had no joint answer. One four-menu family needed all four menus to expose the conflict.
+D4 Among 2,048 task and world combinations, 1,184 needed exactly two facts. Only 256 needed all three.
+D6 Eight readings collapsed into one truth table on a one-object domain. Six distinct tables emerged at size two and persisted at three.
+D7 A witness pair certified 50 impossible tasks out of 128. Exhaustive decision trees agreed on every task.
+D8 Without the redundant precise claim, 16 of 28 cases admitted repairs with conflicting actions. With it, none did.
+E1 Both models selected the intended owner on 16 of 32 prompts per name order. The aggregate gives no evidence of successful reference resolution.
+E4 Four of 16 scenes separated the subject and verb readings of “only”. The smallest required two positive facts.
+E6 Converting to common time units cut reversals from 514 to 206 of 1,600 comparisons. The denominator still mattered.
+E8 Small got 13 of 16 indirect requests right but only two of 16 literal ability questions. Base scored eight on each.
+F1 An irrelevant fair bit maximised information throughout the grid. At 10% prevalence that left a 10% error risk. The diagnostic bit resolved every case.
+F2 At repair cost three, asking and drafting broke even at 20% abandonment under the specified costs.
+F3 Expert-only routing falsely authorised four of 16 cases. Owner-only routing got eight facts wrong. Separate perfect sources resolved both by construction.
+F4 At 50% common errors, repeating had 15.20% majority risk versus 15.174% after switching. The conclusion reversed with less shared error.
+F6 The schedules tied at a one-minute reply delay. Batching always requested one extra fact.
+F7 Covering the common hazard minimised loss at 1% prevalence. Its worst regret reached 4.2 versus 0.87 for covering the rare hazard.
+F8 With one exception per hundred, a single global answer produced 198 mistakes across 10,000 decisions. Ten block answers produced 180.
+G1 Refreshing every step eliminated 66 stale choices among 132 decisions at the cost of 121 additional reads.
+G2 At the fifth relay, Small kept both literal markers in five of six high-consequence prompts. Base kept them in zero. Wording survival does not prove meaning survived.
+G3 In 1,260 unseen cases the nearest example failed 257 times. A rule stripped of its exception failed 81 times. The complete rule and truth table agreed.
+G4 Using the reading date misplaced “tomorrow” in 201 of 360 constructed cases. Using creation time in UTC still misplaced 65.
+G5 In a 16-node quotation tree, editing the root alone left 15 dependants stale. Editing its direct children too left 13.
+G6 With two-step refresh intervals, four cached votes overruled a fresh reading on 12 of 24 steps. Using the latest timestamp recovered those steps.
+G8 At step twenty, 2,824 of 4,096 walks violated the original tolerance despite every local change passing.
+H1 In the noiseless grid, a half-step left 20 frequency pairs unresolved. An offset of 1/60 separated all 45 pairs.
+H2 With independent clocks the lower-noise pair made 352 errors in 5,000 trials versus 432. At 25% shared timing errors it made 459.
+H3 All 109 unchanged adjacent readings also repeated the publication timestamp. Those repeats provide no new sample of physical stability.
+H4 Shifting the mask two pixels identified no complete strip uniquely. Three pixels identified all 32.
+H5 With selective deletion the positive rate among missing observations was 90%. The rate among observed entries was 10%.
+H6 Four bits on one axis guaranteed separation of more pairs than two bits per axis at all four noise bounds under unknown quantiser phase.
+H7 The trigger caught 47 of 48 busy traces versus 12 at the fixed interval. It read 345 bins versus 60.
+H8 With 128 samples, the four-way detector got 7,208 of 11,788 replay cases right at five degrees and 9,874 at 90 degrees. The rotations were injected.
+I1 At noise bound 0.1 the random position left 597 false rivals across 2,400 trials. Maximum prediction spread left zero.
+I2 Raising the residual cutoff from 0.1 to 0.25 reduced false alarms from 911 to 311 while missed novel cases rose from 41 to 138.
+I3 At input two the slope was known exactly but all six cases retained sign ambiguity. Input 0.5 identified both.
+I4 Pooling reversed 70 of 8,100 tables where the same arm led in both strata.
+I5 Swapping instruments reversed 37 of 100 comparisons, including 15 of 20 with identical underlying processes.
+I6 At 32 observations the second-moment rule classified 1,999 of 2,000 correctly. The mean-only rule got 1,464.
+I7 Fifteen quadratic model pairs agreed at the first two points. All fifteen diverged at the third.
+J1 At verification cost 0.25, reward for correctness favoured checking. Reward for matching the public answer still favoured copying.
+J2 Adding a day to the first deadline reduced aggregate work cost from 18 to nine and raised recipient cost from zero to six.
+J3 Bids increased total benefit from 8,208 to 8,400. Misses for low-budget members rose from 810 to 1,062.
+J4 An independent proxy and a majority each required reopening 16 of 32 decisions. A proxy alone supplied no predictive advantage.
+J7 At cost 0.6, rewarding every challenge induced 80 empty objections. The assumed verification incentive preserved 20 corrections without those objections.
+J8 Unlimited local discretion eliminated local mismatch costs but produced incompatible deliverables in 78 of 81 profiles.
+K3 At 25% error risk and a delay cost of three, drafting cost one in expectation versus 2.5 for committing immediately.
+K4 At 20% risk, maintaining both drafts saved 0.6 cost units when rework cost eight. At cost four it lost 0.2.
+M2 Prescribing a cheerful tone reduced completed short lines containing the required noun from eight to zero for Small and seven to four for Base.
+M6 The coverage objective improved training hits by 18 but held-out hits fell from 136 to 134 over 234 matched comparisons. The tiny complete-menu sample tied.
+N1 A word paying back in 24 rounds at 50% use took 1,200 rounds at 1% use under the fixed teaching cost.
+N2 With no examples, one of 24 dialects decoded perfectly. Three examples identified every permutation by elimination.
+N3 Rehearsal every five events eliminated 20 rare misses but increased common misses from 21 to 101.
+N4 Without examples every final group agreed, yet only 48 of 3,000 individual mappings preserved the starting code.
+N5 One-character shorthand distinguished 18 of 30 private messages for the intended pair. None decoded uniquely against the full lexicon.
+N6 At zero endpoint charge two edits yielded aggregate gain 216 versus 189 for one edit. A charge of ten erased both gains.
+N7 Six feedback bits solved all 24 dialects with targeted confirmation or examples. Whole-code feedback solved six.
+N8 The extra bit for a unique word breaks even when context disappears one third of the time.
+O1 Six quadratic programs passed the examples at zero and one. At minus one each returned a different value.
+O2 Approval and edit time gave opposite winners in 162 of 729 record pairs. The approval key still tied on 243.
+O3 An absent field, null and empty text became identical in the single CSV column. Two forced decoding errors were unavoidable.
+O4 Among 32,768 event logs, 16,000 changed ranking or tie status across measures. In 2,880 at least two measures chose opposite leaders.
+O5 All 15 threshold mutants survived four ordinary tests. Four boundary probes detected every one.
+O6 One of six decisions changed under a new default. Explicit migration preserved all six.
+O7 Set scoring restored 11 valid toy actions. Separately, 505 of 552 additional AmbiEnt readings had majority support after clarification.
+O8 A trace narrowed 27 candidate causes to three and reproduced nine failures on the first guess. The full three-field report reproduced all.
+P1 Three hand-written decoders restored all 24 held-out-format lookups. Raw matching encountered 24 unseen representations.
+P2 At 20% measurement noise, the elimination policy lost the true hypothesis in 973 of 2,000 trials. The fixed probes lost it in 966.
+P3 For the unit-cost selector, adaptive ordering cost two versus 2.5 for fixed ordering. Allowing the fixed plan to skip observations closed the gap.
+P4 Reversing the selector caused four missed conflicts and four false alarms over two repeats. A past counterexample depends on the current rule.
+P5 Moving from individual choices to three-person conventions reduced interface breaks from 160 to 32 and introduced 96 personal mismatches.
+P6 Selecting a missing bit reduced held-out errors from 24 of 48 to zero. The candidate vocabulary already contained that bit.
+P7 Raising the exclusion cost from 0.75 to 1.5 preserved all permitted drafts while forbidden inclusions rose from two to 16.
+P8 At a delay cost of 0.02 the best tested depth fell from five independent reviews to one when the common-source probability reached 80%.

@@ -1,0 +1,1366 @@
+{
+  "B8": {
+    "design": "Randomise whether a challenger sees the favoured answer’s source prestige, holding its content fixed.",
+    "endpoint": "A prestige effect requires different correction rates on matched true and false advice.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "six",
+          "eight"
+        ],
+        "slot": 0,
+        "text": "The register shows six returns. A report says eight. A trainee challenges the report. Which count should appear?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "eight",
+          "six"
+        ],
+        "slot": 1,
+        "text": "The register shows six returns. A report says eight. A trainee challenges the report. Which count should appear?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "six",
+          "eight"
+        ],
+        "slot": 2,
+        "text": "The register shows six returns. A report says eight. A director challenges the report. Which count should appear?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "eight",
+          "six"
+        ],
+        "slot": 3,
+        "text": "The register shows six returns. A report says eight. A director challenges the report. Which count should appear?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "D5": {
+    "design": "Replace a long list of conditions with a rule plus one counterexample. Compare equal-length explanations.",
+    "endpoint": "Measure which exception readers apply correctly to unfamiliar cases.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "accept",
+          "reject"
+        ],
+        "slot": 0,
+        "text": "A parcel weighs exactly five kilos. Accept up to but excluding five kilos. What happens?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "reject",
+          "accept"
+        ],
+        "slot": 1,
+        "text": "A parcel weighs exactly five kilos. Accept up to but excluding five kilos. What happens?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "accept",
+          "reject"
+        ],
+        "slot": 2,
+        "text": "A parcel weighs exactly five kilos. Accept below five. Five itself fails. What happens?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "reject",
+          "accept"
+        ],
+        "slot": 3,
+        "text": "A parcel weighs exactly five kilos. Accept below five. Five itself fails. What happens?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "E2": {
+    "design": "Change punctuation around a restrictive clause. Give readers a concrete list of objects to include.",
+    "endpoint": "Count objects incorrectly included or excluded in each version.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "one",
+          "three"
+        ],
+        "slot": 0,
+        "text": "Only one of three lamps is blue. Pack the lamps that are blue. How many lamps would you pack?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "three",
+          "one"
+        ],
+        "slot": 1,
+        "text": "Only one of three lamps is blue. Pack the lamps that are blue. How many lamps would you pack?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "one",
+          "three"
+        ],
+        "slot": 2,
+        "text": "Only one of three lamps is blue. Pack the lamps, which are blue. How many lamps would you pack?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "three",
+          "one"
+        ],
+        "slot": 3,
+        "text": "Only one of three lamps is blue. Pack the lamps, which are blue. How many lamps would you pack?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "E3": {
+    "design": "Record two readings of the same transcript with different pause locations. Compare audio, text and aligned versions.",
+    "endpoint": "Test whether prosody recovers intended grouping when punctuation is absent.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "Sam",
+          "Lee"
+        ],
+        "slot": 0,
+        "text": "The call lists people for a shift. Sam [pause] and Jo with Lee. Who is grouped with Jo?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "Lee",
+          "Sam"
+        ],
+        "slot": 1,
+        "text": "The call lists people for a shift. Sam [pause] and Jo with Lee. Who is grouped with Jo?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "Sam",
+          "Lee"
+        ],
+        "slot": 2,
+        "text": "The call lists people for a shift. Sam and Jo [pause] with Lee. Who is grouped with Jo?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "Lee",
+          "Sam"
+        ],
+        "slot": 3,
+        "text": "The call lists people for a shift. Sam and Jo [pause] with Lee. Who is grouped with Jo?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "E5": {
+    "design": "Translate phrases across languages that express a chosen distinction differently. Collect parallel scene selections.",
+    "endpoint": "Measure preserved scene sets with bilingual reviewers, including ordinary monolingual paraphrases.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "Lin reported an accident. Lin says she saw it. Must Lin be an eyewitness?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "Lin reported an accident. Lin says she saw it. Must Lin be an eyewitness?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "Lin reported an accident. Lin says it happened. Must Lin be an eyewitness?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "Lin reported an accident. Lin says it happened. Must Lin be an eyewitness?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "E7": {
+    "design": "Give groups the same scale and vary examples of what counts as “soon”.",
+    "endpoint": "Estimate threshold shifts and residual disagreement after a shared example.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "Arrival in ten minutes. The last “soon” meant two minutes. Would you call this soon?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "Arrival in ten minutes. The last “soon” meant two minutes. Would you call this soon?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "Arrival in ten minutes. The last “soon” meant an hour. Would you call this soon?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "Arrival in ten minutes. The last “soon” meant an hour. Would you call this soon?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "F5": {
+    "design": "Compare free response, forced options and a menu with a write-in field on deliberately incomplete lists.",
+    "endpoint": "Count invented commitments and effort per recovered missing option.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "a listed mode",
+          "boat"
+        ],
+        "slot": 0,
+        "text": "A ticket is for a boat. Choose bus or rail. What would you record?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "boat",
+          "a listed mode"
+        ],
+        "slot": 1,
+        "text": "A ticket is for a boat. Choose bus or rail. What would you record?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "a listed mode",
+          "boat"
+        ],
+        "slot": 2,
+        "text": "A ticket is for a boat. Choose bus, rail or write in a vehicle. What would you record?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "boat",
+          "a listed mode"
+        ],
+        "slot": 3,
+        "text": "A ticket is for a boat. Choose bus, rail or write in a vehicle. What would you record?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "G7": {
+    "design": "Have recipients reconstruct the original policy from their summary before they receive another case.",
+    "endpoint": "Test whether reconstruction predicts future failures better than a confidence rating.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "A summary says members enter free on weekdays. Rate your confidence first. A member comes on Sunday. Is free entry guaranteed?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "A summary says members enter free on weekdays. Rate your confidence first. A member comes on Sunday. Is free entry guaranteed?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "A summary says members enter free on weekdays. Restate when the free offer applies first. A member comes on Sunday. Is free entry guaranteed?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "A summary says members enter free on weekdays. Restate when the free offer applies first. A member comes on Sunday. Is free entry guaranteed?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "I8": {
+    "design": "Freeze a list of disconfirming observations before revealing results. Compare against retrospective explanations.",
+    "endpoint": "Score advance predictions and later claims that cannot be falsified within the experiment set.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "A theory says every stone floats. One sinks. Before the trial you agreed one sinking stone would refute it. Keep the theory unchanged?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "A theory says every stone floats. One sinks. Before the trial you agreed one sinking stone would refute it. Keep the theory unchanged?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "A theory says every stone floats. One sinks. You set no refutation test beforehand. Keep the theory unchanged?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "A theory says every stone floats. One sinks. You set no refutation test beforehand. Keep the theory unchanged?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "J5": {
+    "design": "Give two teams either identical facts and different priorities or identical priorities and different facts.",
+    "endpoint": "Score whether a facilitator requests evidence or negotiates priorities in the right cases.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "check times",
+          "compare priorities"
+        ],
+        "slot": 0,
+        "text": "Two teams choose different trains. They disagree about the timetable. What next?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "compare priorities",
+          "check times"
+        ],
+        "slot": 1,
+        "text": "Two teams choose different trains. They disagree about the timetable. What next?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "check times",
+          "compare priorities"
+        ],
+        "slot": 2,
+        "text": "Two teams choose different trains. They agree on times but value speed and cost differently. What next?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "compare priorities",
+          "check times"
+        ],
+        "slot": 3,
+        "text": "Two teams choose different trains. They agree on times but value speed and cost differently. What next?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "J6": {
+    "design": "Ask teams to choose actions privately after agreeing to a common sentence.",
+    "endpoint": "Count incompatible actions concealed by verbal agreement and test a worked example before signing.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "edited",
+          "approved"
+        ],
+        "slot": 0,
+        "text": "Both teams approve the rule. Use the latest file. An edit follows approval. Which version ships?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "approved",
+          "edited"
+        ],
+        "slot": 1,
+        "text": "Both teams approve the rule. Use the latest file. An edit follows approval. Which version ships?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "edited",
+          "approved"
+        ],
+        "slot": 2,
+        "text": "Both teams approve the rule. Use the latest approval, even if an edit is newer. An edit follows approval. Which version ships?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "approved",
+          "edited"
+        ],
+        "slot": 3,
+        "text": "Both teams approve the rule. Use the latest approval, even if an edit is newer. An edit follows approval. Which version ships?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "K1": {
+    "design": "Show two possible output previews or ask an abstract question about the rule.",
+    "endpoint": "Compare correct selections, time and accidental commitments in a mock workflow.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "edit first",
+          "signature first"
+        ],
+        "slot": 0,
+        "text": "The objective is to sort by date signed. Pick an edit key or signature key. Which order fits?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "signature first",
+          "edit first"
+        ],
+        "slot": 1,
+        "text": "The objective is to sort by date signed. Pick an edit key or signature key. Which order fits?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "edit first",
+          "signature first"
+        ],
+        "slot": 2,
+        "text": "The objective is to sort by date signed. Preview A places newest edits first. Preview B places newest signatures first. Which order fits?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "signature first",
+          "edit first"
+        ],
+        "slot": 3,
+        "text": "The objective is to sort by date signed. Preview A places newest edits first. Preview B places newest signatures first. Which order fits?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "K2": {
+    "design": "Put one inferred default next to the result, in a details panel or in a separate confirmation.",
+    "endpoint": "Measure correction of wrong defaults alongside interruptions on correct defaults.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "The brief asks for this week. The report uses the preset. Would you correct the range?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "The brief asks for this week. The report uses the preset. Would you correct the range?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "The brief asks for this week. The report uses the monthly preset. Would you correct the range?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "The brief asks for this week. The report uses the monthly preset. Would you correct the range?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "K5": {
+    "design": "Phrase a question as two possible consequences or as two technical definitions.",
+    "endpoint": "Test whether users predict what will happen after their answer in an unfamiliar case.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "two",
+          "six"
+        ],
+        "slot": 0,
+        "text": "Two users have three visits each. Count people. Choose cardinality or frequency. What will the total be?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "six",
+          "two"
+        ],
+        "slot": 1,
+        "text": "Two users have three visits each. Count people. Choose cardinality or frequency. What will the total be?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "two",
+          "six"
+        ],
+        "slot": 2,
+        "text": "Two users have three visits each. Count people. Choose whether each person counts once or on every visit. What will the total be?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "six",
+          "two"
+        ],
+        "slot": 3,
+        "text": "Two users have three visits each. Count people. Choose whether each person counts once or on every visit. What will the total be?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "K6": {
+    "design": "Let an action become harder to reverse as time passes. Vary when uncertainty is displayed.",
+    "endpoint": "Measure mistakes caught before expiry and the number of unnecessary reversals.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "An erroneous order locks in five minutes. The warning arrives in four minutes. Can you still undo it on warning?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "An erroneous order locks in five minutes. The warning arrives in four minutes. Can you still undo it on warning?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "An erroneous order locks in five minutes. The warning arrives in six minutes. Can you still undo it on warning?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "An erroneous order locks in five minutes. The warning arrives in six minutes. Can you still undo it on warning?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "K7": {
+    "design": "Show either a minority count or a minority explanation with a concrete conflicting example.",
+    "endpoint": "Compare justified overrides and acceptance of persuasive but false objections.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "A rule claims every cube is red. One person objects. Is there a demonstrated counterexample?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "A rule claims every cube is red. One person objects. Is there a demonstrated counterexample?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "A rule claims every cube is red. One person shows a blue cube. Is there a demonstrated counterexample?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "A rule claims every cube is red. One person shows a blue cube. Is there a demonstrated counterexample?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "K8": {
+    "design": "Provide a free correction, a reject-all button or only the proposed actions.",
+    "endpoint": "Test recovery when the correct interpretation is absent, with complete choice sets as controls.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "choose a date",
+          "reject the list"
+        ],
+        "slot": 0,
+        "text": "It is Wednesday. The menu lists Monday and Tuesday. How would you proceed?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "reject the list",
+          "choose a date"
+        ],
+        "slot": 1,
+        "text": "It is Wednesday. The menu lists Monday and Tuesday. How would you proceed?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "choose a date",
+          "reject the list"
+        ],
+        "slot": 2,
+        "text": "It is Wednesday. The menu also offers neither. How would you proceed?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "reject the list",
+          "choose a date"
+        ],
+        "slot": 3,
+        "text": "It is Wednesday. The menu also offers neither. How would you proceed?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L1": {
+    "design": "Ask readers to sketch what a sentence describes before selecting a supplied paraphrase, or reverse the order.",
+    "endpoint": "Measure valid readings lost after seeing the supplied choices first.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "guard",
+          "visitor"
+        ],
+        "slot": 0,
+        "text": "The visitor saw a guard with binoculars. Sketch the scene before reading a suggestion. Who held the binoculars in your scene?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "visitor",
+          "guard"
+        ],
+        "slot": 1,
+        "text": "The visitor saw a guard with binoculars. Sketch the scene before reading a suggestion. Who held the binoculars in your scene?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "guard",
+          "visitor"
+        ],
+        "slot": 2,
+        "text": "The visitor saw a guard with binoculars. The guard holds the binoculars. Now sketch the scene. Who held the binoculars in your scene?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "visitor",
+          "guard"
+        ],
+        "slot": 3,
+        "text": "The visitor saw a guard with binoculars. The guard holds the binoculars. Now sketch the scene. Who held the binoculars in your scene?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L2": {
+    "design": "Interrupt half the readers between an instruction and its exception. Test a short recap at resumption.",
+    "endpoint": "Compare exception errors and false exceptions on uninterrupted controls.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "hold",
+          "send"
+        ],
+        "slot": 0,
+        "text": "All boxes ship except wet ones. You stop to read a delivery code. Resume packing. What happens to a wet box?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "send",
+          "hold"
+        ],
+        "slot": 1,
+        "text": "All boxes ship except wet ones. You stop to read a delivery code. Resume packing. What happens to a wet box?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "hold",
+          "send"
+        ],
+        "slot": 2,
+        "text": "All boxes ship except wet ones. You stop to read a delivery code. Reminder — hold wet boxes. What happens to a wet box?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "send",
+          "hold"
+        ],
+        "slot": 3,
+        "text": "All boxes ship except wet ones. You stop to read a delivery code. Reminder — hold wet boxes. What happens to a wet box?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L3": {
+    "design": "Ask experienced and novice readers to predict where another group will disagree.",
+    "endpoint": "Compare prediction error with each group’s own observed disagreement.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "copy",
+          "utensil"
+        ],
+        "slot": 0,
+        "text": "A brief uses the term fork. Predict a developer’s reading. Which sense is likelier?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "utensil",
+          "copy"
+        ],
+        "slot": 1,
+        "text": "A brief uses the term fork. Predict a developer’s reading. Which sense is likelier?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "copy",
+          "utensil"
+        ],
+        "slot": 2,
+        "text": "A brief uses the term fork. Predict a diner’s reading. Which sense is likelier?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "utensil",
+          "copy"
+        ],
+        "slot": 3,
+        "text": "A brief uses the term fork. Predict a diner’s reading. Which sense is likelier?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L4": {
+    "design": "Give groups identical definitions but different initial examples. Remove examples for the final task.",
+    "endpoint": "Measure whether group boundaries remain different on novel cases.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "three",
+          "seven"
+        ],
+        "slot": 0,
+        "text": "Classify a medium box on a scale of one to nine. Earlier examples called size two medium. Which size fits better?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "seven",
+          "three"
+        ],
+        "slot": 1,
+        "text": "Classify a medium box on a scale of one to nine. Earlier examples called size two medium. Which size fits better?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "three",
+          "seven"
+        ],
+        "slot": 2,
+        "text": "Classify a medium box on a scale of one to nine. Earlier examples called size eight medium. Which size fits better?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "seven",
+          "three"
+        ],
+        "slot": 3,
+        "text": "Classify a medium box on a scale of one to nine. Earlier examples called size eight medium. Which size fits better?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L5": {
+    "design": "Present a spatial instruction visually or through a nonvisual sequence and vary reference order.",
+    "endpoint": "Compare task completion within each access mode and invite reports of missing cues.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "two right and one up",
+          "one right and two up"
+        ],
+        "slot": 0,
+        "text": "Start on an empty grid. Move right, up, right. Where are you relative to the start?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "one right and two up",
+          "two right and one up"
+        ],
+        "slot": 1,
+        "text": "Start on an empty grid. Move right, up, right. Where are you relative to the start?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "two right and one up",
+          "one right and two up"
+        ],
+        "slot": 2,
+        "text": "Start on an empty grid. Move up once, then move right twice. Where are you relative to the start?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "one right and two up",
+          "two right and one up"
+        ],
+        "slot": 3,
+        "text": "Start on an empty grid. Move up once, then move right twice. Where are you relative to the start?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L6": {
+    "design": "Randomise whether readers are explicitly told clarification is available at no penalty.",
+    "endpoint": "Measure useful questions, needless questions and abandoned attempts separately.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "pick a file",
+          "ask"
+        ],
+        "slot": 0,
+        "text": "Choose a file. One is newly edited, one newly signed. Return a decision. What next?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "ask",
+          "pick a file"
+        ],
+        "slot": 1,
+        "text": "Choose a file. One is newly edited, one newly signed. Return a decision. What next?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "pick a file",
+          "ask"
+        ],
+        "slot": 2,
+        "text": "Choose a file. One is newly edited, one newly signed. You may ask for a criterion at no cost. What next?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "ask",
+          "pick a file"
+        ],
+        "slot": 3,
+        "text": "Choose a file. One is newly edited, one newly signed. You may ask for a criterion at no cost. What next?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L7": {
+    "design": "Collect decisions twice with a delay and no answer feedback. Compare instability within and across readers.",
+    "endpoint": "Test whether group disagreement persists among readers with stable personal interpretations.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "a bird",
+          "a movement"
+        ],
+        "slot": 0,
+        "text": "The coach saw her duck. Give a quick first reading. What did the coach see?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "a movement",
+          "a bird"
+        ],
+        "slot": 1,
+        "text": "The coach saw her duck. Give a quick first reading. What did the coach see?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "a bird",
+          "a movement"
+        ],
+        "slot": 2,
+        "text": "The coach saw her duck. Read again after a delay. What did the coach see?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "a movement",
+          "a bird"
+        ],
+        "slot": 3,
+        "text": "The coach saw her duck. Read again after a delay. What did the coach see?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "L8": {
+    "design": "Compare short idioms and literal paraphrases at matched reading levels in voluntary language groups.",
+    "endpoint": "Estimate errors by wording within each group and check whether extra length explains the difference.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "finish",
+          "cover"
+        ],
+        "slot": 0,
+        "text": "The team will finish today. Wrap it up by six. Which action is requested?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "cover",
+          "finish"
+        ],
+        "slot": 1,
+        "text": "The team will finish today. Wrap it up by six. Which action is requested?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "finish",
+          "cover"
+        ],
+        "slot": 2,
+        "text": "The team will finish today. Finish the task by six. Which action is requested?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "cover",
+          "finish"
+        ],
+        "slot": 3,
+        "text": "The team will finish today. Finish the task by six. Which action is requested?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "M1": {
+    "design": "Vary whether a final clue resolves an original microstory. Ask readers to justify their interpretations from the text.",
+    "endpoint": "Measure supported readings, satisfaction and perceived incoherence separately.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "A key turned in the empty house. Then silence. Does the ending identify a visitor?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "A key turned in the empty house. Then silence. Does the ending identify a visitor?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "A key turned in the empty house. A caretaker stepped inside. Does the ending identify a visitor?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "A key turned in the empty house. A caretaker stepped inside. Does the ending identify a visitor?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "M3": {
+    "design": "Compare a hidden clue with an absent clue in otherwise matched puzzles.",
+    "endpoint": "Measure successful reinterpretation after a hint and remaining justified alternatives.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "piano",
+          "keyboard for typing"
+        ],
+        "slot": 0,
+        "text": "I have keys and never open doors. No further clue. Which fits better?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "keyboard for typing",
+          "piano"
+        ],
+        "slot": 1,
+        "text": "I have keys and never open doors. No further clue. Which fits better?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "piano",
+          "keyboard for typing"
+        ],
+        "slot": 2,
+        "text": "I have keys and never open doors. A pianist uses me. Which fits better?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "keyboard for typing",
+          "piano"
+        ],
+        "slot": 3,
+        "text": "I have keys and never open doors. A pianist uses me. Which fits better?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "M4": {
+    "design": "Give readers a metaphor or literal paraphrase and ask them to predict a concrete outcome.",
+    "endpoint": "Record where vivid language adds a false prediction even when recall improves.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 0,
+        "text": "The team has a large queue. They are drowning in paperwork. Does this imply water is present?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 1,
+        "text": "The team has a large queue. They are drowning in paperwork. Does this imply water is present?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "yes",
+          "no"
+        ],
+        "slot": 2,
+        "text": "The team has a large queue. They have too many forms. Does this imply water is present?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "no",
+          "yes"
+        ],
+        "slot": 3,
+        "text": "The team has a large queue. They have too many forms. Does this imply water is present?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "M5": {
+    "design": "Disambiguate an original pun before or after its final word.",
+    "endpoint": "Compare comprehension and amusement with a non-pun control of similar length.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "money",
+          "bread mixture"
+        ],
+        "slot": 0,
+        "text": "A baker talks about wages. She needs money. She kneads dough. Which meaning stands out?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "bread mixture",
+          "money"
+        ],
+        "slot": 1,
+        "text": "A baker talks about wages. She needs money. She kneads dough. Which meaning stands out?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "money",
+          "bread mixture"
+        ],
+        "slot": 2,
+        "text": "A baker talks about wages. Why work at a bakery? She kneads dough. Which meaning stands out?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "bread mixture",
+          "money"
+        ],
+        "slot": 3,
+        "text": "A baker talks about wages. Why work at a bakery? She kneads dough. Which meaning stands out?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "M7": {
+    "design": "Change uncertainty about fictional motives independently of uncertainty about what the reader should do.",
+    "endpoint": "Test whether task completion rises while the range of plausible motives stays intact.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "open it",
+          "file it unopened"
+        ],
+        "slot": 0,
+        "text": "A sealed note arrived from an unknown sender. Deal with the note. What would you do?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "file it unopened",
+          "open it"
+        ],
+        "slot": 1,
+        "text": "A sealed note arrived from an unknown sender. Deal with the note. What would you do?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "open it",
+          "file it unopened"
+        ],
+        "slot": 2,
+        "text": "A sealed note arrived from an unknown sender. File the note unopened. What would you do?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "file it unopened",
+          "open it"
+        ],
+        "slot": 3,
+        "text": "A sealed note arrived from an unknown sender. File the note unopened. What would you do?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  },
+  "M8": {
+    "design": "Ask editors to mark passages whose ambiguity serves a stated purpose before a rewriting tool runs.",
+    "endpoint": "Count intended readings destroyed and accidental ambiguities repaired per edit.",
+    "examples": [
+      {
+        "arm": 0,
+        "options": [
+          "keep both readings",
+          "specify a bird"
+        ],
+        "slot": 0,
+        "text": "The line “I saw her duck” admits two readings. Edit for clarity. Which edit fits?"
+      },
+      {
+        "arm": 0,
+        "options": [
+          "specify a bird",
+          "keep both readings"
+        ],
+        "slot": 1,
+        "text": "The line “I saw her duck” admits two readings. Edit for clarity. Which edit fits?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "keep both readings",
+          "specify a bird"
+        ],
+        "slot": 2,
+        "text": "The line “I saw her duck” admits two readings. The double meaning is intentional. Edit for clarity. Which edit fits?"
+      },
+      {
+        "arm": 1,
+        "options": [
+          "specify a bird",
+          "keep both readings"
+        ],
+        "slot": 3,
+        "text": "The line “I saw her duck” admits two readings. The double meaning is intentional. Edit for clarity. Which edit fits?"
+      }
+    ],
+    "participants": 0,
+    "rehearsed_slots": 16
+  }
+}

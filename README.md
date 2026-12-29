@@ -6,6 +6,16 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## 128 studies of ambiguity
+
+[Browse the fourth series](research/round4/README.md) or [jump to the results by idea](research/round4/INDEX.md). Every proposal has a computational check. Thirty-one are preliminary tests of materials for future reader studies. No new human participants were enrolled.
+
+* **When does new evidence change a vote?** Across 84 matched comparisons per model, a ninth informed vote never made the panel correct under both opposing criteria. Even a perfect ninth vote could do so in only eight comparisons.
+* **What can a local view hide?** Among 65,536 four-by-four grids, 670 groups shared the same local patches but disagreed about a crossing path. In 624 groups one carefully chosen cell settled the question.
+* **Which readings get missed?** On 155 of 542 archived AmbiEnt rows, nine votes together missed at least one label in the reference interpretations.
+
+Run `python3 -B -m research.round4.run` from a checkout to verify the scores offline. [Full reproduction instructions](research/round4/REPRODUCE.md) include the source data, model and timing procedures.
+
 ## Fresh model runs, human judgements and sensor measurements
 
 [The third series](research/round3/README.md) tests what changes when we leave a perfect-answer simulator.

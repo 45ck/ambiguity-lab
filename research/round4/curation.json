@@ -1,0 +1,18 @@
+{
+  "common_subset": {
+    "average_hits": 136,
+    "coverage_hits": 134,
+    "different_pairs": 18,
+    "held_out": 234,
+    "matched_trios": 78,
+    "training_gain": 18
+  },
+  "full_menu": {
+    "average_hits": 6,
+    "coverage_hits": 6,
+    "different_pairs": 0,
+    "eligible_prompts": 4,
+    "held_out": 8,
+    "training_gain": 0
+  }
+}
