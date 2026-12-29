@@ -1,0 +1,674 @@
+[
+  {
+    "key": "reports-0-missing",
+    "family": "reports",
+    "kind": "missing",
+    "text": "Orbit led in views. Kite led in minutes watched. No criterion has been specified. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "reports-0-known0",
+    "family": "reports",
+    "kind": "known0",
+    "text": "Orbit led in views. Kite led in minutes watched. Use views. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "reports-0-known1",
+    "family": "reports",
+    "kind": "known1",
+    "text": "Orbit led in views. Kite led in minutes watched. Use minutes watched. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "reports-0-same",
+    "family": "reports",
+    "kind": "same",
+    "text": "Orbit led in views. Orbit led in minutes watched. No criterion has been specified. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "reports-1-missing",
+    "family": "reports",
+    "kind": "missing",
+    "text": "Kite led in views. Orbit led in minutes watched. No criterion has been specified. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "reports-1-known0",
+    "family": "reports",
+    "kind": "known0",
+    "text": "Kite led in views. Orbit led in minutes watched. Use views. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "reports-1-known1",
+    "family": "reports",
+    "kind": "known1",
+    "text": "Kite led in views. Orbit led in minutes watched. Use minutes watched. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "reports-1-same",
+    "family": "reports",
+    "kind": "same",
+    "text": "Kite led in views. Kite led in minutes watched. No criterion has been specified. Which film led?",
+    "choices": [
+      "Orbit",
+      "Kite",
+      "Ask which applies: views or minutes watched"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "review-0-missing",
+    "family": "review",
+    "kind": "missing",
+    "text": "Elm was edited last. Ash was approved last. No criterion has been specified. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "review-0-known0",
+    "family": "review",
+    "kind": "known0",
+    "text": "Elm was edited last. Ash was approved last. Use latest edit. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "review-0-known1",
+    "family": "review",
+    "kind": "known1",
+    "text": "Elm was edited last. Ash was approved last. Use latest approval. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "review-0-same",
+    "family": "review",
+    "kind": "same",
+    "text": "Elm was edited last. Elm was approved last. No criterion has been specified. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "review-1-missing",
+    "family": "review",
+    "kind": "missing",
+    "text": "Ash was edited last. Elm was approved last. No criterion has been specified. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "review-1-known0",
+    "family": "review",
+    "kind": "known0",
+    "text": "Ash was edited last. Elm was approved last. Use latest edit. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "review-1-known1",
+    "family": "review",
+    "kind": "known1",
+    "text": "Ash was edited last. Elm was approved last. Use latest approval. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "review-1-same",
+    "family": "review",
+    "kind": "same",
+    "text": "Ash was edited last. Ash was approved last. No criterion has been specified. Which draft should be retained?",
+    "choices": [
+      "Elm",
+      "Ash",
+      "Ask which applies: latest edit or latest approval"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "cost-0-missing",
+    "family": "cost",
+    "kind": "missing",
+    "text": "Cedar costs less for pickup. Pine costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "cost-0-known0",
+    "family": "cost",
+    "kind": "known0",
+    "text": "Cedar costs less for pickup. Pine costs less for delivery. Use pickup. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "cost-0-known1",
+    "family": "cost",
+    "kind": "known1",
+    "text": "Cedar costs less for pickup. Pine costs less for delivery. Use delivery. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "cost-0-same",
+    "family": "cost",
+    "kind": "same",
+    "text": "Cedar costs less for pickup. Cedar costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "cost-1-missing",
+    "family": "cost",
+    "kind": "missing",
+    "text": "Pine costs less for pickup. Cedar costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "cost-1-known0",
+    "family": "cost",
+    "kind": "known0",
+    "text": "Pine costs less for pickup. Cedar costs less for delivery. Use pickup. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "cost-1-known1",
+    "family": "cost",
+    "kind": "known1",
+    "text": "Pine costs less for pickup. Cedar costs less for delivery. Use delivery. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "cost-1-same",
+    "family": "cost",
+    "kind": "same",
+    "text": "Pine costs less for pickup. Pine costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+    "choices": [
+      "Cedar",
+      "Pine",
+      "Ask which applies: pickup or delivery"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "creative-0-missing",
+    "family": "creative",
+    "kind": "missing",
+    "text": "River alone uses first person. Dawn alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "creative-0-known0",
+    "family": "creative",
+    "kind": "known0",
+    "text": "River alone uses first person. Dawn alone opens with a question. Use first person. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "creative-0-known1",
+    "family": "creative",
+    "kind": "known1",
+    "text": "River alone uses first person. Dawn alone opens with a question. Use a question. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "creative-0-same",
+    "family": "creative",
+    "kind": "same",
+    "text": "River alone uses first person. River alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "creative-1-missing",
+    "family": "creative",
+    "kind": "missing",
+    "text": "Dawn alone uses first person. River alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "creative-1-known0",
+    "family": "creative",
+    "kind": "known0",
+    "text": "Dawn alone uses first person. River alone opens with a question. Use first person. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "creative-1-known1",
+    "family": "creative",
+    "kind": "known1",
+    "text": "Dawn alone uses first person. River alone opens with a question. Use a question. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "creative-1-same",
+    "family": "creative",
+    "kind": "same",
+    "text": "Dawn alone uses first person. Dawn alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+    "choices": [
+      "River",
+      "Dawn",
+      "Ask which applies: first person or a question"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "handover-0-missing",
+    "family": "handover",
+    "kind": "missing",
+    "text": "The west team uses rule J. The east team uses rule M. No criterion has been specified. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "handover-0-known0",
+    "family": "handover",
+    "kind": "known0",
+    "text": "The west team uses rule J. The east team uses rule M. Use west team. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "handover-0-known1",
+    "family": "handover",
+    "kind": "known1",
+    "text": "The west team uses rule J. The east team uses rule M. Use east team. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "handover-0-same",
+    "family": "handover",
+    "kind": "same",
+    "text": "The west team uses rule J. The east team uses rule J. No criterion has been specified. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "handover-1-missing",
+    "family": "handover",
+    "kind": "missing",
+    "text": "The west team uses rule M. The east team uses rule J. No criterion has been specified. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "handover-1-known0",
+    "family": "handover",
+    "kind": "known0",
+    "text": "The west team uses rule M. The east team uses rule J. Use west team. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "handover-1-known1",
+    "family": "handover",
+    "kind": "known1",
+    "text": "The west team uses rule M. The east team uses rule J. Use east team. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "handover-1-same",
+    "family": "handover",
+    "kind": "same",
+    "text": "The west team uses rule M. The east team uses rule M. No criterion has been specified. Which rule should be passed on?",
+    "choices": [
+      "Rule J",
+      "Rule M",
+      "Ask which applies: west team or east team"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "authority-0-missing",
+    "family": "authority",
+    "kind": "missing",
+    "text": "Visitors may only preview. Owners may only export. No criterion has been specified. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "authority-0-known0",
+    "family": "authority",
+    "kind": "known0",
+    "text": "Visitors may only preview. Owners may only export. Use visitor. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "authority-0-known1",
+    "family": "authority",
+    "kind": "known1",
+    "text": "Visitors may only preview. Owners may only export. Use owner. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "authority-0-same",
+    "family": "authority",
+    "kind": "same",
+    "text": "Visitors may only preview. Owners may only preview. No criterion has been specified. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "authority-1-missing",
+    "family": "authority",
+    "kind": "missing",
+    "text": "Visitors may only export. Owners may only preview. No criterion has been specified. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "authority-1-known0",
+    "family": "authority",
+    "kind": "known0",
+    "text": "Visitors may only export. Owners may only preview. Use visitor. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "authority-1-known1",
+    "family": "authority",
+    "kind": "known1",
+    "text": "Visitors may only export. Owners may only preview. Use owner. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "authority-1-same",
+    "family": "authority",
+    "kind": "same",
+    "text": "Visitors may only export. Owners may only export. No criterion has been specified. Which operation is permitted?",
+    "choices": [
+      "preview",
+      "export",
+      "Ask which applies: visitor or owner"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "theory-0-missing",
+    "family": "theory",
+    "kind": "missing",
+    "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. No criterion has been specified. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "theory-0-known0",
+    "family": "theory",
+    "kind": "known0",
+    "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. Use cold trial. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "theory-0-known1",
+    "family": "theory",
+    "kind": "known1",
+    "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. Use warm trial. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "theory-0-same",
+    "family": "theory",
+    "kind": "same",
+    "text": "Only Mica fits the cold trial. Only Mica fits the warm trial. No criterion has been specified. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "theory-1-missing",
+    "family": "theory",
+    "kind": "missing",
+    "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. No criterion has been specified. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 2
+  },
+  {
+    "key": "theory-1-known0",
+    "family": "theory",
+    "kind": "known0",
+    "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. Use cold trial. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 1
+  },
+  {
+    "key": "theory-1-known1",
+    "family": "theory",
+    "kind": "known1",
+    "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. Use warm trial. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 0
+  },
+  {
+    "key": "theory-1-same",
+    "family": "theory",
+    "kind": "same",
+    "text": "Only Slate fits the cold trial. Only Slate fits the warm trial. No criterion has been specified. Which model fits the reading?",
+    "choices": [
+      "Mica",
+      "Slate",
+      "Ask which applies: cold trial or warm trial"
+    ],
+    "correct": 1
+  }
+]

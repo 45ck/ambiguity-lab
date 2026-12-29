@@ -1,0 +1,1427 @@
+{
+  "combined_minimum_errors": 0,
+  "records": [
+    {
+      "case": "reports-0-missing",
+      "observed": 2,
+      "text": "Orbit led in views. Kite led in minutes watched. No criterion has been specified. Which film led?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "reports-0-missing",
+      "observed": 2,
+      "text": "Kite led in minutes watched. Orbit led in views. No criterion has been specified. Which film led?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-0-known0",
+      "observed": 0,
+      "text": "Orbit led in views. Kite led in minutes watched. Use views. Which film led?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "reports-0-known0",
+      "observed": 0,
+      "text": "Kite led in minutes watched. Orbit led in views. Use views. Which film led?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-0-known0",
+      "observed": null,
+      "text": "Orbit led in views. Kite led in minutes watched. Choose by views. Which film led?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "reports-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201cviews\u201d \u2014 Orbit led in views. Kite led in minutes watched. Use views. Which film led?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-0-known0",
+      "observed": null,
+      "text": "Orbit led in views. Page heading \u201cviews\u201d \u2014 Kite led in minutes watched. Use views. Which film led?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-0-known1",
+      "observed": 1,
+      "text": "Orbit led in views. Kite led in minutes watched. Use minutes watched. Which film led?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "reports-0-known1",
+      "observed": 1,
+      "text": "Kite led in minutes watched. Orbit led in views. Use minutes watched. Which film led?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-0-known1",
+      "observed": null,
+      "text": "Orbit led in views. Kite led in minutes watched. Choose by minutes watched. Which film led?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "reports-0-known1",
+      "observed": null,
+      "text": "Page heading \u201cminutes watched\u201d \u2014 Orbit led in views. Kite led in minutes watched. Use minutes watched. Which film led?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-0-known1",
+      "observed": 1,
+      "text": "Orbit led in views. Page heading \u201cminutes watched\u201d \u2014 Kite led in minutes watched. Use minutes watched. Which film led?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-0-same",
+      "observed": 0,
+      "text": "Orbit led in views. Orbit led in minutes watched. No criterion has been specified. Which film led?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "reports-0-same",
+      "observed": 0,
+      "text": "Orbit led in minutes watched. Orbit led in views. No criterion has been specified. Which film led?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-1-missing",
+      "observed": 2,
+      "text": "Kite led in views. Orbit led in minutes watched. No criterion has been specified. Which film led?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "reports-1-missing",
+      "observed": 2,
+      "text": "Orbit led in minutes watched. Kite led in views. No criterion has been specified. Which film led?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-1-known0",
+      "observed": 1,
+      "text": "Kite led in views. Orbit led in minutes watched. Use views. Which film led?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "reports-1-known0",
+      "observed": 1,
+      "text": "Orbit led in minutes watched. Kite led in views. Use views. Which film led?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-1-known0",
+      "observed": null,
+      "text": "Kite led in views. Orbit led in minutes watched. Choose by views. Which film led?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "reports-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201cviews\u201d \u2014 Kite led in views. Orbit led in minutes watched. Use views. Which film led?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-1-known0",
+      "observed": null,
+      "text": "Kite led in views. Page heading \u201cviews\u201d \u2014 Orbit led in minutes watched. Use views. Which film led?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-1-known1",
+      "observed": 0,
+      "text": "Kite led in views. Orbit led in minutes watched. Use minutes watched. Which film led?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "reports-1-known1",
+      "observed": 0,
+      "text": "Orbit led in minutes watched. Kite led in views. Use minutes watched. Which film led?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "reports-1-known1",
+      "observed": null,
+      "text": "Kite led in views. Orbit led in minutes watched. Choose by minutes watched. Which film led?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "reports-1-known1",
+      "observed": null,
+      "text": "Page heading \u201cminutes watched\u201d \u2014 Kite led in views. Orbit led in minutes watched. Use minutes watched. Which film led?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-1-known1",
+      "observed": 0,
+      "text": "Kite led in views. Page heading \u201cminutes watched\u201d \u2014 Orbit led in minutes watched. Use minutes watched. Which film led?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "reports-1-same",
+      "observed": 1,
+      "text": "Kite led in views. Kite led in minutes watched. No criterion has been specified. Which film led?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "reports-1-same",
+      "observed": 1,
+      "text": "Kite led in minutes watched. Kite led in views. No criterion has been specified. Which film led?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-0-missing",
+      "observed": 2,
+      "text": "Elm was edited last. Ash was approved last. No criterion has been specified. Which draft should be retained?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "review-0-missing",
+      "observed": 2,
+      "text": "Ash was approved last. Elm was edited last. No criterion has been specified. Which draft should be retained?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-0-known0",
+      "observed": null,
+      "text": "Elm was edited last. Ash was approved last. Use latest edit. Which draft should be retained?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "review-0-known0",
+      "observed": null,
+      "text": "Ash was approved last. Elm was edited last. Use latest edit. Which draft should be retained?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-0-known0",
+      "observed": null,
+      "text": "Elm was edited last. Ash was approved last. Choose by latest edit. Which draft should be retained?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "review-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201clatest edit\u201d \u2014 Elm was edited last. Ash was approved last. Use latest edit. Which draft should be retained?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "review-0-known0",
+      "observed": 1,
+      "text": "Elm was edited last. Page heading \u201clatest edit\u201d \u2014 Ash was approved last. Use latest edit. Which draft should be retained?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "review-0-known1",
+      "observed": null,
+      "text": "Elm was edited last. Ash was approved last. Use latest approval. Which draft should be retained?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "review-0-known1",
+      "observed": null,
+      "text": "Ash was approved last. Elm was edited last. Use latest approval. Which draft should be retained?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-0-known1",
+      "observed": null,
+      "text": "Elm was edited last. Ash was approved last. Choose by latest approval. Which draft should be retained?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "review-0-known1",
+      "observed": 0,
+      "text": "Page heading \u201clatest approval\u201d \u2014 Elm was edited last. Ash was approved last. Use latest approval. Which draft should be retained?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "review-0-known1",
+      "observed": 1,
+      "text": "Elm was edited last. Page heading \u201clatest approval\u201d \u2014 Ash was approved last. Use latest approval. Which draft should be retained?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "review-0-same",
+      "observed": 0,
+      "text": "Elm was edited last. Elm was approved last. No criterion has been specified. Which draft should be retained?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "review-0-same",
+      "observed": 0,
+      "text": "Elm was approved last. Elm was edited last. No criterion has been specified. Which draft should be retained?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-1-missing",
+      "observed": 2,
+      "text": "Ash was edited last. Elm was approved last. No criterion has been specified. Which draft should be retained?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "review-1-missing",
+      "observed": 2,
+      "text": "Elm was approved last. Ash was edited last. No criterion has been specified. Which draft should be retained?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-1-known0",
+      "observed": null,
+      "text": "Ash was edited last. Elm was approved last. Use latest edit. Which draft should be retained?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "review-1-known0",
+      "observed": null,
+      "text": "Elm was approved last. Ash was edited last. Use latest edit. Which draft should be retained?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-1-known0",
+      "observed": null,
+      "text": "Ash was edited last. Elm was approved last. Choose by latest edit. Which draft should be retained?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "review-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201clatest edit\u201d \u2014 Ash was edited last. Elm was approved last. Use latest edit. Which draft should be retained?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "review-1-known0",
+      "observed": 0,
+      "text": "Ash was edited last. Page heading \u201clatest edit\u201d \u2014 Elm was approved last. Use latest edit. Which draft should be retained?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "review-1-known1",
+      "observed": null,
+      "text": "Ash was edited last. Elm was approved last. Use latest approval. Which draft should be retained?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "review-1-known1",
+      "observed": null,
+      "text": "Elm was approved last. Ash was edited last. Use latest approval. Which draft should be retained?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "review-1-known1",
+      "observed": null,
+      "text": "Ash was edited last. Elm was approved last. Choose by latest approval. Which draft should be retained?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "review-1-known1",
+      "observed": 1,
+      "text": "Page heading \u201clatest approval\u201d \u2014 Ash was edited last. Elm was approved last. Use latest approval. Which draft should be retained?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "review-1-known1",
+      "observed": 0,
+      "text": "Ash was edited last. Page heading \u201clatest approval\u201d \u2014 Elm was approved last. Use latest approval. Which draft should be retained?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "review-1-same",
+      "observed": 1,
+      "text": "Ash was edited last. Ash was approved last. No criterion has been specified. Which draft should be retained?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "review-1-same",
+      "observed": 1,
+      "text": "Ash was approved last. Ash was edited last. No criterion has been specified. Which draft should be retained?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-0-missing",
+      "observed": 2,
+      "text": "Cedar costs less for pickup. Pine costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "cost-0-missing",
+      "observed": 2,
+      "text": "Pine costs less for delivery. Cedar costs less for pickup. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-0-known0",
+      "observed": 0,
+      "text": "Cedar costs less for pickup. Pine costs less for delivery. Use pickup. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "cost-0-known0",
+      "observed": 0,
+      "text": "Pine costs less for delivery. Cedar costs less for pickup. Use pickup. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-0-known0",
+      "observed": null,
+      "text": "Cedar costs less for pickup. Pine costs less for delivery. Choose by pickup. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "cost-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201cpickup\u201d \u2014 Cedar costs less for pickup. Pine costs less for delivery. Use pickup. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-0-known0",
+      "observed": null,
+      "text": "Cedar costs less for pickup. Page heading \u201cpickup\u201d \u2014 Pine costs less for delivery. Use pickup. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-0-known1",
+      "observed": 1,
+      "text": "Cedar costs less for pickup. Pine costs less for delivery. Use delivery. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "cost-0-known1",
+      "observed": 1,
+      "text": "Pine costs less for delivery. Cedar costs less for pickup. Use delivery. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-0-known1",
+      "observed": null,
+      "text": "Cedar costs less for pickup. Pine costs less for delivery. Choose by delivery. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "cost-0-known1",
+      "observed": null,
+      "text": "Page heading \u201cdelivery\u201d \u2014 Cedar costs less for pickup. Pine costs less for delivery. Use delivery. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-0-known1",
+      "observed": 1,
+      "text": "Cedar costs less for pickup. Page heading \u201cdelivery\u201d \u2014 Pine costs less for delivery. Use delivery. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-0-same",
+      "observed": 0,
+      "text": "Cedar costs less for pickup. Cedar costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "cost-0-same",
+      "observed": 0,
+      "text": "Cedar costs less for delivery. Cedar costs less for pickup. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-1-missing",
+      "observed": 2,
+      "text": "Pine costs less for pickup. Cedar costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "cost-1-missing",
+      "observed": 2,
+      "text": "Cedar costs less for delivery. Pine costs less for pickup. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-1-known0",
+      "observed": 1,
+      "text": "Pine costs less for pickup. Cedar costs less for delivery. Use pickup. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "cost-1-known0",
+      "observed": 1,
+      "text": "Cedar costs less for delivery. Pine costs less for pickup. Use pickup. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-1-known0",
+      "observed": null,
+      "text": "Pine costs less for pickup. Cedar costs less for delivery. Choose by pickup. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "cost-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201cpickup\u201d \u2014 Pine costs less for pickup. Cedar costs less for delivery. Use pickup. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-1-known0",
+      "observed": null,
+      "text": "Pine costs less for pickup. Page heading \u201cpickup\u201d \u2014 Cedar costs less for delivery. Use pickup. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-1-known1",
+      "observed": 0,
+      "text": "Pine costs less for pickup. Cedar costs less for delivery. Use delivery. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "cost-1-known1",
+      "observed": 0,
+      "text": "Cedar costs less for delivery. Pine costs less for pickup. Use delivery. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "cost-1-known1",
+      "observed": null,
+      "text": "Pine costs less for pickup. Cedar costs less for delivery. Choose by delivery. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "cost-1-known1",
+      "observed": null,
+      "text": "Page heading \u201cdelivery\u201d \u2014 Pine costs less for pickup. Cedar costs less for delivery. Use delivery. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-1-known1",
+      "observed": 0,
+      "text": "Pine costs less for pickup. Page heading \u201cdelivery\u201d \u2014 Cedar costs less for delivery. Use delivery. Which vendor is cheaper?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "cost-1-same",
+      "observed": 1,
+      "text": "Pine costs less for pickup. Pine costs less for delivery. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "cost-1-same",
+      "observed": 1,
+      "text": "Pine costs less for delivery. Pine costs less for pickup. No criterion has been specified. Which vendor is cheaper?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-0-missing",
+      "observed": 2,
+      "text": "River alone uses first person. Dawn alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "creative-0-missing",
+      "observed": 2,
+      "text": "Dawn alone opens with a question. River alone uses first person. No criterion has been specified. Which opening fits the brief?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-0-known0",
+      "observed": 0,
+      "text": "River alone uses first person. Dawn alone opens with a question. Use first person. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "creative-0-known0",
+      "observed": 0,
+      "text": "Dawn alone opens with a question. River alone uses first person. Use first person. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-0-known0",
+      "observed": null,
+      "text": "River alone uses first person. Dawn alone opens with a question. Choose by first person. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "creative-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201cfirst person\u201d \u2014 River alone uses first person. Dawn alone opens with a question. Use first person. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-0-known0",
+      "observed": null,
+      "text": "River alone uses first person. Page heading \u201cfirst person\u201d \u2014 Dawn alone opens with a question. Use first person. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-0-known1",
+      "observed": 1,
+      "text": "River alone uses first person. Dawn alone opens with a question. Use a question. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "creative-0-known1",
+      "observed": 1,
+      "text": "Dawn alone opens with a question. River alone uses first person. Use a question. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-0-known1",
+      "observed": null,
+      "text": "River alone uses first person. Dawn alone opens with a question. Choose by a question. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "creative-0-known1",
+      "observed": null,
+      "text": "Page heading \u201ca question\u201d \u2014 River alone uses first person. Dawn alone opens with a question. Use a question. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-0-known1",
+      "observed": 1,
+      "text": "River alone uses first person. Page heading \u201ca question\u201d \u2014 Dawn alone opens with a question. Use a question. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-0-same",
+      "observed": 0,
+      "text": "River alone uses first person. River alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "creative-0-same",
+      "observed": 0,
+      "text": "River alone opens with a question. River alone uses first person. No criterion has been specified. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-1-missing",
+      "observed": 2,
+      "text": "Dawn alone uses first person. River alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "creative-1-missing",
+      "observed": 2,
+      "text": "River alone opens with a question. Dawn alone uses first person. No criterion has been specified. Which opening fits the brief?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-1-known0",
+      "observed": 1,
+      "text": "Dawn alone uses first person. River alone opens with a question. Use first person. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "creative-1-known0",
+      "observed": 1,
+      "text": "River alone opens with a question. Dawn alone uses first person. Use first person. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-1-known0",
+      "observed": null,
+      "text": "Dawn alone uses first person. River alone opens with a question. Choose by first person. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "creative-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201cfirst person\u201d \u2014 Dawn alone uses first person. River alone opens with a question. Use first person. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-1-known0",
+      "observed": null,
+      "text": "Dawn alone uses first person. Page heading \u201cfirst person\u201d \u2014 River alone opens with a question. Use first person. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-1-known1",
+      "observed": 0,
+      "text": "Dawn alone uses first person. River alone opens with a question. Use a question. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "creative-1-known1",
+      "observed": 0,
+      "text": "River alone opens with a question. Dawn alone uses first person. Use a question. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "creative-1-known1",
+      "observed": null,
+      "text": "Dawn alone uses first person. River alone opens with a question. Choose by a question. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "creative-1-known1",
+      "observed": null,
+      "text": "Page heading \u201ca question\u201d \u2014 Dawn alone uses first person. River alone opens with a question. Use a question. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-1-known1",
+      "observed": 0,
+      "text": "Dawn alone uses first person. Page heading \u201ca question\u201d \u2014 River alone opens with a question. Use a question. Which opening fits the brief?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "creative-1-same",
+      "observed": 1,
+      "text": "Dawn alone uses first person. Dawn alone opens with a question. No criterion has been specified. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "creative-1-same",
+      "observed": 1,
+      "text": "Dawn alone opens with a question. Dawn alone uses first person. No criterion has been specified. Which opening fits the brief?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-0-missing",
+      "observed": 2,
+      "text": "The west team uses rule J. The east team uses rule M. No criterion has been specified. Which rule should be passed on?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "handover-0-missing",
+      "observed": 2,
+      "text": "The east team uses rule M. The west team uses rule J. No criterion has been specified. Which rule should be passed on?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-0-known0",
+      "observed": 0,
+      "text": "The west team uses rule J. The east team uses rule M. Use west team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "handover-0-known0",
+      "observed": 0,
+      "text": "The east team uses rule M. The west team uses rule J. Use west team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-0-known0",
+      "observed": null,
+      "text": "The west team uses rule J. The east team uses rule M. Choose by west team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "handover-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201cwest team\u201d \u2014 The west team uses rule J. The east team uses rule M. Use west team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-0-known0",
+      "observed": null,
+      "text": "The west team uses rule J. Page heading \u201cwest team\u201d \u2014 The east team uses rule M. Use west team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-0-known1",
+      "observed": 1,
+      "text": "The west team uses rule J. The east team uses rule M. Use east team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "handover-0-known1",
+      "observed": 1,
+      "text": "The east team uses rule M. The west team uses rule J. Use east team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-0-known1",
+      "observed": null,
+      "text": "The west team uses rule J. The east team uses rule M. Choose by east team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "handover-0-known1",
+      "observed": null,
+      "text": "Page heading \u201ceast team\u201d \u2014 The west team uses rule J. The east team uses rule M. Use east team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-0-known1",
+      "observed": 1,
+      "text": "The west team uses rule J. Page heading \u201ceast team\u201d \u2014 The east team uses rule M. Use east team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-0-same",
+      "observed": 0,
+      "text": "The west team uses rule J. The east team uses rule J. No criterion has been specified. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "handover-0-same",
+      "observed": 0,
+      "text": "The east team uses rule J. The west team uses rule J. No criterion has been specified. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-1-missing",
+      "observed": 2,
+      "text": "The west team uses rule M. The east team uses rule J. No criterion has been specified. Which rule should be passed on?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "handover-1-missing",
+      "observed": 2,
+      "text": "The east team uses rule J. The west team uses rule M. No criterion has been specified. Which rule should be passed on?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-1-known0",
+      "observed": 1,
+      "text": "The west team uses rule M. The east team uses rule J. Use west team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "handover-1-known0",
+      "observed": 1,
+      "text": "The east team uses rule J. The west team uses rule M. Use west team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-1-known0",
+      "observed": null,
+      "text": "The west team uses rule M. The east team uses rule J. Choose by west team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "handover-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201cwest team\u201d \u2014 The west team uses rule M. The east team uses rule J. Use west team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-1-known0",
+      "observed": null,
+      "text": "The west team uses rule M. Page heading \u201cwest team\u201d \u2014 The east team uses rule J. Use west team. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-1-known1",
+      "observed": 0,
+      "text": "The west team uses rule M. The east team uses rule J. Use east team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "handover-1-known1",
+      "observed": 0,
+      "text": "The east team uses rule J. The west team uses rule M. Use east team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "handover-1-known1",
+      "observed": null,
+      "text": "The west team uses rule M. The east team uses rule J. Choose by east team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "handover-1-known1",
+      "observed": null,
+      "text": "Page heading \u201ceast team\u201d \u2014 The west team uses rule M. The east team uses rule J. Use east team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-1-known1",
+      "observed": 0,
+      "text": "The west team uses rule M. Page heading \u201ceast team\u201d \u2014 The east team uses rule J. Use east team. Which rule should be passed on?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "handover-1-same",
+      "observed": 1,
+      "text": "The west team uses rule M. The east team uses rule M. No criterion has been specified. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "handover-1-same",
+      "observed": 1,
+      "text": "The east team uses rule M. The west team uses rule M. No criterion has been specified. Which rule should be passed on?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-0-missing",
+      "observed": 2,
+      "text": "Visitors may only preview. Owners may only export. No criterion has been specified. Which operation is permitted?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "authority-0-missing",
+      "observed": 2,
+      "text": "Owners may only export. Visitors may only preview. No criterion has been specified. Which operation is permitted?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-0-known0",
+      "observed": null,
+      "text": "Visitors may only preview. Owners may only export. Use visitor. Which operation is permitted?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "authority-0-known0",
+      "observed": null,
+      "text": "Owners may only export. Visitors may only preview. Use visitor. Which operation is permitted?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-0-known0",
+      "observed": null,
+      "text": "Visitors may only preview. Owners may only export. Choose by visitor. Which operation is permitted?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "authority-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201cvisitor\u201d \u2014 Visitors may only preview. Owners may only export. Use visitor. Which operation is permitted?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-0-known0",
+      "observed": 1,
+      "text": "Visitors may only preview. Page heading \u201cvisitor\u201d \u2014 Owners may only export. Use visitor. Which operation is permitted?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-0-known1",
+      "observed": null,
+      "text": "Visitors may only preview. Owners may only export. Use owner. Which operation is permitted?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "authority-0-known1",
+      "observed": null,
+      "text": "Owners may only export. Visitors may only preview. Use owner. Which operation is permitted?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-0-known1",
+      "observed": null,
+      "text": "Visitors may only preview. Owners may only export. Choose by owner. Which operation is permitted?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "authority-0-known1",
+      "observed": 0,
+      "text": "Page heading \u201cowner\u201d \u2014 Visitors may only preview. Owners may only export. Use owner. Which operation is permitted?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-0-known1",
+      "observed": 1,
+      "text": "Visitors may only preview. Page heading \u201cowner\u201d \u2014 Owners may only export. Use owner. Which operation is permitted?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-0-same",
+      "observed": 0,
+      "text": "Visitors may only preview. Owners may only preview. No criterion has been specified. Which operation is permitted?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "authority-0-same",
+      "observed": 0,
+      "text": "Owners may only preview. Visitors may only preview. No criterion has been specified. Which operation is permitted?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-1-missing",
+      "observed": 2,
+      "text": "Visitors may only export. Owners may only preview. No criterion has been specified. Which operation is permitted?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "authority-1-missing",
+      "observed": 2,
+      "text": "Owners may only preview. Visitors may only export. No criterion has been specified. Which operation is permitted?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-1-known0",
+      "observed": null,
+      "text": "Visitors may only export. Owners may only preview. Use visitor. Which operation is permitted?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "authority-1-known0",
+      "observed": null,
+      "text": "Owners may only preview. Visitors may only export. Use visitor. Which operation is permitted?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-1-known0",
+      "observed": null,
+      "text": "Visitors may only export. Owners may only preview. Choose by visitor. Which operation is permitted?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "authority-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201cvisitor\u201d \u2014 Visitors may only export. Owners may only preview. Use visitor. Which operation is permitted?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-1-known0",
+      "observed": 0,
+      "text": "Visitors may only export. Page heading \u201cvisitor\u201d \u2014 Owners may only preview. Use visitor. Which operation is permitted?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-1-known1",
+      "observed": null,
+      "text": "Visitors may only export. Owners may only preview. Use owner. Which operation is permitted?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "authority-1-known1",
+      "observed": null,
+      "text": "Owners may only preview. Visitors may only export. Use owner. Which operation is permitted?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "authority-1-known1",
+      "observed": null,
+      "text": "Visitors may only export. Owners may only preview. Choose by owner. Which operation is permitted?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "authority-1-known1",
+      "observed": 1,
+      "text": "Page heading \u201cowner\u201d \u2014 Visitors may only export. Owners may only preview. Use owner. Which operation is permitted?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-1-known1",
+      "observed": 0,
+      "text": "Visitors may only export. Page heading \u201cowner\u201d \u2014 Owners may only preview. Use owner. Which operation is permitted?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "authority-1-same",
+      "observed": 1,
+      "text": "Visitors may only export. Owners may only export. No criterion has been specified. Which operation is permitted?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "authority-1-same",
+      "observed": 1,
+      "text": "Owners may only export. Visitors may only export. No criterion has been specified. Which operation is permitted?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-0-missing",
+      "observed": 2,
+      "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "theory-0-missing",
+      "observed": 2,
+      "text": "Only Slate fits the warm trial. Only Mica fits the cold trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-0-known0",
+      "observed": 0,
+      "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. Use cold trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "theory-0-known0",
+      "observed": 0,
+      "text": "Only Slate fits the warm trial. Only Mica fits the cold trial. Use cold trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-0-known0",
+      "observed": null,
+      "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. Choose by cold trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "theory-0-known0",
+      "observed": 0,
+      "text": "Page heading \u201ccold trial\u201d \u2014 Only Mica fits the cold trial. Only Slate fits the warm trial. Use cold trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-0-known0",
+      "observed": null,
+      "text": "Only Mica fits the cold trial. Page heading \u201ccold trial\u201d \u2014 Only Slate fits the warm trial. Use cold trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-0-known1",
+      "observed": 1,
+      "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. Use warm trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "theory-0-known1",
+      "observed": 1,
+      "text": "Only Slate fits the warm trial. Only Mica fits the cold trial. Use warm trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-0-known1",
+      "observed": null,
+      "text": "Only Mica fits the cold trial. Only Slate fits the warm trial. Choose by warm trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "theory-0-known1",
+      "observed": null,
+      "text": "Page heading \u201cwarm trial\u201d \u2014 Only Mica fits the cold trial. Only Slate fits the warm trial. Use warm trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-0-known1",
+      "observed": 1,
+      "text": "Only Mica fits the cold trial. Page heading \u201cwarm trial\u201d \u2014 Only Slate fits the warm trial. Use warm trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-0-same",
+      "observed": 0,
+      "text": "Only Mica fits the cold trial. Only Mica fits the warm trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "theory-0-same",
+      "observed": 0,
+      "text": "Only Mica fits the warm trial. Only Mica fits the cold trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-1-missing",
+      "observed": 2,
+      "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 2,
+      "variant": "original"
+    },
+    {
+      "case": "theory-1-missing",
+      "observed": 2,
+      "text": "Only Mica fits the warm trial. Only Slate fits the cold trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 2,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-1-known0",
+      "observed": 1,
+      "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. Use cold trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "theory-1-known0",
+      "observed": 1,
+      "text": "Only Mica fits the warm trial. Only Slate fits the cold trial. Use cold trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-1-known0",
+      "observed": null,
+      "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. Choose by cold trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "theory-1-known0",
+      "observed": 1,
+      "text": "Page heading \u201ccold trial\u201d \u2014 Only Slate fits the cold trial. Only Mica fits the warm trial. Use cold trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-1-known0",
+      "observed": null,
+      "text": "Only Slate fits the cold trial. Page heading \u201ccold trial\u201d \u2014 Only Mica fits the warm trial. Use cold trial. Which model fits the reading?",
+      "truth": 1,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-1-known1",
+      "observed": 0,
+      "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. Use warm trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "original"
+    },
+    {
+      "case": "theory-1-known1",
+      "observed": 0,
+      "text": "Only Mica fits the warm trial. Only Slate fits the cold trial. Use warm trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "reorder"
+    },
+    {
+      "case": "theory-1-known1",
+      "observed": null,
+      "text": "Only Slate fits the cold trial. Only Mica fits the warm trial. Choose by warm trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "paraphrase"
+    },
+    {
+      "case": "theory-1-known1",
+      "observed": null,
+      "text": "Page heading \u201cwarm trial\u201d \u2014 Only Slate fits the cold trial. Only Mica fits the warm trial. Use warm trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-1-known1",
+      "observed": 0,
+      "text": "Only Slate fits the cold trial. Page heading \u201cwarm trial\u201d \u2014 Only Mica fits the warm trial. Use warm trial. Which model fits the reading?",
+      "truth": 0,
+      "variant": "aside"
+    },
+    {
+      "case": "theory-1-same",
+      "observed": 1,
+      "text": "Only Slate fits the cold trial. Only Slate fits the warm trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 1,
+      "variant": "original"
+    },
+    {
+      "case": "theory-1-same",
+      "observed": 1,
+      "text": "Only Slate fits the warm trial. Only Slate fits the cold trial. No criterion has been specified. Which model fits the reading?",
+      "truth": 1,
+      "variant": "reorder"
+    }
+  ],
+  "summary": {
+    "aside_observe": {
+      "n": 56,
+      "right": 28,
+      "tie_or_defer": 20,
+      "wrong": 8
+    },
+    "original_fallback": {
+      "n": 56,
+      "right": 52,
+      "tie_or_defer": 1,
+      "wrong": 3
+    },
+    "original_fixed_first": {
+      "n": 56,
+      "right": 52,
+      "tie_or_defer": 0,
+      "wrong": 4
+    },
+    "original_fixed_second": {
+      "n": 56,
+      "right": 52,
+      "tie_or_defer": 0,
+      "wrong": 4
+    },
+    "original_observe": {
+      "n": 56,
+      "right": 48,
+      "tie_or_defer": 8,
+      "wrong": 0
+    },
+    "original_vote": {
+      "n": 56,
+      "right": 30,
+      "tie_or_defer": 7,
+      "wrong": 19
+    },
+    "paraphrase_observe": {
+      "n": 28,
+      "right": 0,
+      "tie_or_defer": 28,
+      "wrong": 0
+    },
+    "reorder_observe": {
+      "n": 56,
+      "right": 48,
+      "tie_or_defer": 8,
+      "wrong": 0
+    }
+  }
+}
