@@ -1,0 +1,9 @@
+{
+  "questions": {"Quick screen": 1, "Bench test": 4},
+  "worlds": [
+    {"id": "sound", "weight": 9, "losses": {"dispatch": 0, "rework": 15},
+     "answers": {"Quick screen": {"flag": 1, "clear": 9}, "Bench test": "pass"}},
+    {"id": "faulty", "weight": 1, "losses": {"dispatch": 100, "rework": 15},
+     "answers": {"Quick screen": {"flag": 1, "clear": 1}, "Bench test": "fail"}}
+  ]
+}

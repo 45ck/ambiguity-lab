@@ -1,0 +1,9 @@
+{
+  "questions": {"Check left": 1, "Check right": 1},
+  "worlds": [
+    {"id":"00","actions":["match"], "answers":{"Check left":"off","Check right":"off"}},
+    {"id":"01","actions":["differ"],"answers":{"Check left":"off","Check right":"on"}},
+    {"id":"10","actions":["differ"],"answers":{"Check left":"on","Check right":"off"}},
+    {"id":"11","actions":["match"], "answers":{"Check left":"on","Check right":"on"}}
+  ]
+}
