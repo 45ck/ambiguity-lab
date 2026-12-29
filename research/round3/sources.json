@@ -1,0 +1,47 @@
+{
+  "base-decoder_model_quantized.onnx": {
+    "group": "base",
+    "sha256": "da32795e448c704c40a9bfd52eb0aefb3cd976555d0747ed0227c6653bad0410",
+    "url": "https://huggingface.co/Xenova/flan-t5-base/resolve/c6a1b98a4a35e1063d88edaceef4dc52cf3b2784/onnx/decoder_model_quantized.onnx"
+  },
+  "base-encoder_model_quantized.onnx": {
+    "group": "base",
+    "sha256": "ea3f6bf594f5e4133311a59d54d3471ae2440bbe613bca398248c2bd32a5b6ec",
+    "url": "https://huggingface.co/Xenova/flan-t5-base/resolve/c6a1b98a4a35e1063d88edaceef4dc52cf3b2784/onnx/encoder_model_quantized.onnx"
+  },
+  "base-tokenizer.json": {
+    "group": "base",
+    "sha256": "d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335",
+    "url": "https://huggingface.co/Xenova/flan-t5-base/resolve/c6a1b98a4a35e1063d88edaceef4dc52cf3b2784/tokenizer.json"
+  },
+  "har.zip": {
+    "group": "motion",
+    "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+    "url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip"
+  },
+  "mnli_m.jsonl": {
+    "group": "votes",
+    "sha256": "8eb49b589488e7b1a9ec95fb8a864bd50f0509b4f808eed0aed3f8167617664d",
+    "url": "https://huggingface.co/datasets/earino/chaosnli/resolve/bf8d66a1d3434ac8b90ffc392b1b5e44bdf7e439/raw/chaosNLI_mnli_m.jsonl"
+  },
+  "small-decoder_model_quantized.onnx": {
+    "group": "small",
+    "sha256": "7f090cbd1281a9c896a070b424ceb18df45da6e78d16895a14c72387708db216",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/311454e83bc784267fd7eef5940ee854144abbec/onnx/decoder_model_quantized.onnx"
+  },
+  "small-encoder_model_quantized.onnx": {
+    "group": "small",
+    "sha256": "968ce399b8dcdfd4c36833db51e9f78f327f7272ee9e2777fc2b3c8693208e90",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/311454e83bc784267fd7eef5940ee854144abbec/onnx/encoder_model_quantized.onnx"
+  },
+  "small-tokenizer.json": {
+    "group": "small",
+    "sha256": "d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/311454e83bc784267fd7eef5940ee854144abbec/tokenizer.json"
+  },
+  "snli.jsonl": {
+    "group": "votes",
+    "sha256": "99f9015ddda7d85f66a087452bc30d53974314fe27e7d589e2f41ad44bd509c1",
+    "url": "https://huggingface.co/datasets/earino/chaosnli/resolve/bf8d66a1d3434ac8b90ffc392b1b5e44bdf7e439/raw/chaosNLI_snli.jsonl"
+  }
+}
