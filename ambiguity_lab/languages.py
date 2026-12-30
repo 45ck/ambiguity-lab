@@ -235,6 +235,10 @@ def compile_language(program):
     """Return a bounded membership predicate for a learner-produced program."""
     width = program["width"]
     kind = program["kind"]
+    if kind == "conditional":
+        from .conditional import accepts
+
+        return lambda seq: accepts(program, seq)
     if kind == "literal":
         corpus = {tuple(w) for w in program["words"]}
         predicate = corpus.__contains__

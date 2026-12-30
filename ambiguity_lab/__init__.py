@@ -1,5 +1,6 @@
 """Finite ambiguity experiments. All results are conditional on the supplied model."""
 
+from .conditional import adopt, conditions, translate
 from .core import Limit, Problem, Tree
 from .discovery import design, discover, run_design, synthesize
 from .induction import fit, predict
@@ -13,9 +14,11 @@ __all__ = [
     "Limit",
     "Problem",
     "Tree",
+    "adopt",
     "apply_operator",
     "challenge",
     "compile_language",
+    "conditions",
     "design",
     "design_language",
     "discover",
@@ -29,4 +32,5 @@ __all__ = [
     "run_design",
     "separating_tests",
     "synthesize",
+    "translate",
 ]

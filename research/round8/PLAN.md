@@ -26,3 +26,9 @@ After the initial controls exposed a simple regular task, we added a staged sele
 The novelty comparison asks whether prepending and appending fixed material can reproduce the observed experiment on the given operand. This is a deliberately limited test. Distinctness from every possible general program is outside scope.
 
 The first prospective run halted while constructing the HTML selection examples. The renderer split a complete encoded entity at its leading ampersand and could not represent the remaining letters. No aggregate result was produced. The first three tasks had run in memory. Fix the renderer to prefer the longest matching token, preserve the task, seeds, budgets, learner and evaluator, then rerun the full panel. This is an evaluation fixture correction after the freeze.
+
+## Conditional rules after the first software results
+
+Both capitalisation and run grouping defeated uniform updates. Add a second induction procedure after seeing this result. When the initial language fails a check, infer states from the output changes required by each possible one-token extension. Measure proposed edits, try replacements on rejection and merge equal emission signatures. Permit zero to two output tokens per new input token. Only replace the starting program if the new model strictly reduces selection errors. Withhold any incomplete or contradicted candidate.
+
+The two motivating tasks are revisits. Freeze seven other behaviours for separate scoring. Include prefix-dependent and non-prefix operations, a one-to-many case and a simple transformation. Compare an additional allowance of 24 versus 512 calls. Score a control using the same measurements with state changes removed. Keep the same short, selection and test length separation with new seeds. The comparison includes the cost of checks and all rejected attempts.
