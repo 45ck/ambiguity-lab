@@ -6,6 +6,19 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Learn when to change the search
+
+Two programs fit every example up to four bits. At five bits one remembers the whole sequence and the other starts over. The learner invents a growing memory, tests the difference and uses its new instruction in a larger program.
+
+```sh
+python3 -m ambiguity_lab evolve examples/loop.json --baseline --predict 10101
+python3 -m ambiguity_lab evolve examples/loop.json --predict 10101
+```
+
+The learner can also change how it searches for the next search order. On 120 fresh tasks the original order solved 18, the first learned order solved 55 and the final recursive order solved 48. The [study](research/round10/README.md) shows when another round earned back its cost and why keeping the earlier order often won.
+
+[Retrain from scratch](docs/EVOLVE.md#watch-a-search-retrain-and-solve-a-new-task) · [Run your own cases](docs/EVOLVE.md) · [Compare outcomes](research/round10/results.csv) · [Reproduce the experiments](research/round10/README.md#reproduce)
+
 ## Learn a better way to build a model
 
 Two 14-state models give opposite answers on the same input. The new learner observes how a calendar changes, turns its transitions into an operation and combines that operation with another rule. It tests the resulting procedure on separate tasks before using it to build a model on a new alphabet.
