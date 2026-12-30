@@ -164,12 +164,13 @@ def rewrites(width, training, read, budget, reuse):
     return record
 
 
-def evolve(width, examples, checks, read, *, budget=512, reuse=True, extend=True):
+def evolve(width, examples, checks, read, *, budget=512, reuse=True, extend=True, probe_runs=0):
     """Use a shared cache and at most budget new oracle calls. Checks also drive stopping."""
     require(
         positive(budget) and budget <= 4096 and callable(read),
         "need a reader and a budget of 1 to 4096",
     )
+    require(type(probe_runs) is int and 0 <= probe_runs <= 8, "need 0 to 8 run probes")
     initial = evidence(width, examples)
     validation = {}
     for seq, y in checks:
@@ -197,14 +198,18 @@ def evolve(width, examples, checks, read, *, budget=512, reuse=True, extend=True
     history = []
     best = None
 
-    def assess(stage, models, status):
+    def assess(stage, models, status, *, repair=False):
         nonlocal best
         scores = {}
         for name, m in models.items():
             f = compile_language(m)
             errors = sum(f(w) != y for w, y in validation.items())
             scores[name] = errors
-            if best is None or errors < best[0]:
+            if (
+                best is None
+                or errors < best[0]
+                or (repair and errors == best[0] and best[1] != stage)
+            ):
                 best = (errors, stage, name, m)
         history.append(
             {
@@ -239,6 +244,33 @@ def evolve(width, examples, checks, read, *, budget=512, reuse=True, extend=True
             before_context, cache, measure, min(4, budget - len(log))
         )
         assess("context", {"local": proposed}, "tested" if context["trials"] else "no distinction")
+    # A good selection score can conceal a grammar that contradicts short observations.
+    # Only break ties in favour of a layer if it removes every acquired contradiction.
+    if best[3]["kind"] == "grammar":
+        predict = compile_language(best[3])
+        conflicts = sum(predict(w) != y for w, y in cache.items())
+        if conflicts:
+            from .lexical import challenge, layers
+
+            proposals = {}
+            for model in layers(width, cache):
+                predict = compile_language(model)
+                if all(predict(w) == y for w, y in cache.items()):
+                    proposals[f"run_{model['token']}"] = model
+            assess(
+                "lexical", proposals, "tested" if proposals else "no consistent layer", repair=True
+            )
+            history[-1]["prior_conflicts"] = conflicts
+            if best[1] == "lexical" and not best[0] and probe_runs and len(log) < budget:
+                checked, status = challenge(
+                    best[3], cache, validation, measure, min(probe_runs, budget - len(log))
+                )
+                assess(
+                    "run_probe",
+                    {"bounded": checked} if checked is not best[3] else {},
+                    status,
+                    repair=True,
+                )
     winner = best[3]
     f = compile_language(winner)
     return {
