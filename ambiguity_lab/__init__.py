@@ -3,6 +3,8 @@
 from .core import Limit, Problem, Tree
 from .discovery import design, discover, run_design, synthesize
 from .induction import fit, predict
+from .invention import apply_operator, design_language, experiment
+from .languages import compile_language, induce
 from .observe import Decision, follow
 from .progression import challenge, explore, predict_sequence, separating_tests
 
@@ -11,12 +13,17 @@ __all__ = [
     "Limit",
     "Problem",
     "Tree",
+    "apply_operator",
     "challenge",
+    "compile_language",
     "design",
+    "design_language",
     "discover",
+    "experiment",
     "explore",
     "fit",
     "follow",
+    "induce",
     "predict",
     "predict_sequence",
     "run_design",

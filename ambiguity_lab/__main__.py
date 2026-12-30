@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import laboratory
+from . import invent_cli, laboratory
 from .core import Problem, require
 from .discovery import design, synthesize
 from .induction import learn
@@ -228,6 +228,9 @@ def main(argv=None):
     )
     discovery_cli(modes.add_parser("discover", help="Generate experiments from response models"))
     induction_cli(modes.add_parser("induce", help="Learn numeric questions with NumPy"))
+    invent_cli.register(
+        modes.add_parser("invent", help="Infer a language and a separating experiment")
+    )
     laboratory.register(
         modes.add_parser("explore", help="Discover predictive states through local experiments")
     )
@@ -254,6 +257,15 @@ def main(argv=None):
             return 0
         text = sys.stdin.read() if args.file == "-" else Path(args.file).read_text(encoding="utf8")
         data = compile_case(text) if args.mode == "rank" else load(text)
+        if args.mode == "invent":
+            query = load(args.predict) if args.predict is not None else None
+            require(args.predict is None or isinstance(query, list), "--predict expects an array")
+            result = invent_cli.solve(data, load(args.given), query, args.depth)
+            if args.json:
+                print(json.dumps(result, indent=2))
+            else:
+                invent_cli.render(result)
+            return 0
         if args.mode == "induce":
             given = load(args.given)
             require(isinstance(given, dict), "--given needs an object")
