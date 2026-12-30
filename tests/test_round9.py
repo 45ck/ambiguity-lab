@@ -13,7 +13,7 @@ class SeriesNine(unittest.TestCase):
         rows = list(csv.DictReader(table.table().splitlines()))
         self.assertEqual(
             len(rows),
-            len(set(tuple(r[k] for k in ("study", "condition", "index", "method")) for r in rows)),
+            len({tuple(r[k] for k in ("study", "condition", "index", "method")) for r in rows}),
         )
         for r in rows:
             self.assertEqual(int(r["loss"]), int(r["incorrect"]) + int(r["unresolved"]))

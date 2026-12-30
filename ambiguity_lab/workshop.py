@@ -20,7 +20,7 @@ def _signature(s):
     return (s.width, tuple(s.words), tuple(s.labels))
 
 
-def advance(state, training, exams, *, plans=None, folds=None):
+def advance(state, training, exams, *, plans=None, folds=None, skip_if_exact=False):
     """Learn a procedure, challenge the incumbent and retain an exact undo record.
 
     A later exam may restore an older active procedure without repeating the search.
@@ -43,31 +43,41 @@ def advance(state, training, exams, *, plans=None, folds=None):
         checked.append((s, s.checks(data)))
     require(checked, "need promotion checks")
     instructions = mine(library)
-    attempts = []
-    for plan in plans:
-        require(
-            isinstance(plan, dict) and set(plan) <= {"steps", "limit", "pairs", "trials"},
-            "invalid search plan",
-        )
-        r = synthesize(training, macros=instructions, folds=folds, **plan)
-        attempts.append(r)
-        if r["builder"] is not None:
-            break
     # Only one new contender sees the gate. Also allow a previously successful builder
     # or the original simple method to recover a changed task without a new promotion.
     current = old
     trials = []
-    challenger = attempts[-1]["builder"]
     options = [fixed()[0], *library]
     for candidate in options:
         if candidate != current:
             trial = compare(current, candidate, checked)
             trials.append(trial)
             current = trial["active"]
-    decision = compare(current, challenger, checked)
-    approved = bool(decision["rows"]) and all(
-        r["consistent"] and r["after"]["errors"] == 0 for r in decision["rows"]
-    )
+    require(type(skip_if_exact) is bool, "expected a Boolean skip policy")
+    skip = False
+    if skip_if_exact:
+        incumbent = compare(current, current, checked)
+        skip = all(row["consistent"] and not row["before"]["errors"] for row in incumbent["rows"])
+    if skip:
+        attempts = []
+        decision = dict(incumbent, status="skipped")
+        approved = False
+    else:
+        attempts = []
+        for plan in plans:
+            require(
+                isinstance(plan, dict) and set(plan) <= {"steps", "limit", "pairs", "trials"},
+                "invalid search plan",
+            )
+            r = synthesize(training, macros=instructions, folds=folds, **plan)
+            attempts.append(r)
+            if r["builder"] is not None:
+                break
+        challenger = attempts[-1]["builder"]
+        decision = compare(current, challenger, checked)
+        approved = bool(decision["rows"]) and all(
+            r["consistent"] and r["after"]["errors"] == 0 for r in decision["rows"]
+        )
     if approved and challenger not in library:
         library = (library + [challenger])[-32:]
     active = decision["active"]

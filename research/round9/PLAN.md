@@ -71,3 +71,7 @@ The donor targets and original count tasks share deliberate structure with their
 ## A matched audit after the ordinary software results
 
 Four interfaces had zero accepted random cases and a fifth had only one. Reopen only the evaluation distribution. Keep the recorded programs, checks, short observations and selection fixed. Generate 128 unique accepted examples paired with single-token rejections on each function. Use lengths 15 through 38 and seed 55327. Count verification calls, report both kinds of errors and keep the random results intact. This is a post hoc challenge, not a new promotion gate.
+
+## Can we skip a search when the incumbent already passes?
+
+The original count case yielded an exact tie, yet one of its pipeline fragments became available during the third search. Compare the recorded four-stage chain to a policy that restores known procedures first and skips discovery whenever the restored incumbent fits both the support and all promotion checks. The search receives no scores. This is a post hoc computation-cost study, not another independent accuracy trial. Compare total attempted partitions and transformations over the chain, the first stage alone, and the first three stages under the small search budget only. Count training support as already supplied in both arms. Check the resulting procedures on the same fresh five-input table per stage, with 512 longer predictions at seed 55211. Preserve a case where the skipped work never pays back. This follow-up extends the nine studies by one.
