@@ -20,7 +20,7 @@ def _signature(s):
     return (s.width, tuple(s.words), tuple(s.labels))
 
 
-def advance(state, training, exams, *, plans=None):
+def advance(state, training, exams, *, plans=None, folds=None):
     """Learn a procedure, challenge the incumbent and retain an exact undo record.
 
     A later exam may restore an older active procedure without repeating the search.
@@ -49,7 +49,7 @@ def advance(state, training, exams, *, plans=None):
             isinstance(plan, dict) and set(plan) <= {"steps", "limit", "pairs", "trials"},
             "invalid search plan",
         )
-        r = synthesize(training, macros=instructions, **plan)
+        r = synthesize(training, macros=instructions, folds=folds, **plan)
         attempts.append(r)
         if r["builder"] is not None:
             break

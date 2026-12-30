@@ -54,7 +54,9 @@ def acquire(builder, width, read, *, budget=256, audit=0, horizon=32):
             "roles": tuple(int(seen[(a,)] != seen[()]) for a in w),
             "outputs": tuple(seen[w[:i]] for i in range(len(w) + 1)),
         }
-        return tuple(_extend((sources[p[0]],), p[1:])[0] for p in builder["paths"])
+        return tuple(
+            _extend((sources[p[0]],), p[1:], builder.get("folds"))[0] for p in builder["paths"]
+        )
 
     try:
         measure((), "start")

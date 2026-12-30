@@ -3,7 +3,7 @@
 from collections import Counter
 from itertools import groupby
 
-from .builders import Sample, complete, quotient
+from .builders import Sample, complete, greedy, quotient
 from .core import positive, require
 
 BASES = ("input", "roles", "outputs")
@@ -24,7 +24,46 @@ OPS = (
 # Each operation transforms one tuple into another. No parsing or executing dynamic code.
 
 
-def _apply(op, x):
+def harvest(samples):
+    """Learn reusable binary folds from observations, stripping all source labels."""
+    require(1 <= len(samples) <= 8, "need 1 to 8 donor samples")
+    result = {}
+    for s in samples:
+        require(s.width == 2, "need two input actions per donor")
+        model = greedy(s)
+        require(
+            complete(model) and len(model["states"]) <= 128, "need a small complete donor graph"
+        )
+        table = [row["to"] for row in model["states"]]
+        if table not in result.values():
+            result[f"fold{len(result)}"] = table
+    return result
+
+
+def _validate(folds):
+    require(isinstance(folds, dict) and len(folds) <= 8, "invalid fold library")
+    for name, rows in folds.items():
+        require(
+            name in {f"fold{i}" for i in range(8)}
+            and isinstance(rows, list)
+            and 1 <= len(rows) <= 128
+            and all(
+                isinstance(row, list)
+                and len(row) == 2
+                and all(type(v) is int and 0 <= v < len(rows) for v in row)
+                for row in rows
+            ),
+            "invalid fold",
+        )
+
+
+def _apply(op, x, folds):
+    if folds and op in folds:
+        state = 0
+        table = folds[op]
+        for value in x:
+            state = table[state][int(value != 0)]
+        return (state,)
     if op == "length":
         return (len(x),)
     if op == "last":
@@ -64,13 +103,15 @@ def _base(name, sample):
     return tuple(tuple(roles[a] for a in w) for w in sample.words)
 
 
-def _extend(values, ops):
+def _extend(values, ops, folds=None):
     for op in ops:
-        values = tuple(_apply(op, x) for x in values)
+        values = tuple(_apply(op, x, folds) for x in values)
     return values
 
 
 def columns(builder, sample):
+    folds = builder.get("folds", {})
+    _validate(folds)
     paths = builder["paths"]
     require(isinstance(paths, list) and 1 <= len(paths) <= 2, "need one or two paths")
     for path in paths:
@@ -78,10 +119,10 @@ def columns(builder, sample):
             isinstance(path, list)
             and 1 <= len(path) <= 16
             and path[0] in BASES
-            and all(op in OPS for op in path[1:]),
+            and all(isinstance(op, str) and (op in OPS or op in folds) for op in path[1:]),
             "invalid path",
         )
-        yield _extend(_base(path[0], sample), path[1:])
+        yield _extend(_base(path[0], sample), path[1:], folds)
 
 
 def mine(builders):
@@ -99,7 +140,8 @@ def mine(builders):
         for path in code:
             for i in range(1, len(path)):
                 for end in range(i + 2, min(i + 5, len(path)) + 1):
-                    fragments.add(path[i:end])
+                    if all(op in OPS for op in path[i:end]):
+                        fragments.add(path[i:end])
         counts.update(fragments)
     return [
         list(x) for x in sorted(counts, key=lambda x: (-counts[x], -len(x), x)) if counts[x] >= 2
@@ -121,7 +163,7 @@ def _conflict(sample, keys):
     return None
 
 
-def synthesize(samples, *, steps=4, macros=(), limit=900, pairs=2, trials=100000):
+def synthesize(samples, *, steps=4, macros=(), folds=None, limit=900, pairs=2, trials=100000):
     """Search programs in instruction order. Only exact, total builders may graduate."""
     require(
         isinstance(samples, (list, tuple))
@@ -149,7 +191,9 @@ def synthesize(samples, *, steps=4, macros=(), limit=900, pairs=2, trials=100000
         ),
         "invalid instruction library",
     )
-    instructions = [tuple(m) for m in macros] + [(op,) for op in OPS]
+    folds = {} if folds is None else folds
+    _validate(folds)
+    instructions = [tuple(m) for m in macros] + [(op,) for op in (*sorted(folds), *OPS)]
     require(limit * sum(len(s.words) for s in samples) <= 1200000, "reduce column or sample budget")
     views = []
     all_values = set()
@@ -236,10 +280,14 @@ def synthesize(samples, *, steps=4, macros=(), limit=900, pairs=2, trials=100000
                 if len(path) + len(ops) > 16:
                     continue
                 effort["transform_rows"] += sum(len(s.words) for s in samples) * len(ops)
-                expanded = tuple(_extend(v, ops) for v in values)
+                expanded = tuple(_extend(v, ops, folds) for v in values)
                 if expanded not in all_values and expanded not in queued and len(front) < limit + 1:
                     queued.add(expanded)
                     front.append((path + ops, expanded, depth + 1))
+    if winner and folds:
+        needed = {op for p in winner["paths"] for op in p if op in folds}
+        if needed:
+            winner["folds"] = {name: [row.copy() for row in folds[name]] for name in sorted(needed)}
     return {
         "builder": winner,
         "effort": effort,
