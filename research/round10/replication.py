@@ -10,8 +10,9 @@ VOLUMES = (1, 10, 100, 1000, 10000)
 PRICES = (10000, 300000, 3000000)
 
 
-def cohorts():
-    _, seen = fresh()
+def cohorts(seen=None):
+    if seen is None:
+        _, seen = fresh()
     groups = ("stock", *KNOWN)
     for i in range(8):
         seed = 41000 + 100 * i
