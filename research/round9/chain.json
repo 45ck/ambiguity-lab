@@ -1,0 +1,1650 @@
+{
+  "history": [
+    {
+      "state": {
+        "active": {
+          "method": "greedy"
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "previous": {
+        "active": {
+          "method": "greedy"
+        },
+        "library": []
+      },
+      "instructions": [],
+      "search": [
+        {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          "effort": {
+            "columns": 500,
+            "transform_rows": 113212,
+            "programs": 1980,
+            "graphs": 795,
+            "total_fits": 1,
+            "pruned": 1167
+          },
+          "partitions": 253,
+          "witnesses": 19,
+          "truncated": true,
+          "training_states": 6,
+          "steps_used": 3
+        }
+      ],
+      "restoration": [],
+      "decision": {
+        "active": {
+          "method": "greedy"
+        },
+        "previous": null,
+        "status": "tie",
+        "rows": [
+          {
+            "support": 121,
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "consistent": true
+          },
+          {
+            "support": 121,
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "consistent": true
+          }
+        ]
+      },
+      "changed": false,
+      "admitted": true
+    },
+    {
+      "state": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "length",
+              "mod2"
+            ],
+            [
+              "roles",
+              "even",
+              "nonzero",
+              "length",
+              "mod3"
+            ]
+          ]
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "previous": {
+        "active": {
+          "method": "greedy"
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "instructions": [],
+      "search": [
+        {
+          "builder": null,
+          "effort": {
+            "columns": 500,
+            "transform_rows": 206766,
+            "programs": 1944,
+            "graphs": 901,
+            "total_fits": 0,
+            "pruned": 1019
+          },
+          "partitions": 257,
+          "witnesses": 24,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null
+        },
+        {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          "effort": {
+            "columns": 1800,
+            "transform_rows": 1249920,
+            "programs": 73342,
+            "graphs": 7398,
+            "total_fits": 1,
+            "pruned": 65894
+          },
+          "partitions": 760,
+          "witnesses": 51,
+          "truncated": true,
+          "training_states": 12,
+          "steps_used": 6
+        }
+      ],
+      "restoration": [
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": null,
+          "status": "incomplete or inconsistent",
+          "rows": [
+            {
+              "support": 364,
+              "before": {
+                "errors": 51,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            },
+            {
+              "support": 364,
+              "before": {
+                "errors": 17,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            }
+          ]
+        }
+      ],
+      "decision": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "length",
+              "mod2"
+            ],
+            [
+              "roles",
+              "even",
+              "nonzero",
+              "length",
+              "mod3"
+            ]
+          ]
+        },
+        "previous": {
+          "method": "greedy"
+        },
+        "status": "replaced",
+        "rows": [
+          {
+            "support": 364,
+            "before": {
+              "errors": 51,
+              "unknown": 0,
+              "cases": 128,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 6
+            },
+            "consistent": true
+          },
+          {
+            "support": 364,
+            "before": {
+              "errors": 17,
+              "unknown": 0,
+              "cases": 128,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 6
+            },
+            "consistent": true
+          }
+        ]
+      },
+      "changed": true,
+      "admitted": true
+    },
+    {
+      "state": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "last"
+            ],
+            [
+              "roles",
+              "runs",
+              "nonzero",
+              "length",
+              "mod3"
+            ]
+          ]
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "last"
+              ],
+              [
+                "roles",
+                "runs",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "previous": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "length",
+              "mod2"
+            ],
+            [
+              "roles",
+              "even",
+              "nonzero",
+              "length",
+              "mod3"
+            ]
+          ]
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "instructions": [
+        [
+          "nonzero",
+          "length",
+          "mod3"
+        ],
+        [
+          "length",
+          "mod3"
+        ],
+        [
+          "nonzero",
+          "length"
+        ]
+      ],
+      "search": [
+        {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "last"
+              ],
+              [
+                "roles",
+                "runs",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          "effort": {
+            "columns": 500,
+            "transform_rows": 532638,
+            "programs": 3101,
+            "graphs": 1003,
+            "total_fits": 1,
+            "pruned": 2066
+          },
+          "partitions": 278,
+          "witnesses": 33,
+          "truncated": true,
+          "training_states": 14,
+          "steps_used": 3
+        }
+      ],
+      "restoration": [
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          "status": "replaced",
+          "rows": [
+            {
+              "support": 1093,
+              "before": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "after": {
+                "errors": 16,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "consistent": true
+            },
+            {
+              "support": 1093,
+              "before": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "after": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "consistent": true
+            }
+          ]
+        },
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": null,
+          "status": "incomplete or inconsistent",
+          "rows": [
+            {
+              "support": 1093,
+              "before": {
+                "errors": 16,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            },
+            {
+              "support": 1093,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            }
+          ]
+        },
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": null,
+          "status": "incomplete or inconsistent",
+          "rows": [
+            {
+              "support": 1093,
+              "before": {
+                "errors": 16,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            },
+            {
+              "support": 1093,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 6
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            }
+          ]
+        }
+      ],
+      "decision": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "last"
+            ],
+            [
+              "roles",
+              "runs",
+              "nonzero",
+              "length",
+              "mod3"
+            ]
+          ]
+        },
+        "previous": {
+          "method": "greedy"
+        },
+        "status": "replaced",
+        "rows": [
+          {
+            "support": 1093,
+            "before": {
+              "errors": 16,
+              "unknown": 0,
+              "cases": 128,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 10
+            },
+            "consistent": true
+          },
+          {
+            "support": 1093,
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 10
+            },
+            "consistent": true
+          }
+        ]
+      },
+      "changed": true,
+      "admitted": true
+    },
+    {
+      "state": {
+        "active": {
+          "method": "greedy"
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "last"
+              ],
+              [
+                "roles",
+                "runs",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "previous": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "last"
+            ],
+            [
+              "roles",
+              "runs",
+              "nonzero",
+              "length",
+              "mod3"
+            ]
+          ]
+        },
+        "library": [
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "last"
+              ],
+              [
+                "roles",
+                "runs",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          }
+        ]
+      },
+      "instructions": [
+        [
+          "nonzero",
+          "length",
+          "mod3"
+        ],
+        [
+          "length",
+          "mod3"
+        ],
+        [
+          "nonzero",
+          "length"
+        ]
+      ],
+      "search": [
+        {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "roles",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          "effort": {
+            "columns": 500,
+            "transform_rows": 163432,
+            "programs": 2700,
+            "graphs": 995,
+            "total_fits": 19,
+            "pruned": 1702
+          },
+          "partitions": 231,
+          "witnesses": 28,
+          "truncated": true,
+          "training_states": 6,
+          "steps_used": 1
+        }
+      ],
+      "restoration": [
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "last"
+              ],
+              [
+                "roles",
+                "runs",
+                "nonzero",
+                "length",
+                "mod3"
+              ]
+            ]
+          },
+          "status": "replaced",
+          "rows": [
+            {
+              "support": 121,
+              "before": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "after": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "consistent": true
+            },
+            {
+              "support": 121,
+              "before": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "after": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "consistent": true
+            }
+          ]
+        },
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": null,
+          "status": "tie",
+          "rows": [
+            {
+              "support": 121,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "after": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "consistent": true
+            },
+            {
+              "support": 121,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "after": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "consistent": true
+            }
+          ]
+        },
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": null,
+          "status": "incomplete or inconsistent",
+          "rows": [
+            {
+              "support": 121,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            },
+            {
+              "support": 121,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            }
+          ]
+        },
+        {
+          "active": {
+            "method": "greedy"
+          },
+          "previous": null,
+          "status": "incomplete or inconsistent",
+          "rows": [
+            {
+              "support": 121,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            },
+            {
+              "support": 121,
+              "before": {
+                "errors": 0,
+                "unknown": 0,
+                "cases": 128,
+                "states": 3
+              },
+              "after": {
+                "errors": 128,
+                "unknown": 128,
+                "cases": 128,
+                "states": 0
+              },
+              "consistent": false
+            }
+          ]
+        }
+      ],
+      "decision": {
+        "active": {
+          "method": "greedy"
+        },
+        "previous": null,
+        "status": "tie",
+        "rows": [
+          {
+            "support": 121,
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "consistent": true
+          },
+          {
+            "support": 121,
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 3
+            },
+            "consistent": true
+          }
+        ]
+      },
+      "changed": true,
+      "admitted": true
+    }
+  ],
+  "price": {
+    "active": {
+      "method": "partition",
+      "paths": [
+        [
+          "roles",
+          "last",
+          "nonzero"
+        ],
+        [
+          "roles",
+          "runs",
+          "nonzero",
+          "length",
+          "mod3"
+        ]
+      ]
+    },
+    "status": "cheaper",
+    "rows": [
+      [
+        31,
+        19
+      ],
+      [
+        31,
+        19
+      ]
+    ]
+  },
+  "trials": [
+    {
+      "index": 0,
+      "regime": "steady",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 402,
+          "construction": 115,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 195,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 0,
+      "regime": "at13",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 402,
+          "construction": 115,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "long conflict",
+          "conflict": {
+            "word": [
+              4,
+              4,
+              3,
+              5,
+              1,
+              0,
+              3,
+              4,
+              2,
+              3,
+              5,
+              5,
+              3,
+              5,
+              0,
+              2,
+              3
+            ],
+            "expected": 19,
+            "actual": 77
+          },
+          "queries": 38,
+          "actions": 143,
+          "construction": 37,
+          "long_checks": 1,
+          "errors": 512,
+          "unknown": 512,
+          "cases": 512,
+          "states": 0
+        }
+      }
+    },
+    {
+      "index": 0,
+      "regime": "at23",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 402,
+          "construction": 115,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 195,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 0,
+      "regime": "conditional",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 402,
+          "construction": 115,
+          "errors": 16,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 16,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 195,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 16,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 1,
+      "regime": "steady",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 378,
+          "construction": 115,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 192,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 1,
+      "regime": "at13",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 378,
+          "construction": 115,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "long conflict",
+          "conflict": {
+            "word": [
+              3,
+              0,
+              5,
+              4,
+              3,
+              0,
+              0,
+              3,
+              3,
+              4,
+              2,
+              5,
+              2,
+              3,
+              5,
+              4
+            ],
+            "expected": 0,
+            "actual": 77
+          },
+          "queries": 38,
+          "actions": 142,
+          "construction": 37,
+          "long_checks": 1,
+          "errors": 512,
+          "unknown": 512,
+          "cases": 512,
+          "states": 0
+        }
+      }
+    },
+    {
+      "index": 1,
+      "regime": "at23",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 378,
+          "construction": 115,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 192,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 1,
+      "regime": "conditional",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 378,
+          "construction": 115,
+          "errors": 14,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 14,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 192,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 14,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 2,
+      "regime": "steady",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 426,
+          "construction": 115,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 201,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 0,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 2,
+      "regime": "at13",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 426,
+          "construction": 115,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "long conflict",
+          "conflict": {
+            "word": [
+              3,
+              4,
+              5,
+              2,
+              2,
+              4,
+              1,
+              0,
+              2,
+              0,
+              4,
+              2,
+              3,
+              0,
+              5,
+              5,
+              2,
+              3,
+              3
+            ],
+            "expected": 19,
+            "actual": 77
+          },
+          "queries": 38,
+          "actions": 145,
+          "construction": 37,
+          "long_checks": 1,
+          "errors": 512,
+          "unknown": 512,
+          "cases": 512,
+          "states": 0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "regime": "at23",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 426,
+          "construction": 115,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 201,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 512,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    },
+    {
+      "index": 2,
+      "regime": "conditional",
+      "arms": {
+        "original": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 115,
+          "actions": 426,
+          "construction": 115,
+          "errors": 13,
+          "unknown": 0,
+          "cases": 512,
+          "states": 19
+        },
+        "replaced": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 37,
+          "actions": 126,
+          "construction": 37,
+          "errors": 13,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        },
+        "checked": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 41,
+          "actions": 201,
+          "construction": 37,
+          "long_checks": 4,
+          "errors": 13,
+          "unknown": 0,
+          "cases": 512,
+          "states": 6
+        }
+      }
+    }
+  ]
+}
