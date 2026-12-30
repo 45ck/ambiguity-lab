@@ -3,12 +3,22 @@
 import argparse
 import json
 
-from . import accounting, economics, learning, memory, replication, retention, transfer
+from . import (
+    accounting,
+    bypass,
+    economics,
+    learning,
+    memory,
+    replication,
+    retention,
+    transfer,
+)
 from .example import read
 
 STUDIES = {
     "learning": learning.run,
     "accounting": accounting.run,
+    "bypass": bypass.run,
     "calibration": economics.calibrate,
     "transfer": lambda: transfer.run(read("learning")),
     "economics": lambda: economics.run(read("calibration")),

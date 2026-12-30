@@ -97,7 +97,9 @@ def run(data, query=None, baseline=False):
     elif "train" in data:
         agent = _train(data["train"], library, rows)
         policy, history, training = agent.current, agent.history, agent.meter.total
-    report = escalate(rows, stream, loop, policy, library)
+    report = escalate(rows, stream, loop, policy, library, certify=not baseline)
+    if "length_test" in report["counts"] and not report["counts"].get("compare"):
+        report["obstruction"] = "stock operations cannot increase length"
     if report["machine"] is not None:
         library = {**library, "p": report["machine"]}
     meter = Meter()
@@ -128,6 +130,8 @@ def run(data, query=None, baseline=False):
 def render(r):
     print("Status", r["status"])
     print("Order", json.dumps(r["policy"]) if r["policy"] else "breadth first")
+    if "obstruction" in r:
+        print("Skipped", r["obstruction"])
     print("Decision", r["action"])
     print("Work", r["total"])
     if r["program"] is not None:

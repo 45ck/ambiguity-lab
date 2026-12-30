@@ -27,3 +27,14 @@ class ValueTests(unittest.TestCase):
             solve(bad, {"feature": "unknown", "max": 0})
         with self.assertRaises(ValueError):
             learn_rule([record], None)
+
+
+class ObstructionTests(unittest.TestCase):
+    def test_library_removes_the_obstruction(self):
+        rows = [("0", "00")]
+        base = solve(rows, {"buy": False}, certify=True)
+        self.assertEqual(base["counts"], {"length_test": 1})
+        library = {"twice": [[[0, "00"], [0, "11"]]]}
+        enabled = solve(rows, {"buy": False}, library=library, certify=True)
+        self.assertEqual(enabled["program"], ["twice"])
+        self.assertNotIn("length_test", enabled["counts"])

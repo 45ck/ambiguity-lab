@@ -121,7 +121,9 @@ def measure(outputs, target, meter, cost=0):
     return (100 * miss // n, 100 * gap // scale, 100 * distance // scale, cost)
 
 
-def search(rows, library=None, policy=BREADTH, *, expansions=10, depth=5, budget=None):
+def search(
+    rows, library=None, policy=BREADTH, *, expansions=10, depth=5, budget=None, certify=False
+):
     """Only the supplied training rows affect the path. Empty code is identity."""
     library = {} if library is None else library
     check_library(library)
@@ -136,6 +138,19 @@ def search(rows, library=None, policy=BREADTH, *, expansions=10, depth=5, budget
     )
     xs, ys = examples(rows)
     meter = Meter()
+    if certify and not library and budget is None:
+        # Every stock primitive is nonexpanding. One contrary observation suffices.
+        for x, y in zip(xs, ys):
+            meter.add("length_test")
+            if len(y) > len(x):
+                return {
+                    "code": None,
+                    "work": meter.total,
+                    "counts": meter.counts,
+                    "trace": [],
+                    "best": None,
+                    "over": False,
+                }
     initial = measure(xs, ys, meter)
     if budget is not None and meter.total > budget:
         return {
