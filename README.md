@@ -6,6 +6,43 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## What we learned
+
+**Start with the choice that could change.** If every plausible reading permits the same action, you can choose it while the meaning is still uncertain. If one reading leaves no workable action, a perfect explanation of that reading still leaves you stuck. In between, it can be worth buying one observation. Its value depends on what you would do with each possible result and how much a mistake costs.
+
+### What we observed in the world
+
+| Question | Evidence | Practical consequence |
+|---|---|---|
+| How many fresh observations did we get? | A [ten-minute laptop battery trace](research/round3/sensor.json) contained 121 polls but only 12 distinct update timestamps. A 30-second schedule caught all 12 at one starting offset and only 10 at others. | Count updates at the source. Repeated reads can return the same report. This one trace tells us about the operating system's output, not the battery's internal sampling rate. |
+| Can a few readers tell us where to look? | In [311,300 archived votes](research/round3/humans.json), when three readers disagreed, two further votes differed 41.27% of the time on SNLI, against 34.20% on randomly chosen items. On MNLI the figures were 48.78% and 46.03%. | Disagreement can help direct scarce review time. Its usefulness varied by collection. A split vote alone cannot tell us why readers differed or who was right. |
+| Does rewriting help? | In a [replay of 542 AmbiEnt rows](research/round2/README.md#2-language), selecting rewrites after three votes split gave 75.27% agreement among the remaining votes. Random selection at the same rate gave 72.92% in expectation. On 186 rows at least one rewrite reduced agreement. | Review the specific rewrite. Readers can also agree on the wrong answer. The replay used existing rewrites and did not measure the time needed to produce them. |
+| Does an extra sensor help? | On [2,947 phone activity windows from nine held-out people](research/round3/README.md#3-physical-measurements), adding rotation to acceleration fixed 85 errors and introduced 237. Keeping every sixteenth sample reversed the balance to 181 fixes and 127 new errors. | Count errors introduced alongside errors fixed. These overlapping windows test one classifier and two ways to read the same recordings. |
+| Is a longer plan worth it? | On [the same phone data](research/round5/transfer.json), a one-step policy cost 11.865 units per window versus 12.344 for the full plan at 20 units per mistake. At 50 units the full plan won, 25.761 against 26.141. | State the cost of mistakes and test the plan on new people. Prices here were assigned for the experiment. The two phone results share data. |
+
+These voting results come from replaying archived responses. No new participants took part. See the [vote calculation](research/round3/votes.py) and [measurement methods](research/round3/README.md) for sampling assumptions.
+
+### What the controlled experiments establish
+
+- **Agreement in pairs can hide a conflict.** In [three briefs](examples/overlap.json), each pair shares an acceptable draft. No draft satisfies all three. To decide whether you can stop asking, intersect the acceptable choices across **all** readings that still look alike.
+- **The cheapest answer that could change your mind can be a poor buy.** In [the inspection example](examples/inspection.json), a one-unit screen changes the action on a result with 14% probability. A four-unit test has lower expected total cost when affordable. Across [all 256 binary decisions on three fair bits](research/round5/README.md#2-exhaustive-and-independent-checks), 254 allowed a change. With tests priced at 1, 2 and 4 and mistakes priced at 8, stopping immediately was optimal in **200 of those 254**.
+- **An impressive score can come from the question format.** A [template-only control](research/round2/README.md#2-language) got all 4,692 archived true/false probes right without using the sentences. Each template had a fixed answer in those files. A useful new test should make the same wording require opposite answers.
+- **A better way to search can be lost on the next round.** On [120 fresh synthetic tasks](research/round10/README.md), the original order solved 18, the first learned order solved 55 and the final recursive order solved 48. The first learned order also did less work than the final one. These tasks share generators. They give a reason to keep earlier versions for comparison.
+
+## What to do next
+
+**First, test whether asking one well-chosen question prevents more mistakes than it creates.** The archive shows where readers disagree. The open question is whether directing that effort to the right cases improves decisions enough to cover its cost.
+
+1. Collect fresh cases with independently checkable outcomes. Before looking at results, record which actions count as correct, the time budget and the price of an error. Include cases where every reading permits the same action and cases where none of the available actions works.
+2. Compare acting immediately, asking at random at the same rate, and selecting a question by its expected reduction in loss. Hold out whole authors or task families. Keep an untouched final set after choosing the policy.
+3. Report errors fixed, new errors, unanswered cases and time spent per case. Keep the simpler approach if the benefit disappears after charging for questions or removing the largest family. Show where changing the cost of an error changes the winner.
+
+For a computational starting point, [try one decision](docs/OBSERVE.md) and [compare the policies](research/round5/README.md). For a prospective study, adapt the [protocol](research/PROTOCOL.md) before collecting responses. For work on recursive search, compare each successor with the **best earlier version** on fresh workloads and include the cost of finding it in the [accounting](research/round10/accounting.json).
+
+## Explore the ten research series
+
+[1 · Decisions](research/FINDINGS.md) · [2 · Language](research/round2/README.md) · [3 · Measurements](research/round3/README.md) · [4 · 128 ideas](research/round4/README.md) · [5 · Costs](research/round5/README.md) · [6 · New questions](research/round6/README.md) · [7 · Hidden state](research/round7/README.md) · [8 · New languages](research/round8/README.md) · [9 · New builders](research/round9/README.md) · [10 · Recursive search](research/round10/README.md)
+
 ## Learn when to change the search
 
 Two programs fit every example up to four bits. At five bits one remembers the whole sequence and the other starts over. The learner invents a growing memory, tests the difference and uses its new instruction in a larger program.
