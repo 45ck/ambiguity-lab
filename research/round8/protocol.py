@@ -30,6 +30,17 @@ def evaluate_fit(width, data):
     if "binding_0" in programs:
         models["joint"] = preds["binding_0"]
         m = programs["binding_0"]
+        all_units = tuple(tuple(tuple(field) for field in unit) for unit in m["units"])
+        bounded = recognizer(all_units, m["directions"])
+        # Minimum unrolling depth that covers all positive acquisition examples.
+        slots = [split(w, m["anchor"]) for w, y in data.items() if y]
+        limit = next(k for k in range(17) if all(bounded(v, k) for v in slots))
+
+        def unrolled(w):
+            v = split(w, m["anchor"])
+            return v is not None and bounded(v, limit)
+
+        models["unrolled"] = unrolled
         fields = []
         for i, flip in enumerate(m["directions"]):
             units = [(tuple(u[i]),) for u in m["units"] if u[i]]

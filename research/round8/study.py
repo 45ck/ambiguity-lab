@@ -64,11 +64,28 @@ def fit_case(task, order, loops, selection, seed):
     )
     val = [(anon(w), y) for w, y in selection]
     errors = {
-        a: {k: sum(f(w) != y for w, y in m.items()) for k, f in group.items()}
+        a: {k: sum(f(w) != y for w, y in val) for k, f in group.items()}
         for a, group in models.items()
-        for m in [dict(val)]
     }
     chosen = decide(errors, records)
+    previous_errors = sum(previous(w) != y for w, y in val)
+    # A deployment policy can skip all further work if a cheap explanation passes.
+    # In the experiment counterfactual arms are still run, with separate charges.
+    baseline = chosen["start_gate"]
+    baseline_error = errors[baseline[0]][baseline[1]]
+    selected = chosen["combined_gate"]
+    use_more = baseline_error > 0
+    if use_more and previous_errors < errors[selected[0]][selected[1]]:
+        selected = ["previous", "state"]
+    chosen["staged"] = selected if use_more else baseline
+    cost["staged_queries"] = cost["initial"] + len(val)
+    cost["staged_actions"] = cost["initial_actions"] + sum(len(w) for w, y in val)
+    if use_more:
+        cost["staged_queries"] += (
+            records["invented"]["questions"] + records["previous"]["questions"]
+        )
+        cost["staged_actions"] += records["invented"]["actions"] + records["previous"]["actions"]
+    errors["previous"] = {"state": previous_errors}
     active = records["invented"]
     trace = active["new"]
     internal = 0
@@ -124,11 +141,11 @@ def score(fitted, cases, randoms):
         results[name] = misses(models_for_arm["training"])
         for key in ("same_actions", "same_queries"):
             results[name + "_" + key] = misses(models_for_arm[key])
-    for key in PREFERENCE:
+    for key in PREFERENCE + ("unrolled",):
         if key in models["invented"]:
             results["representation_" + key] = misses(models["invented"][key])
     for k, (arm, voter) in row["choices"].items():
-        results[k] = misses(models[arm][voter])
+        results[k] = misses(previous if arm == "previous" else models[arm][voter])
     results["previous"] = misses(previous)
     row["errors"] = results
     return row

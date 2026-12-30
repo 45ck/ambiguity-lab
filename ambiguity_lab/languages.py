@@ -147,9 +147,11 @@ def recognizer(units, directions):
     """Strip a complete update from every field at once. At least one field must shrink."""
 
     @lru_cache(maxsize=8192)
-    def parse(slots):
+    def parse(slots, remaining=None):
         if not any(slots):
             return True
+        if remaining == 0:
+            return False
         for unit in units:
             rest = []
             for field, part, flip in zip(slots, unit, directions):
@@ -163,7 +165,7 @@ def recognizer(units, directions):
                 else:
                     break
             else:
-                if parse(tuple(rest)):
+                if parse(tuple(rest), None if remaining is None else remaining - 1):
                     return True
         return False
 
