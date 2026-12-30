@@ -1,0 +1,443 @@
+{
+  "full_always": [
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "tie",
+      "cost": {
+        "programs": 1980,
+        "transform_rows": 113212,
+        "graphs": 795
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    },
+    {
+      "task": "stride",
+      "active": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "length",
+            "mod2"
+          ],
+          [
+            "roles",
+            "even",
+            "nonzero",
+            "length",
+            "mod3"
+          ]
+        ]
+      },
+      "support": 3906,
+      "attempts": 2,
+      "instructions": [],
+      "decision": "replaced",
+      "cost": {
+        "programs": 75286,
+        "transform_rows": 1456686,
+        "graphs": 8299
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "runs",
+      "active": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "last"
+          ],
+          [
+            "roles",
+            "runs",
+            "nonzero",
+            "length",
+            "mod3"
+          ]
+        ]
+      },
+      "support": 5431,
+      "attempts": 1,
+      "instructions": [
+        [
+          "nonzero",
+          "length",
+          "mod3"
+        ],
+        [
+          "length",
+          "mod3"
+        ],
+        [
+          "nonzero",
+          "length"
+        ]
+      ],
+      "decision": "replaced",
+      "cost": {
+        "programs": 3101,
+        "transform_rows": 532638,
+        "graphs": 1003
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 16
+      }
+    },
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 1,
+      "instructions": [
+        [
+          "nonzero",
+          "length",
+          "mod3"
+        ],
+        [
+          "length",
+          "mod3"
+        ],
+        [
+          "nonzero",
+          "length"
+        ]
+      ],
+      "decision": "tie",
+      "cost": {
+        "programs": 2700,
+        "transform_rows": 163432,
+        "graphs": 995
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    }
+  ],
+  "full_skip": [
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 0,
+      "instructions": [],
+      "decision": "skipped",
+      "cost": {
+        "programs": 0,
+        "transform_rows": 0,
+        "graphs": 0
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    },
+    {
+      "task": "stride",
+      "active": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "length",
+            "mod2"
+          ],
+          [
+            "roles",
+            "even",
+            "nonzero",
+            "length",
+            "mod3"
+          ]
+        ]
+      },
+      "support": 3906,
+      "attempts": 2,
+      "instructions": [],
+      "decision": "replaced",
+      "cost": {
+        "programs": 75286,
+        "transform_rows": 1456686,
+        "graphs": 8299
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "runs",
+      "active": {
+        "method": "partition",
+        "paths": [
+          [
+            "roles",
+            "last",
+            "nonzero"
+          ],
+          [
+            "roles",
+            "runs",
+            "nonzero",
+            "length",
+            "mod3"
+          ]
+        ]
+      },
+      "support": 5431,
+      "attempts": 2,
+      "instructions": [],
+      "decision": "replaced",
+      "cost": {
+        "programs": 108291,
+        "transform_rows": 2390648,
+        "graphs": 6879
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 0,
+      "instructions": [
+        [
+          "nonzero",
+          "length",
+          "mod3"
+        ],
+        [
+          "length",
+          "mod3"
+        ],
+        [
+          "nonzero",
+          "length"
+        ]
+      ],
+      "decision": "skipped",
+      "cost": {
+        "programs": 0,
+        "transform_rows": 0,
+        "graphs": 0
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    }
+  ],
+  "small_always": [
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "tie",
+      "cost": {
+        "programs": 1980,
+        "transform_rows": 113212,
+        "graphs": 795
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    },
+    {
+      "task": "stride",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 3906,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "no proposal",
+      "cost": {
+        "programs": 1944,
+        "transform_rows": 206766,
+        "graphs": 901
+      },
+      "score": {
+        "errors": 180,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "runs",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 5431,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "no proposal",
+      "cost": {
+        "programs": 2109,
+        "transform_rows": 370840,
+        "graphs": 862
+      },
+      "score": {
+        "errors": 183,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "tie",
+      "cost": {
+        "programs": 1980,
+        "transform_rows": 113212,
+        "graphs": 795
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    }
+  ],
+  "small_skip": [
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 0,
+      "instructions": [],
+      "decision": "skipped",
+      "cost": {
+        "programs": 0,
+        "transform_rows": 0,
+        "graphs": 0
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    },
+    {
+      "task": "stride",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 3906,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "no proposal",
+      "cost": {
+        "programs": 1944,
+        "transform_rows": 206766,
+        "graphs": 901
+      },
+      "score": {
+        "errors": 180,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "runs",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 5431,
+      "attempts": 1,
+      "instructions": [],
+      "decision": "no proposal",
+      "cost": {
+        "programs": 2109,
+        "transform_rows": 370840,
+        "graphs": 862
+      },
+      "score": {
+        "errors": 183,
+        "unknown": 0,
+        "cases": 512,
+        "states": 6
+      }
+    },
+    {
+      "task": "count",
+      "active": {
+        "method": "greedy"
+      },
+      "support": 781,
+      "attempts": 0,
+      "instructions": [],
+      "decision": "skipped",
+      "cost": {
+        "programs": 0,
+        "transform_rows": 0,
+        "graphs": 0
+      },
+      "score": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    }
+  ]
+}

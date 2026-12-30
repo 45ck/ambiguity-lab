@@ -109,6 +109,9 @@ def table():
         for name, groups in item["scores"].items():
             for sign, r in zip(("accepted", "rejected"), groups):
                 add("matched", k, sign, name, r)
+    for policy, rows in load("bypass").items():
+        for j, r in enumerate(rows):
+            add("bypass", r["task"], j, policy, r["score"], r["support"], r["decision"])
     return stream.getvalue()
 
 

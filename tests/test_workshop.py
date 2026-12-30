@@ -18,6 +18,17 @@ class Workshop(unittest.TestCase):
         self.assertEqual(e["previous"], start())
         self.assertEqual(state, start())
 
+    def test_skip_policy(self):
+        a = Sample(1, [((), 0), ((0,), 0)])
+        b = Sample(1, [((), 1), ((0,), 1)])
+        event = advance(start(), [a], [(b, [((0, 0), 1)])], skip_if_exact=True)
+        self.assertEqual(event["search"], [])
+        self.assertEqual(event["state"], start())
+        self.assertFalse(event["admitted"])
+        fresh = advance(start(), [a], [(b, [((0, 0), 0)])], skip_if_exact=True)
+        self.assertTrue(fresh["search"])
+        self.assertFalse(fresh["admitted"])
+
     def test_withhold(self):
         b = {"method": "partition", "paths": [["input", "length", "mod2"]]}
 

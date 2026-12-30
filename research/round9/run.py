@@ -4,12 +4,23 @@ import argparse
 import json
 from pathlib import Path
 
-from . import active, chain, discovery, folds, matched, proof, scope, software, transfer
+from . import (
+    active,
+    bypass,
+    chain,
+    discovery,
+    folds,
+    matched,
+    proof,
+    scope,
+    software,
+    transfer,
+)
 
 HERE = Path(__file__).resolve().parent
 STUDIES = {
     m.__name__.rsplit(".", 1)[-1]: m.run
-    for m in (discovery, transfer, active, chain, folds, proof, scope, software, matched)
+    for m in (discovery, transfer, active, chain, folds, proof, scope, software, matched, bypass)
 }
 
 

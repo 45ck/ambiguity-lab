@@ -578,3 +578,19 @@ matched,json,accepted,retained,128,102,0,102,,
 matched,json,rejected,retained,128,0,0,0,,
 matched,json,accepted,proposed,128,0,128,128,,
 matched,json,rejected,proposed,128,0,128,128,,
+bypass,count,0,full_always,512,0,0,0,781,tie
+bypass,stride,1,full_always,512,0,0,0,3906,replaced
+bypass,runs,2,full_always,512,0,0,0,5431,replaced
+bypass,count,3,full_always,512,0,0,0,781,tie
+bypass,count,0,full_skip,512,0,0,0,781,skipped
+bypass,stride,1,full_skip,512,0,0,0,3906,replaced
+bypass,runs,2,full_skip,512,0,0,0,5431,replaced
+bypass,count,3,full_skip,512,0,0,0,781,skipped
+bypass,count,0,small_always,512,0,0,0,781,tie
+bypass,stride,1,small_always,512,180,0,180,3906,no proposal
+bypass,runs,2,small_always,512,183,0,183,5431,no proposal
+bypass,count,3,small_always,512,0,0,0,781,tie
+bypass,count,0,small_skip,512,0,0,0,781,skipped
+bypass,stride,1,small_skip,512,180,0,180,3906,no proposal
+bypass,runs,2,small_skip,512,183,0,183,5431,no proposal
+bypass,count,3,small_skip,512,0,0,0,781,skipped
