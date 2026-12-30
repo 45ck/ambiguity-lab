@@ -240,6 +240,10 @@ def compile_language(program):
     """Return a bounded membership predicate for a learner-produced program."""
     width = program["width"]
     kind = program["kind"]
+    if kind == "scope":
+        from .scoped import compile_scope
+
+        return compile_scope(program)
     if kind == "layered":
         from .lexical import compile_layer
 
