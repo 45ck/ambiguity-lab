@@ -53,7 +53,7 @@ def snapshot(history, actions):
 
 
 def fit_one(read, rules, cap):
-    choose = None if rules is None else adaptive(rules, WIDTH, DEPTH)
+    choose = rules if rules is None or callable(rules) else adaptive(rules, WIDTH, DEPTH)
     return explore(WIDTH, read, budget=cap, depth=DEPTH, proposals=choose)
 
 
@@ -99,7 +99,7 @@ def trial(component, order, candidates, allowance, memo, words):
             **audit(model, fresh),
         }
         rows[name] = row
-    chosen = sessions["transfer"]
+    chosen = sessions["revised" if "revised" in sessions else "transfer"]
     item = {
         "order": list(order),
         "cutoff": common,
@@ -136,17 +136,19 @@ def totals(runs, name):
     return result
 
 
-def run(record):
-    words = test_words(7777)
+def run(record, *, components=None, policies=None, seed=7777, additional=0):
+    components = COMPONENTS if components is None else components
+    words = test_words(seed)
     if any(len(w) <= DEPTH for seqs in words.values() for w in seqs):
         raise AssertionError("overlapping lengths")
     orders = list(permutations(range(WIDTH)))
-    tasks = len(orders) * len(COMPONENTS)
+    tasks = len(orders) * len(components)
     overhead = record["mining_cost"]["queries"] + record["cached_validation"]["queries"]
-    candidates = plans(record)
+    overhead += additional
+    candidates = plans(record) if policies is None else policies
     studies = {}
     repeats = {}
-    for key, component in COMPONENTS.items():
+    for key, component in components.items():
         answers = {}
 
         def memo(word, component=component, answers=answers):

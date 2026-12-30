@@ -37,3 +37,7 @@ Before scoring, reserve fresh StringIO line reading, BytesIO truncation, Python 
 ## Physical measurements
 
 Use the same pinned UCI HAR archive used in earlier series, with its official partition by volunteer. Quantise raw total acceleration on the three axes using training data. Grow executable temporal measurements by recursively combining observed symbols, with classification residuals determining which combinations survive. Compare with readings at one instant, unordered symbol counts, shorter explanations, a shuffled temporal order, label permutation and standard continuous summary features. Check on held-out people and report paired reversals and the cost in sensor samples. No access to new measurements or physical interventions is implied by replay.
+
+## Rejecting a revision
+
+The grouping example got worse even though all pairwise state contrasts replayed. Compare the latest explanation with selecting an earlier one by a separate 24-query panel of length 10. No evaluation answer can enter this choice. Use randomly drawn and periodic probes, exclude training queries, and charge their full cost. Compare spending all 120 queries on continued exploration, selection after 96, and the original 96. Repeat with fresh length-14 trials and all input permutations. This follow-up is exploratory because we have seen these interfaces before.
