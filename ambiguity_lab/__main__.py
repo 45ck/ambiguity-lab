@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import invent_cli, laboratory, rebuild_cli
+from . import evolve_cli, invent_cli, laboratory, rebuild_cli
 from .core import Problem, require
 from .discovery import design, synthesize
 from .induction import learn
@@ -228,6 +228,9 @@ def main(argv=None):
     )
     discovery_cli(modes.add_parser("discover", help="Generate experiments from response models"))
     induction_cli(modes.add_parser("induce", help="Learn numeric questions with NumPy"))
+    evolve_cli.register(
+        modes.add_parser("evolve", help="Learn search order and missing bit-string operations")
+    )
     rebuild_cli.register(
         modes.add_parser("rebuild", help="Discover and test a state construction procedure")
     )
@@ -260,6 +263,13 @@ def main(argv=None):
             return 0
         text = sys.stdin.read() if args.file == "-" else Path(args.file).read_text(encoding="utf8")
         data = compile_case(text) if args.mode == "rank" else load(text)
+        if args.mode == "evolve":
+            report = evolve_cli.run(data, args.predict, args.baseline)
+            if args.json:
+                print(json.dumps(report, indent=2))
+            else:
+                evolve_cli.render(report)
+            return 0
         if args.mode == "rebuild":
             query = load(args.predict) if args.predict is not None else None
             require(args.predict is None or isinstance(query, list), "--predict expects an array")
