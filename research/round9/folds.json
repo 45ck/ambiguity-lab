@@ -1,0 +1,765 @@
+{
+  "donors": {
+    "fold0": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "fold1": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        5
+      ]
+    ]
+  },
+  "donor_calls": 150,
+  "cases": {
+    "period": {
+      "support": 150,
+      "gate_labels": 696,
+      "arms": {
+        "neither": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 375450,
+            "programs": 8735,
+            "graphs": 2494,
+            "total_fits": 0,
+            "pruned": 6203
+          },
+          "partitions": 384,
+          "witnesses": 38,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "both": {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "fold0"
+              ]
+            ],
+            "folds": {
+              "fold0": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0
+                ]
+              ]
+            }
+          },
+          "effort": {
+            "columns": 720,
+            "transform_rows": 316800,
+            "programs": 16911,
+            "graphs": 3860,
+            "total_fits": 1,
+            "pruned": 12992
+          },
+          "partitions": 417,
+          "witnesses": 60,
+          "truncated": true,
+          "training_states": 28,
+          "steps_used": 4,
+          "gate": [
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            },
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            }
+          ]
+        },
+        "damaged": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 438150,
+            "programs": 8735,
+            "graphs": 2494,
+            "total_fits": 0,
+            "pruned": 6203
+          },
+          "partitions": 384,
+          "witnesses": 38,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "single": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 316800,
+            "programs": 417,
+            "graphs": 14,
+            "total_fits": 0,
+            "pruned": 391
+          },
+          "partitions": 417,
+          "witnesses": 12,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "fold0": {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "fold0"
+              ]
+            ],
+            "folds": {
+              "fold0": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  0
+                ]
+              ]
+            }
+          },
+          "effort": {
+            "columns": 720,
+            "transform_rows": 323700,
+            "programs": 12451,
+            "graphs": 2941,
+            "total_fits": 1,
+            "pruned": 9463
+          },
+          "partitions": 382,
+          "witnesses": 48,
+          "truncated": true,
+          "training_states": 28,
+          "steps_used": 4,
+          "gate": [
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            },
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            }
+          ]
+        },
+        "fold1": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 320700,
+            "programs": 12913,
+            "graphs": 3493,
+            "total_fits": 0,
+            "pruned": 9370
+          },
+          "partitions": 403,
+          "witnesses": 50,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        }
+      },
+      "previous": {
+        "count": [
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          }
+        ],
+        "stride": [
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          }
+        ],
+        "runs": [
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          }
+        ]
+      },
+      "decision": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "length",
+              "mod2"
+            ],
+            [
+              "roles",
+              "even",
+              "fold0"
+            ]
+          ],
+          "folds": {
+            "fold0": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                0
+              ]
+            ]
+          }
+        },
+        "previous": {
+          "method": "greedy"
+        },
+        "status": "replaced",
+        "rows": [
+          {
+            "support": 220,
+            "before": {
+              "errors": 22,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            },
+            "consistent": true
+          },
+          {
+            "support": 220,
+            "before": {
+              "errors": 10,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 14
+            },
+            "consistent": true
+          }
+        ]
+      }
+    },
+    "saturation": {
+      "support": 150,
+      "gate_labels": 696,
+      "arms": {
+        "neither": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 377700,
+            "programs": 8594,
+            "graphs": 2345,
+            "total_fits": 0,
+            "pruned": 6226
+          },
+          "partitions": 381,
+          "witnesses": 23,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "both": {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "fold1"
+              ]
+            ],
+            "folds": {
+              "fold1": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  5
+                ],
+                [
+                  0,
+                  5
+                ]
+              ]
+            }
+          },
+          "effort": {
+            "columns": 720,
+            "transform_rows": 314550,
+            "programs": 16745,
+            "graphs": 3636,
+            "total_fits": 1,
+            "pruned": 13051
+          },
+          "partitions": 415,
+          "witnesses": 59,
+          "truncated": true,
+          "training_states": 24,
+          "steps_used": 4,
+          "gate": [
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 12
+            },
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 12
+            }
+          ]
+        },
+        "damaged": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 440700,
+            "programs": 8594,
+            "graphs": 2345,
+            "total_fits": 0,
+            "pruned": 6226
+          },
+          "partitions": 381,
+          "witnesses": 23,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "single": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 314550,
+            "programs": 415,
+            "graphs": 12,
+            "total_fits": 0,
+            "pruned": 394
+          },
+          "partitions": 415,
+          "witnesses": 9,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "fold0": {
+          "builder": null,
+          "effort": {
+            "columns": 720,
+            "transform_rows": 326850,
+            "programs": 12249,
+            "graphs": 2598,
+            "total_fits": 0,
+            "pruned": 9623
+          },
+          "partitions": 377,
+          "witnesses": 28,
+          "truncated": true,
+          "training_states": null,
+          "steps_used": null,
+          "gate": null
+        },
+        "fold1": {
+          "builder": {
+            "method": "partition",
+            "paths": [
+              [
+                "input",
+                "length",
+                "mod2"
+              ],
+              [
+                "roles",
+                "even",
+                "fold1"
+              ]
+            ],
+            "folds": {
+              "fold1": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  4
+                ],
+                [
+                  0,
+                  5
+                ],
+                [
+                  0,
+                  5
+                ]
+              ]
+            }
+          },
+          "effort": {
+            "columns": 720,
+            "transform_rows": 321900,
+            "programs": 12777,
+            "graphs": 3427,
+            "total_fits": 1,
+            "pruned": 9300
+          },
+          "partitions": 401,
+          "witnesses": 51,
+          "truncated": true,
+          "training_states": 24,
+          "steps_used": 4,
+          "gate": [
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 12
+            },
+            {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 12
+            }
+          ]
+        }
+      },
+      "previous": {
+        "count": [
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          }
+        ],
+        "stride": [
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          }
+        ],
+        "runs": [
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          }
+        ]
+      },
+      "decision": {
+        "active": {
+          "method": "partition",
+          "paths": [
+            [
+              "input",
+              "length",
+              "mod2"
+            ],
+            [
+              "roles",
+              "even",
+              "fold1"
+            ]
+          ],
+          "folds": {
+            "fold1": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          }
+        },
+        "previous": {
+          "method": "greedy"
+        },
+        "status": "replaced",
+        "rows": [
+          {
+            "support": 220,
+            "before": {
+              "errors": 42,
+              "unknown": 0,
+              "cases": 128,
+              "states": 11
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 12
+            },
+            "consistent": true
+          },
+          {
+            "support": 220,
+            "before": {
+              "errors": 25,
+              "unknown": 0,
+              "cases": 128,
+              "states": 11
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 128,
+              "states": 12
+            },
+            "consistent": true
+          }
+        ]
+      }
+    }
+  }
+}
