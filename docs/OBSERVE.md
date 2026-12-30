@@ -1,5 +1,7 @@
 # Find the cheapest observation that could change a decision
 
+If you have a response model or labelled examples but no questions yet, [generate observations first](DISCOVERY.md).
+
 Start with the action you would take now. List the other possible actions, what each would cost in each situation, and the observations you can buy. The planner can answer four different questions.
 
 | What you need | Where to look |

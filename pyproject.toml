@@ -4,13 +4,16 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ambiguity-lab"
-version = "0.2.0"
+version = "0.3.0"
 description = "Exact small experiments on competing interpretations, useful questions and shared decisions"
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 authors = [{name = "Ambiguity Lab contributors"}]
 dependencies = []
+
+[project.optional-dependencies]
+induction = ["numpy>=1.23"]
 
 [project.urls]
 Repository = "https://github.com/45ck/ambiguity-lab"

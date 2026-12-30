@@ -1,0 +1,532 @@
+{
+  "arithmetic": {
+    "fixed": [
+      {
+        "t": -19
+      },
+      {
+        "t": -15
+      },
+      {
+        "t": -14
+      },
+      {
+        "t": 5
+      }
+    ],
+    "fixed_total": "4",
+    "library_checks": 273,
+    "mean_calls": "20/7",
+    "positive_only_conflicts": [
+      [
+        "FLOOR",
+        "DOWN"
+      ],
+      [
+        "CEILING",
+        "UP"
+      ]
+    ],
+    "report": {
+      "cheapest_change": {
+        "action": "FLOOR",
+        "advantage": "6",
+        "cost": 1,
+        "evidence": [
+          {
+            "at": {
+              "t": -19
+            },
+            "price": 1,
+            "reading": -2
+          }
+        ],
+        "probability": "5/7"
+      },
+      "current": "CEILING",
+      "generated": {
+        "constant": 3,
+        "examined": 39,
+        "informative": 36,
+        "partitions": 8
+      },
+      "nominal": {
+        "expected_total": {
+          "nominal": "20/7"
+        },
+        "tree": {
+          "answers": {
+            "-1": {
+              "answers": {
+                "-1": {
+                  "answers": {
+                    "0": {
+                      "action": "DOWN",
+                      "certain": true
+                    },
+                    "1": {
+                      "action": "CEILING",
+                      "certain": true
+                    }
+                  },
+                  "at": {
+                    "t": 1
+                  },
+                  "price": 1,
+                  "question": "q0004"
+                },
+                "-2": {
+                  "action": "HALF_DOWN",
+                  "certain": true
+                }
+              },
+              "at": {
+                "t": -19
+              },
+              "price": 1,
+              "question": "q0000"
+            },
+            "-2": {
+              "answers": {
+                "-1": {
+                  "answers": {
+                    "-1": {
+                      "action": "HALF_UP",
+                      "certain": true
+                    },
+                    "0": {
+                      "action": "HALF_EVEN",
+                      "certain": true
+                    }
+                  },
+                  "at": {
+                    "t": -5
+                  },
+                  "price": 1,
+                  "question": "q0003"
+                },
+                "-2": {
+                  "answers": {
+                    "0": {
+                      "action": "FLOOR",
+                      "certain": true
+                    },
+                    "1": {
+                      "action": "UP",
+                      "certain": true
+                    }
+                  },
+                  "at": {
+                    "t": 1
+                  },
+                  "price": 1,
+                  "question": "q0004"
+                }
+              },
+              "at": {
+                "t": -14
+              },
+              "price": 1,
+              "question": "q0002"
+            }
+          },
+          "at": {
+            "t": -15
+          },
+          "price": 1,
+          "question": "q0001"
+        },
+        "worst_regret": "0"
+      },
+      "prior_optima": {
+        "nominal": "20/7"
+      },
+      "risk_now": "180/7",
+      "robust": {
+        "expected_total": {
+          "nominal": "20/7"
+        },
+        "tree": {
+          "answers": {
+            "-1": {
+              "answers": {
+                "-1": {
+                  "answers": {
+                    "0": {
+                      "action": "DOWN",
+                      "certain": true
+                    },
+                    "1": {
+                      "action": "CEILING",
+                      "certain": true
+                    }
+                  },
+                  "at": {
+                    "t": 1
+                  },
+                  "price": 1,
+                  "question": "q0004"
+                },
+                "-2": {
+                  "action": "HALF_DOWN",
+                  "certain": true
+                }
+              },
+              "at": {
+                "t": -19
+              },
+              "price": 1,
+              "question": "q0000"
+            },
+            "-2": {
+              "answers": {
+                "-1": {
+                  "answers": {
+                    "-1": {
+                      "action": "HALF_UP",
+                      "certain": true
+                    },
+                    "0": {
+                      "action": "HALF_EVEN",
+                      "certain": true
+                    }
+                  },
+                  "at": {
+                    "t": -5
+                  },
+                  "price": 1,
+                  "question": "q0003"
+                },
+                "-2": {
+                  "answers": {
+                    "0": {
+                      "action": "FLOOR",
+                      "certain": true
+                    },
+                    "1": {
+                      "action": "UP",
+                      "certain": true
+                    }
+                  },
+                  "at": {
+                    "t": 1
+                  },
+                  "price": 1,
+                  "question": "q0004"
+                }
+              },
+              "at": {
+                "t": -14
+              },
+              "price": 1,
+              "question": "q0002"
+            }
+          },
+          "at": {
+            "t": -15
+          },
+          "price": 1,
+          "question": "q0001"
+        },
+        "worst_regret": "0"
+      },
+      "search": {
+        "peak_frontier": 1,
+        "states": 117,
+        "work": 2161
+      },
+      "survivors": [
+        "FLOOR",
+        "CEILING",
+        "UP",
+        "DOWN",
+        "HALF_UP",
+        "HALF_DOWN",
+        "HALF_EVEN"
+      ],
+      "unresolvable": []
+    },
+    "traces": {
+      "CEILING": {
+        "action": "CEILING",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": -19
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": 1
+            },
+            "reading": 1
+          }
+        ],
+        "spent": 3,
+        "status": "decided"
+      },
+      "DOWN": {
+        "action": "DOWN",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": -19
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": 1
+            },
+            "reading": 0
+          }
+        ],
+        "spent": 3,
+        "status": "decided"
+      },
+      "FLOOR": {
+        "action": "FLOOR",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -2
+          },
+          {
+            "at": {
+              "t": -14
+            },
+            "reading": -2
+          },
+          {
+            "at": {
+              "t": 1
+            },
+            "reading": 0
+          }
+        ],
+        "spent": 3,
+        "status": "decided"
+      },
+      "HALF_DOWN": {
+        "action": "HALF_DOWN",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": -19
+            },
+            "reading": -2
+          }
+        ],
+        "spent": 2,
+        "status": "decided"
+      },
+      "HALF_EVEN": {
+        "action": "HALF_EVEN",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -2
+          },
+          {
+            "at": {
+              "t": -14
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": -5
+            },
+            "reading": 0
+          }
+        ],
+        "spent": 3,
+        "status": "decided"
+      },
+      "HALF_UP": {
+        "action": "HALF_UP",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -2
+          },
+          {
+            "at": {
+              "t": -14
+            },
+            "reading": -1
+          },
+          {
+            "at": {
+              "t": -5
+            },
+            "reading": -1
+          }
+        ],
+        "spent": 3,
+        "status": "decided"
+      },
+      "UP": {
+        "action": "UP",
+        "certain": true,
+        "observations": [
+          {
+            "at": {
+              "t": -15
+            },
+            "reading": -2
+          },
+          {
+            "at": {
+              "t": -14
+            },
+            "reading": -2
+          },
+          {
+            "at": {
+              "t": 1
+            },
+            "reading": 1
+          }
+        ],
+        "spent": 3,
+        "status": "decided"
+      }
+    }
+  },
+  "forecast": {
+    "resolution_1_known_0": {
+      "cases": 27,
+      "certain": 27,
+      "price": 108,
+      "questions": 27,
+      "wrong": 0
+    },
+    "resolution_1_known_2": {
+      "cases": 27,
+      "certain": 27,
+      "price": 63,
+      "questions": 21,
+      "wrong": 0
+    },
+    "resolution_3_known_0": {
+      "cases": 27,
+      "certain": 12,
+      "price": 173,
+      "questions": 41,
+      "wrong": 8
+    },
+    "resolution_3_known_2": {
+      "cases": 27,
+      "certain": 12,
+      "price": 134,
+      "questions": 36,
+      "wrong": 8
+    },
+    "resolution_9_known_0": {
+      "cases": 27,
+      "certain": 2,
+      "price": 186,
+      "questions": 33,
+      "wrong": 18
+    },
+    "resolution_9_known_2": {
+      "cases": 27,
+      "certain": 2,
+      "price": 186,
+      "questions": 33,
+      "wrong": 18
+    }
+  },
+  "language": {
+    "2": {
+      "expected_total": "3",
+      "generated": {
+        "constant": 14,
+        "examined": 16,
+        "informative": 2,
+        "partitions": 1
+      },
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "selected": {
+        "e1f1": 0,
+        "e1f2": 1,
+        "e2f1": 1,
+        "e2f2": 0
+      },
+      "separating_cases": 2
+    },
+    "3": {
+      "expected_total": "1",
+      "generated": {
+        "constant": 338,
+        "examined": 512,
+        "informative": 174,
+        "partitions": 1
+      },
+      "matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "selected": {
+        "editor_1": 1,
+        "editor_2": 1,
+        "editor_3": 2
+      },
+      "separating_cases": 174
+    }
+  }
+}

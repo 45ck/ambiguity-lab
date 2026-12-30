@@ -1,0 +1,333 @@
+{
+  "handwriting": {
+    "2": {
+      "chosen": "2_single",
+      "models": {
+        "2_pair": {
+          "candidates": 2613,
+          "first": {
+            "cut": 30.0,
+            "fields": [
+              "y1",
+              "y7"
+            ],
+            "op": "difference"
+          },
+          "test": {
+            "n": 3498,
+            "reads": 6996,
+            "total": 41276,
+            "usage": {
+              "2": 3498
+            },
+            "wrong": 1714
+          }
+        },
+        "2_single": {
+          "candidates": 100,
+          "first": {
+            "cut": 48.0,
+            "fields": [
+              "y6"
+            ],
+            "op": "read"
+          },
+          "test": {
+            "n": 3498,
+            "reads": 6996,
+            "total": 37616,
+            "usage": {
+              "2": 3498
+            },
+            "wrong": 1531
+          }
+        }
+      },
+      "validation_totals": {
+        "2_median": 108788,
+        "2_pair": 82908,
+        "2_single": 79348
+      }
+    },
+    "4": {
+      "chosen": "4_single",
+      "models": {
+        "4_pair": {
+          "candidates": 2613,
+          "first": {
+            "cut": 30.0,
+            "fields": [
+              "y1",
+              "y7"
+            ],
+            "op": "difference"
+          },
+          "test": {
+            "n": 3498,
+            "reads": 13992,
+            "total": 31292,
+            "usage": {
+              "4": 3498
+            },
+            "wrong": 865
+          }
+        },
+        "4_single": {
+          "candidates": 100,
+          "first": {
+            "cut": 48.0,
+            "fields": [
+              "y6"
+            ],
+            "op": "read"
+          },
+          "test": {
+            "n": 3498,
+            "reads": 13487,
+            "total": 29067,
+            "usage": {
+              "3": 505,
+              "4": 2993
+            },
+            "wrong": 779
+          }
+        }
+      },
+      "validation_totals": {
+        "2_median": 108788,
+        "2_pair": 82908,
+        "2_single": 79348,
+        "4_median": 65804,
+        "4_pair": 63096,
+        "4_single": 57080
+      }
+    },
+    "8": {
+      "chosen": "8_single",
+      "models": {
+        "8_pair": {
+          "candidates": 2613,
+          "first": {
+            "cut": 30.0,
+            "fields": [
+              "y1",
+              "y7"
+            ],
+            "op": "difference"
+          },
+          "test": {
+            "n": 3498,
+            "reads": 24369,
+            "total": 35709,
+            "usage": {
+              "4": 312,
+              "6": 1035,
+              "7": 297,
+              "8": 1854
+            },
+            "wrong": 567
+          }
+        },
+        "8_single": {
+          "candidates": 100,
+          "first": {
+            "cut": 48.0,
+            "fields": [
+              "y6"
+            ],
+            "op": "read"
+          },
+          "test": {
+            "n": 3498,
+            "reads": 16416,
+            "total": 30516,
+            "usage": {
+              "3": 505,
+              "4": 1046,
+              "5": 965,
+              "6": 982
+            },
+            "wrong": 705
+          }
+        }
+      },
+      "validation_totals": {
+        "2_median": 108788,
+        "2_pair": 82908,
+        "2_single": 79348,
+        "4_median": 65804,
+        "4_pair": 63096,
+        "4_single": 57080,
+        "8_median": 57859,
+        "8_pair": 77226,
+        "8_single": 56938
+      }
+    }
+  },
+  "phone": {
+    "2": {
+      "chosen": "2_single",
+      "models": {
+        "2_pair": {
+          "candidates": 168,
+          "first": {
+            "cut": 0.7399918203125001,
+            "fields": [
+              "ax",
+              "ay"
+            ],
+            "op": "difference"
+          },
+          "test": {
+            "n": 2947,
+            "reads": 5894,
+            "total": 36554,
+            "usage": {
+              "2": 2947
+            },
+            "wrong": 1533
+          }
+        },
+        "2_single": {
+          "candidates": 42,
+          "first": {
+            "cut": 0.9025634398437501,
+            "fields": [
+              "ax"
+            ],
+            "op": "read"
+          },
+          "test": {
+            "n": 2947,
+            "reads": 5894,
+            "total": 31014,
+            "usage": {
+              "2": 2947
+            },
+            "wrong": 1256
+          }
+        }
+      },
+      "validation_totals": {
+        "2_median": 89435,
+        "2_pair": 85144,
+        "2_single": 80864
+      }
+    },
+    "4": {
+      "chosen": "4_single",
+      "models": {
+        "4_pair": {
+          "candidates": 168,
+          "first": {
+            "cut": 0.7399918203125001,
+            "fields": [
+              "ax",
+              "ay"
+            ],
+            "op": "difference"
+          },
+          "test": {
+            "n": 2947,
+            "reads": 10609,
+            "total": 29529,
+            "usage": {
+              "3": 1179,
+              "4": 1768
+            },
+            "wrong": 946
+          }
+        },
+        "4_single": {
+          "candidates": 42,
+          "first": {
+            "cut": 0.9025634398437501,
+            "fields": [
+              "ax"
+            ],
+            "op": "read"
+          },
+          "test": {
+            "n": 2947,
+            "reads": 9889,
+            "total": 27549,
+            "usage": {
+              "2": 402,
+              "3": 1095,
+              "4": 1450
+            },
+            "wrong": 883
+          }
+        }
+      },
+      "validation_totals": {
+        "2_median": 89435,
+        "2_pair": 85144,
+        "2_single": 80864,
+        "4_median": 78724,
+        "4_pair": 69102,
+        "4_single": 66110
+      }
+    },
+    "8": {
+      "chosen": "4_single",
+      "models": {
+        "4_single": {
+          "candidates": 42,
+          "first": {
+            "cut": 0.9025634398437501,
+            "fields": [
+              "ax"
+            ],
+            "op": "read"
+          },
+          "test": {
+            "n": 2947,
+            "reads": 9889,
+            "total": 27549,
+            "usage": {
+              "2": 402,
+              "3": 1095,
+              "4": 1450
+            },
+            "wrong": 883
+          }
+        },
+        "8_pair": {
+          "candidates": 168,
+          "first": {
+            "cut": 0.7399918203125001,
+            "fields": [
+              "ax",
+              "ay"
+            ],
+            "op": "difference"
+          },
+          "test": {
+            "n": 2947,
+            "reads": 11033,
+            "total": 30253,
+            "usage": {
+              "3": 1179,
+              "4": 1481,
+              "5": 150,
+              "6": 137
+            },
+            "wrong": 961
+          }
+        }
+      },
+      "validation_totals": {
+        "2_median": 89435,
+        "2_pair": 85144,
+        "2_single": 80864,
+        "4_median": 78724,
+        "4_pair": 69102,
+        "4_single": 66110,
+        "8_median": 78364,
+        "8_pair": 71829,
+        "8_single": 66503
+      }
+    }
+  }
+}

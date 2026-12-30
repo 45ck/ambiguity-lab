@@ -1,0 +1,4958 @@
+{
+  "handwriting": {
+    "fields": [
+      "x0",
+      "y0",
+      "x1",
+      "y1",
+      "x2",
+      "y2",
+      "x3",
+      "y3",
+      "x4",
+      "y4",
+      "x5",
+      "y5",
+      "x6",
+      "y6",
+      "x7",
+      "y7"
+    ],
+    "models": {
+      "2_median": {
+        "candidates": 16,
+        "cap": 2,
+        "test": {
+          "n": 3498,
+          "reads": 6996,
+          "total": 52116,
+          "usage": {
+            "2": 3498
+          },
+          "wrong": 2256
+        },
+        "train_total": 108808,
+        "tree": {
+          "ask": {
+            "cut": 8.0,
+            "fields": [
+              "y7"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 32.0,
+              "fields": [
+                "y5"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "predict": 0,
+              "support": 1677
+            },
+            "yes": {
+              "predict": 7,
+              "support": 2049
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 71.0,
+              "fields": [
+                "y2"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "predict": 1,
+              "support": 2509
+            },
+            "yes": {
+              "predict": 4,
+              "support": 1259
+            }
+          }
+        }
+      },
+      "2_pair": {
+        "candidates": 2613,
+        "cap": 2,
+        "test": {
+          "n": 3498,
+          "reads": 6996,
+          "total": 41276,
+          "usage": {
+            "2": 3498
+          },
+          "wrong": 1714
+        },
+        "train_total": 81268,
+        "tree": {
+          "ask": {
+            "cut": 30.0,
+            "fields": [
+              "y1",
+              "y7"
+            ],
+            "op": "difference"
+          },
+          "no": {
+            "ask": {
+              "cut": 27.0,
+              "fields": [
+                "y7"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 89.0,
+                "fields": [
+                  "y1"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 158.0,
+                  "fields": [
+                    "y1",
+                    "y7"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 56
+                },
+                "yes": {
+                  "predict": 7,
+                  "support": 733
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 70.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 132
+                },
+                "yes": {
+                  "predict": 8,
+                  "support": 15
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 89.0,
+                "fields": [
+                  "y1",
+                  "y7"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 81.0,
+                  "fields": [
+                    "y1",
+                    "y7"
+                  ],
+                  "op": "difference"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 100.0,
+                    "fields": [
+                      "y1",
+                      "y7"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 92.0,
+                      "fields": [
+                        "y1",
+                        "y7"
+                      ],
+                      "op": "difference"
+                    },
+                    "no": {
+                      "predict": 2,
+                      "support": 619
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 450
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 92.0,
+                      "fields": [
+                        "y1",
+                        "y7"
+                      ],
+                      "op": "difference"
+                    },
+                    "no": {
+                      "predict": 2,
+                      "support": 1209
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 153
+                    }
+                  }
+                },
+                "yes": {
+                  "predict": 6,
+                  "support": 503
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.0,
+                  "fields": [
+                    "y7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 70.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 6,
+                    "support": 115
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 44.0,
+                      "fields": [
+                        "y1",
+                        "y7"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 52
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 35
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 60.0,
+                    "fields": [
+                      "y1",
+                      "y7"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 70.0,
+                      "fields": [
+                        "y1"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 994
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 353
+                    }
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 201
+                  }
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 90.0,
+              "fields": [
+                "y7"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 26.0,
+                "fields": [
+                  "y1",
+                  "y7"
+                ],
+                "op": "distance"
+              },
+              "no": {
+                "predict": 5,
+                "support": 599
+              },
+              "yes": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 116
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 79.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 84
+                  },
+                  "yes": {
+                    "predict": 0,
+                    "support": 112
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 79.0,
+                "fields": [
+                  "y1"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 8,
+                "support": 224
+              },
+              "yes": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1",
+                    "y7"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 51.0,
+                    "fields": [
+                      "y7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 0,
+                    "support": 537
+                  },
+                  "yes": {
+                    "predict": 8,
+                    "support": 49
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 44.0,
+                    "fields": [
+                      "y1",
+                      "y7"
+                    ],
+                    "op": "distance"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 31
+                  },
+                  "yes": {
+                    "predict": 0,
+                    "support": 122
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "2_single": {
+        "candidates": 100,
+        "cap": 2,
+        "test": {
+          "n": 3498,
+          "reads": 6996,
+          "total": 37616,
+          "usage": {
+            "2": 3498
+          },
+          "wrong": 1531
+        },
+        "train_total": 74588,
+        "tree": {
+          "ask": {
+            "cut": 48.0,
+            "fields": [
+              "y6"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 60.0,
+              "fields": [
+                "x4"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "predict": 0,
+              "support": 860
+            },
+            "yes": {
+              "ask": {
+                "cut": 30.0,
+                "fields": [
+                  "x4"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 8,
+                "support": 220
+              },
+              "yes": {
+                "predict": 5,
+                "support": 762
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 38.0,
+              "fields": [
+                "x2"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 21.0,
+                "fields": [
+                  "y6"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 28.0,
+                  "fields": [
+                    "y6"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 56.0,
+                    "fields": [
+                      "x2"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 7,
+                    "support": 662
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 34.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 48
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 45
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 98.0,
+                    "fields": [
+                      "x2"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 7,
+                    "support": 102
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 503
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.0,
+                  "fields": [
+                    "y6"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 81.0,
+                    "fields": [
+                      "x2"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 98.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 3,
+                      "support": 320
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 274
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 811
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 68.0,
+                    "fields": [
+                      "x2"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 660
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 56.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 2,
+                      "support": 153
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 153
+                    }
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.0,
+                "fields": [
+                  "x2"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 7.0,
+                  "fields": [
+                    "y6"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 947
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.0,
+                    "fields": [
+                      "y6"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 17.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 64
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 12
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 17.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 103
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 47
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 21.0,
+                  "fields": [
+                    "y6"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 683
+                },
+                "yes": {
+                  "predict": 9,
+                  "support": 65
+                }
+              }
+            }
+          }
+        }
+      },
+      "4_median": {
+        "candidates": 16,
+        "cap": 4,
+        "test": {
+          "n": 3498,
+          "reads": 13295,
+          "total": 36315,
+          "usage": {
+            "3": 697,
+            "4": 2801
+          },
+          "wrong": 1151
+        },
+        "train_total": 65193,
+        "tree": {
+          "ask": {
+            "cut": 8.0,
+            "fields": [
+              "y7"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 32.0,
+              "fields": [
+                "y5"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 60.0,
+                "fields": [
+                  "x4"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 0,
+                "support": 775
+              },
+              "yes": {
+                "ask": {
+                  "cut": 53.0,
+                  "fields": [
+                    "x6"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 429
+                },
+                "yes": {
+                  "predict": 5,
+                  "support": 473
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 31.0,
+                "fields": [
+                  "x0"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 39.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 329
+                },
+                "yes": {
+                  "predict": 6,
+                  "support": 849
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 39.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 7,
+                  "support": 644
+                },
+                "yes": {
+                  "predict": 3,
+                  "support": 227
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 71.0,
+              "fields": [
+                "y2"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 89.0,
+                "fields": [
+                  "y1"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 39.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 2,
+                  "support": 704
+                },
+                "yes": {
+                  "predict": 3,
+                  "support": 937
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 54.0,
+                  "fields": [
+                    "x3"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 1,
+                  "support": 621
+                },
+                "yes": {
+                  "predict": 9,
+                  "support": 247
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 32.0,
+                "fields": [
+                  "y5"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 4,
+                "support": 888
+              },
+              "yes": {
+                "ask": {
+                  "cut": 74.0,
+                  "fields": [
+                    "x5"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 176
+                },
+                "yes": {
+                  "predict": 2,
+                  "support": 195
+                }
+              }
+            }
+          }
+        }
+      },
+      "4_pair": {
+        "candidates": 2613,
+        "cap": 4,
+        "test": {
+          "n": 3498,
+          "reads": 13992,
+          "total": 31292,
+          "usage": {
+            "4": 3498
+          },
+          "wrong": 865
+        },
+        "train_total": 58916,
+        "tree": {
+          "ask": {
+            "cut": 30.0,
+            "fields": [
+              "y1",
+              "y7"
+            ],
+            "op": "difference"
+          },
+          "no": {
+            "ask": {
+              "cut": 79.0,
+              "fields": [
+                "x0",
+                "x5"
+              ],
+              "op": "sum"
+            },
+            "no": {
+              "ask": {
+                "cut": 89.0,
+                "fields": [
+                  "y1",
+                  "y7"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 30.0,
+                  "fields": [
+                    "x0",
+                    "y1"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 71.0,
+                    "fields": [
+                      "y1",
+                      "y7"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 1068
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 79.0,
+                      "fields": [
+                        "x0",
+                        "x5"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 47
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 60
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 81.0,
+                    "fields": [
+                      "y1",
+                      "y7"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 149.0,
+                      "fields": [
+                        "y1",
+                        "x5"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 446
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 22
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": -38.0,
+                      "fields": [
+                        "x5",
+                        "y7"
+                      ],
+                      "op": "difference"
+                    },
+                    "no": {
+                      "predict": 6,
+                      "support": 544
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 14
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.0,
+                  "fields": [
+                    "x0"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.0,
+                    "fields": [
+                      "y7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 70.0,
+                      "fields": [
+                        "y1"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 6,
+                      "support": 86
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 54
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": -10.0,
+                      "fields": [
+                        "x0",
+                        "x5"
+                      ],
+                      "op": "difference"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 192
+                    },
+                    "yes": {
+                      "predict": 4,
+                      "support": 786
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 98.0,
+                    "fields": [
+                      "x5"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.0,
+                      "fields": [
+                        "y7"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 8,
+                      "support": 10
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 18
+                    }
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 156
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 112.0,
+                "fields": [
+                  "y1",
+                  "y7"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 114.0,
+                  "fields": [
+                    "x0",
+                    "y1"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 20.0,
+                    "fields": [
+                      "x5",
+                      "y7"
+                    ],
+                    "op": "distance"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 105.0,
+                      "fields": [
+                        "x0",
+                        "y7"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 8,
+                      "support": 18
+                    },
+                    "yes": {
+                      "predict": 7,
+                      "support": 45
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 50
+                  }
+                },
+                "yes": {
+                  "predict": 7,
+                  "support": 600
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 41.0,
+                    "fields": [
+                      "x5",
+                      "y7"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 7,
+                    "support": 102
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 831
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.0,
+                    "fields": [
+                      "x0"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 55.0,
+                      "fields": [
+                        "x5"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 16
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 100
+                    }
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 355
+                  }
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": -62.0,
+              "fields": [
+                "y3",
+                "x4"
+              ],
+              "op": "difference"
+            },
+            "no": {
+              "ask": {
+                "cut": -24.0,
+                "fields": [
+                  "y1",
+                  "y7"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 75.0,
+                  "fields": [
+                    "y1",
+                    "y7"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 124.0,
+                    "fields": [
+                      "y1",
+                      "y3"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 230
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 46.0,
+                      "fields": [
+                        "x4"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 0,
+                      "support": 58
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 241
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 74.0,
+                    "fields": [
+                      "y3",
+                      "y7"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "predict": 1,
+                    "support": 11
+                  },
+                  "yes": {
+                    "predict": 0,
+                    "support": 11
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 90.0,
+                  "fields": [
+                    "y7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 61.0,
+                    "fields": [
+                      "y1",
+                      "y3"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 71.0,
+                      "fields": [
+                        "x4",
+                        "y7"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 5,
+                      "support": 197
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 10
+                    }
+                  },
+                  "yes": {
+                    "predict": 5,
+                    "support": 313
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 101.0,
+                    "fields": [
+                      "y3",
+                      "x4"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 28
+                  },
+                  "yes": {
+                    "predict": 8,
+                    "support": 87
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 101.0,
+                "fields": [
+                  "y1",
+                  "y3"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "predict": 8,
+                "support": 11
+              },
+              "yes": {
+                "predict": 0,
+                "support": 677
+              }
+            }
+          }
+        }
+      },
+      "4_single": {
+        "candidates": 100,
+        "cap": 4,
+        "test": {
+          "n": 3498,
+          "reads": 13487,
+          "total": 29067,
+          "usage": {
+            "3": 505,
+            "4": 2993
+          },
+          "wrong": 779
+        },
+        "train_total": 55518,
+        "tree": {
+          "ask": {
+            "cut": 48.0,
+            "fields": [
+              "y6"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 60.0,
+              "fields": [
+                "x4"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 71.0,
+                "fields": [
+                  "x7"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 57
+                },
+                "yes": {
+                  "predict": 9,
+                  "support": 25
+                }
+              },
+              "yes": {
+                "predict": 0,
+                "support": 778
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 71.0,
+                "fields": [
+                  "x7"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 79.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 89.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 105
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 8.0,
+                      "fields": [
+                        "x4"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 8,
+                      "support": 10
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 11
+                    }
+                  }
+                },
+                "yes": {
+                  "predict": 5,
+                  "support": 456
+                }
+              },
+              "yes": {
+                "predict": 8,
+                "support": 400
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 38.0,
+              "fields": [
+                "x2"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 27.0,
+                "fields": [
+                  "y7"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 51.0,
+                    "fields": [
+                      "y7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 98.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 8,
+                      "support": 28
+                    },
+                    "yes": {
+                      "predict": 7,
+                      "support": 41
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 7.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 571
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 19
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 79.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 28.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 11
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 11
+                    }
+                  },
+                  "yes": {
+                    "predict": 8,
+                    "support": 67
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 71.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 21.0,
+                    "fields": [
+                      "y6"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 8.0,
+                      "fields": [
+                        "y7"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 44
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 140
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 925
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 7.0,
+                    "fields": [
+                      "y6"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.0,
+                      "fields": [
+                        "y7"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 6,
+                      "support": 73
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 812
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 56.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 3,
+                      "support": 870
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 119
+                    }
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 20.0,
+                "fields": [
+                  "y4"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 94.0,
+                  "fields": [
+                    "y0"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 7.0,
+                    "fields": [
+                      "y6"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 4,
+                    "support": 726
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 55.0,
+                      "fields": [
+                        "y4"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 26
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 53
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 55.0,
+                    "fields": [
+                      "y4"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 267
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 21.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 19
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 67
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 71.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 28.0,
+                    "fields": [
+                      "y6"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 86
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 21.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 15
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 31
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 39.0,
+                    "fields": [
+                      "x7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 28.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 10
+                    },
+                    "yes": {
+                      "predict": 6,
+                      "support": 22
+                    }
+                  },
+                  "yes": {
+                    "predict": 6,
+                    "support": 599
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "8_median": {
+        "candidates": 16,
+        "cap": 8,
+        "test": {
+          "n": 3498,
+          "reads": 17222,
+          "total": 29742,
+          "usage": {
+            "3": 324,
+            "4": 628,
+            "5": 1538,
+            "6": 1008
+          },
+          "wrong": 626
+        },
+        "train_total": 56593,
+        "tree": {
+          "ask": {
+            "cut": 8.0,
+            "fields": [
+              "y7"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 32.0,
+              "fields": [
+                "y5"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 60.0,
+                "fields": [
+                  "x4"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 0,
+                "support": 775
+              },
+              "yes": {
+                "ask": {
+                  "cut": 53.0,
+                  "fields": [
+                    "x6"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 429
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 89.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 31.0,
+                      "fields": [
+                        "x0"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 8,
+                      "support": 17
+                    },
+                    "yes": {
+                      "predict": 7,
+                      "support": 38
+                    }
+                  },
+                  "yes": {
+                    "predict": 5,
+                    "support": 418
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 31.0,
+                "fields": [
+                  "x0"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 39.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 74.0,
+                    "fields": [
+                      "x5"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 0,
+                    "support": 52
+                  },
+                  "yes": {
+                    "predict": 8,
+                    "support": 277
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 33.0,
+                    "fields": [
+                      "y4"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 56.0,
+                      "fields": [
+                        "x2"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 3,
+                      "support": 146
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 93
+                    }
+                  },
+                  "yes": {
+                    "predict": 6,
+                    "support": 610
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 39.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 54.0,
+                    "fields": [
+                      "x3"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 7,
+                    "support": 498
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 28.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 73
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 73
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 60.0,
+                    "fields": [
+                      "x4"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 28.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 19
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 101
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 89.0,
+                      "fields": [
+                        "y0"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 43
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 64
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 71.0,
+              "fields": [
+                "y2"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 89.0,
+                "fields": [
+                  "y1"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 39.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 32.0,
+                    "fields": [
+                      "y5"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 31.0,
+                      "fields": [
+                        "x0"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 53
+                    },
+                    "yes": {
+                      "predict": 7,
+                      "support": 60
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 591
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 56.0,
+                    "fields": [
+                      "x2"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 32.0,
+                      "fields": [
+                        "y5"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 5,
+                      "support": 164
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 499
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 89.0,
+                      "fields": [
+                        "y0"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 5,
+                      "support": 130
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 144
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 54.0,
+                  "fields": [
+                    "x3"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 31.0,
+                    "fields": [
+                      "x0"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 74.0,
+                      "fields": [
+                        "x5"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 56
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 35
+                    }
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 530
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 32.0,
+                    "fields": [
+                      "y5"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 200
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 74.0,
+                      "fields": [
+                        "x5"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 12
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 35
+                    }
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 32.0,
+                "fields": [
+                  "y5"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y0"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 805
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 31.0,
+                    "fields": [
+                      "x0"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 53
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 30
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 74.0,
+                  "fields": [
+                    "x5"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 42.0,
+                    "fields": [
+                      "y3"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 49
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 39.0,
+                      "fields": [
+                        "x7"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 18
+                    },
+                    "yes": {
+                      "predict": 6,
+                      "support": 109
+                    }
+                  }
+                },
+                "yes": {
+                  "predict": 2,
+                  "support": 195
+                }
+              }
+            }
+          }
+        }
+      },
+      "8_pair": {
+        "candidates": 2613,
+        "cap": 8,
+        "test": {
+          "n": 3498,
+          "reads": 24369,
+          "total": 35709,
+          "usage": {
+            "4": 312,
+            "6": 1035,
+            "7": 297,
+            "8": 1854
+          },
+          "wrong": 567
+        },
+        "train_total": 66930,
+        "tree": {
+          "ask": {
+            "cut": 30.0,
+            "fields": [
+              "y1",
+              "y7"
+            ],
+            "op": "difference"
+          },
+          "no": {
+            "ask": {
+              "cut": 79.0,
+              "fields": [
+                "x0",
+                "x5"
+              ],
+              "op": "sum"
+            },
+            "no": {
+              "ask": {
+                "cut": 52.0,
+                "fields": [
+                  "y3",
+                  "y5"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 36.0,
+                  "fields": [
+                    "y3",
+                    "y6"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 40.0,
+                    "fields": [
+                      "y1",
+                      "y4"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 76.0,
+                      "fields": [
+                        "x0",
+                        "y5"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 5,
+                      "support": 238
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 756
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 100.0,
+                      "fields": [
+                        "x0",
+                        "x5"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 655
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 253
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 75.0,
+                    "fields": [
+                      "y2",
+                      "y7"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 121.0,
+                      "fields": [
+                        "x0",
+                        "y5"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 33
+                    },
+                    "yes": {
+                      "predict": 7,
+                      "support": 42
+                    }
+                  },
+                  "yes": {
+                    "predict": 4,
+                    "support": 764
+                  }
+                }
+              },
+              "yes": {
+                "predict": 6,
+                "support": 762
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 100.0,
+                "fields": [
+                  "y0",
+                  "y6"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 83.0,
+                  "fields": [
+                    "y2",
+                    "y7"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "ask": {
+                    "cut": -14.0,
+                    "fields": [
+                      "y1",
+                      "y2"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 7,
+                    "support": 733
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 19
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 64.0,
+                    "fields": [
+                      "x5",
+                      "x7"
+                    ],
+                    "op": "distance"
+                  },
+                  "no": {
+                    "predict": 2,
+                    "support": 67
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 51.0,
+                      "fields": [
+                        "y2",
+                        "y6"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 0,
+                      "support": 13
+                    },
+                    "yes": {
+                      "predict": 4,
+                      "support": 23
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 23.0,
+                    "fields": [
+                      "x3",
+                      "x4"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 69.0,
+                      "fields": [
+                        "x5",
+                        "y6"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 3,
+                      "support": 11
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 628
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": -10.0,
+                      "fields": [
+                        "x0",
+                        "x5"
+                      ],
+                      "op": "difference"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 105
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 97
+                    }
+                  }
+                },
+                "yes": {
+                  "predict": 1,
+                  "support": 421
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": -62.0,
+              "fields": [
+                "y3",
+                "x4"
+              ],
+              "op": "difference"
+            },
+            "no": {
+              "ask": {
+                "cut": 136.0,
+                "fields": [
+                  "y5",
+                  "x7"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "predict": 5,
+                "support": 482
+              },
+              "yes": {
+                "predict": 8,
+                "support": 704
+              }
+            },
+            "yes": {
+              "predict": 0,
+              "support": 688
+            }
+          }
+        }
+      },
+      "8_single": {
+        "candidates": 100,
+        "cap": 8,
+        "test": {
+          "n": 3498,
+          "reads": 16416,
+          "total": 30516,
+          "usage": {
+            "3": 505,
+            "4": 1046,
+            "5": 965,
+            "6": 982
+          },
+          "wrong": 705
+        },
+        "train_total": 54697,
+        "tree": {
+          "ask": {
+            "cut": 48.0,
+            "fields": [
+              "y6"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 60.0,
+              "fields": [
+                "x4"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 71.0,
+                "fields": [
+                  "x7"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 8,
+                  "support": 57
+                },
+                "yes": {
+                  "predict": 9,
+                  "support": 25
+                }
+              },
+              "yes": {
+                "predict": 0,
+                "support": 778
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 71.0,
+                "fields": [
+                  "x7"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 79.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 19.0,
+                    "fields": [
+                      "x0"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 93
+                  },
+                  "yes": {
+                    "predict": 7,
+                    "support": 33
+                  }
+                },
+                "yes": {
+                  "predict": 5,
+                  "support": 456
+                }
+              },
+              "yes": {
+                "predict": 8,
+                "support": 400
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 38.0,
+              "fields": [
+                "x2"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 27.0,
+                "fields": [
+                  "y7"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 89.0,
+                  "fields": [
+                    "y1"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 16.0,
+                    "fields": [
+                      "x7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 573
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 13
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 83.0,
+                      "fields": [
+                        "y0"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 41
+                    },
+                    "yes": {
+                      "predict": 8,
+                      "support": 32
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 53.0,
+                    "fields": [
+                      "y3"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 77
+                  },
+                  "yes": {
+                    "predict": 7,
+                    "support": 12
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 71.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 89.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 21.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 7,
+                      "support": 60
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 811
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 30.0,
+                      "fields": [
+                        "x4"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 214
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 24
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 89.0,
+                    "fields": [
+                      "y1"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 55.0,
+                      "fields": [
+                        "y4"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 9,
+                      "support": 310
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 875
+                    }
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 75.0,
+                      "fields": [
+                        "x3"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 427
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 262
+                    }
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 20.0,
+                "fields": [
+                  "y4"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 94.0,
+                  "fields": [
+                    "y0"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 7.0,
+                    "fields": [
+                      "y6"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 4,
+                    "support": 726
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 20.0,
+                      "fields": [
+                        "x1"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 5,
+                      "support": 65
+                    },
+                    "yes": {
+                      "predict": 9,
+                      "support": 14
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 55.0,
+                    "fields": [
+                      "y4"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 9,
+                    "support": 267
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 21.0,
+                      "fields": [
+                        "y6"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 19
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 67
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 71.0,
+                  "fields": [
+                    "x7"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 27.0,
+                    "fields": [
+                      "y7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 8,
+                    "support": 78
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 55.0,
+                      "fields": [
+                        "x5"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 23
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 31
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 39.0,
+                    "fields": [
+                      "x7"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 12.0,
+                      "fields": [
+                        "y5"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 10
+                    },
+                    "yes": {
+                      "predict": 6,
+                      "support": 22
+                    }
+                  },
+                  "yes": {
+                    "predict": 6,
+                    "support": 599
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "stop": {
+        "candidates": 100,
+        "cap": 0,
+        "test": {
+          "n": 3498,
+          "reads": 0,
+          "total": 62700,
+          "usage": {
+            "0": 3498
+          },
+          "wrong": 3135
+        },
+        "train_total": 134280,
+        "tree": {
+          "predict": 0,
+          "support": 7494
+        }
+      }
+    },
+    "penalty": 20,
+    "test": 3498,
+    "train": 7494
+  },
+  "phone": {
+    "fields": [
+      "ax",
+      "ay",
+      "az",
+      "gx",
+      "gy",
+      "gz"
+    ],
+    "models": {
+      "2_median": {
+        "candidates": 6,
+        "cap": 2,
+        "test": {
+          "n": 2947,
+          "reads": 5894,
+          "total": 36934,
+          "usage": {
+            "2": 2947
+          },
+          "wrong": 1552
+        },
+        "train_total": 87624,
+        "tree": {
+          "ask": {
+            "cut": 0.07843147287602334,
+            "fields": [
+              "gx"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.98399280703125,
+              "fields": [
+                "ax"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "predict": 1,
+              "support": 2113
+            },
+            "yes": {
+              "predict": 2,
+              "support": 1563
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": -0.12495431664062501,
+              "fields": [
+                "ay"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "predict": 6,
+              "support": 2761
+            },
+            "yes": {
+              "predict": 5,
+              "support": 915
+            }
+          }
+        }
+      },
+      "2_pair": {
+        "candidates": 357,
+        "cap": 2,
+        "test": {
+          "n": 2947,
+          "reads": 5894,
+          "total": 25674,
+          "usage": {
+            "2": 2947
+          },
+          "wrong": 989
+        },
+        "train_total": 58324,
+        "tree": {
+          "ask": {
+            "cut": 0.6991070935166768,
+            "fields": [
+              "ax",
+              "gx"
+            ],
+            "op": "difference"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.006175841425547508,
+              "fields": [
+                "gx"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.9641704123250312,
+                "fields": [
+                  "ax",
+                  "gx"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.07843147287602334,
+                  "fields": [
+                    "gx"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 1.3144443102459769,
+                    "fields": [
+                      "ax",
+                      "gx"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "predict": 1,
+                    "support": 27
+                  },
+                  "yes": {
+                    "predict": 5,
+                    "support": 378
+                  }
+                },
+                "yes": {
+                  "predict": 5,
+                  "support": 1557
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.9025634398437501,
+                  "fields": [
+                    "ax"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.9411720856241031,
+                    "fields": [
+                      "ax",
+                      "gx"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 5,
+                    "support": 16
+                  },
+                  "yes": {
+                    "predict": 4,
+                    "support": 116
+                  }
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 87
+                }
+              }
+            },
+            "yes": {
+              "predict": 4,
+              "support": 576
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 0.9641704123250312,
+              "fields": [
+                "ax",
+                "gx"
+              ],
+              "op": "sum"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.98399280703125,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.462660819044585,
+                  "fields": [
+                    "ax",
+                    "gx"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "predict": 1,
+                  "support": 1118
+                },
+                "yes": {
+                  "predict": 3,
+                  "support": 668
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 1.5628002571724577,
+                  "fields": [
+                    "ax",
+                    "gx"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "predict": 3,
+                  "support": 294
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.9588308976562501,
+                    "fields": [
+                      "ax"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.34599525266753484,
+                      "fields": [
+                        "gx"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 2,
+                      "support": 310
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 80
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 665
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.2772599382480849,
+                "fields": [
+                  "ax",
+                  "gx"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.4613126904321411,
+                  "fields": [
+                    "ax",
+                    "gx"
+                  ],
+                  "op": "difference"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 38
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.006175841425547508,
+                    "fields": [
+                      "gx"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 4,
+                    "support": 11
+                  },
+                  "yes": {
+                    "predict": 6,
+                    "support": 15
+                  }
+                }
+              },
+              "yes": {
+                "predict": 6,
+                "support": 1396
+              }
+            }
+          }
+        }
+      },
+      "2_single": {
+        "candidates": 42,
+        "cap": 2,
+        "test": {
+          "n": 2947,
+          "reads": 5894,
+          "total": 31014,
+          "usage": {
+            "2": 2947
+          },
+          "wrong": 1256
+        },
+        "train_total": 71364,
+        "tree": {
+          "ask": {
+            "cut": 0.9025634398437501,
+            "fields": [
+              "ax"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.05517979458538443,
+              "fields": [
+                "gz"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.98399280703125,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 1,
+                "support": 2063
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.25836277626585613,
+                  "fields": [
+                    "gz"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.9588308976562501,
+                    "fields": [
+                      "ax"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 417
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 518
+                  }
+                },
+                "yes": {
+                  "predict": 2,
+                  "support": 299
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.98399280703125,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 5,
+                "support": 1613
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.9588308976562501,
+                  "fields": [
+                    "ax"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.005117893171911196,
+                    "fields": [
+                      "gz"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.008542729743729332,
+                      "fields": [
+                        "gz"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 136
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 89
+                    }
+                  },
+                  "yes": {
+                    "predict": 4,
+                    "support": 80
+                  }
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 299
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 0.25836277626585613,
+              "fields": [
+                "gz"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "predict": 2,
+              "support": 203
+            },
+            "yes": {
+              "predict": 6,
+              "support": 1635
+            }
+          }
+        }
+      },
+      "4_median": {
+        "candidates": 6,
+        "cap": 4,
+        "test": {
+          "n": 2947,
+          "reads": 8524,
+          "total": 33064,
+          "usage": {
+            "2": 392,
+            "3": 2480,
+            "4": 75
+          },
+          "wrong": 1227
+        },
+        "train_total": 77228,
+        "tree": {
+          "ask": {
+            "cut": 0.07843147287602334,
+            "fields": [
+              "gx"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.98399280703125,
+              "fields": [
+                "ax"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.05517979458538443,
+                "fields": [
+                  "gz"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 1,
+                "support": 1992
+              },
+              "yes": {
+                "predict": 5,
+                "support": 121
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": -0.12495431664062501,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.05517979458538443,
+                  "fields": [
+                    "gz"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 3,
+                  "support": 267
+                },
+                "yes": {
+                  "predict": 6,
+                  "support": 40
+                }
+              },
+              "yes": {
+                "predict": 2,
+                "support": 1256
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": -0.12495431664062501,
+              "fields": [
+                "ay"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.98399280703125,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 4,
+                "support": 962
+              },
+              "yes": {
+                "predict": 6,
+                "support": 1799
+              }
+            },
+            "yes": {
+              "predict": 5,
+              "support": 915
+            }
+          }
+        }
+      },
+      "4_pair": {
+        "candidates": 357,
+        "cap": 4,
+        "test": {
+          "n": 2947,
+          "reads": 10104,
+          "total": 27804,
+          "usage": {
+            "2": 537,
+            "3": 610,
+            "4": 1800
+          },
+          "wrong": 885
+        },
+        "train_total": 50494,
+        "tree": {
+          "ask": {
+            "cut": 0.6991070935166768,
+            "fields": [
+              "ax",
+              "gx"
+            ],
+            "op": "difference"
+          },
+          "no": {
+            "ask": {
+              "cut": -0.11161426339360249,
+              "fields": [
+                "ay",
+                "gx"
+              ],
+              "op": "difference"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.003035615657824375,
+                "fields": [
+                  "gx",
+                  "gz"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.1412389674915986,
+                  "fields": [
+                    "ay",
+                    "gz"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 71
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 1.0448604792166374,
+                    "fields": [
+                      "ax",
+                      "gz"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.027099181565783892,
+                      "fields": [
+                        "gx",
+                        "gz"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 5,
+                      "support": 12
+                    },
+                    "yes": {
+                      "predict": 4,
+                      "support": 28
+                    }
+                  },
+                  "yes": {
+                    "predict": 5,
+                    "support": 173
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": -0.04059983087265625,
+                  "fields": [
+                    "ay"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 987
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 1.0239922524014404,
+                    "fields": [
+                      "ax",
+                      "gx"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.96755375078125,
+                      "fields": [
+                        "ax",
+                        "ay"
+                      ],
+                      "op": "sum"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 13
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 43
+                    }
+                  },
+                  "yes": {
+                    "predict": 4,
+                    "support": 48
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.7804909708931668,
+                "fields": [
+                  "ax",
+                  "gz"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.5413395556902302,
+                  "fields": [
+                    "ay",
+                    "gx"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "predict": 2,
+                  "support": 12
+                },
+                "yes": {
+                  "ask": {
+                    "cut": -0.0006319676101248176,
+                    "fields": [
+                      "gx",
+                      "gz"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 5,
+                    "support": 1078
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": -0.12495431664062501,
+                      "fields": [
+                        "ay"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 21
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 132
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 1.2069348099765624,
+                  "fields": [
+                    "ax",
+                    "ay"
+                  ],
+                  "op": "difference"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.6293508715166687,
+                    "fields": [
+                      "ax",
+                      "gz"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 2,
+                    "support": 41
+                  },
+                  "yes": {
+                    "predict": 3,
+                    "support": 14
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.07213310766029532,
+                    "fields": [
+                      "gx",
+                      "gz"
+                    ],
+                    "op": "distance"
+                  },
+                  "no": {
+                    "predict": 2,
+                    "support": 20
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 64
+                  }
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 0.9641704123250312,
+              "fields": [
+                "ax",
+                "gx"
+              ],
+              "op": "sum"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.7271372447421875,
+                "fields": [
+                  "ax",
+                  "ay"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.3487912885893404,
+                  "fields": [
+                    "ay",
+                    "gx"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.4748491542465606,
+                    "fields": [
+                      "ay",
+                      "gx"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 543
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 0.146721759921875,
+                      "fields": [
+                        "ay",
+                        "az"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 358
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 174
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.8333772374999999,
+                    "fields": [
+                      "ax",
+                      "ay"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.4139231068175558,
+                      "fields": [
+                        "ay",
+                        "gx"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 366
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 38
+                    }
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 655
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.21772907887499998,
+                  "fields": [
+                    "ay",
+                    "az"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "predict": 2,
+                  "support": 349
+                },
+                "yes": {
+                  "ask": {
+                    "cut": -0.48232224921875,
+                    "fields": [
+                      "ay",
+                      "az"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.9588308976562501,
+                      "fields": [
+                        "ax"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 103
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 12
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 537
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.2772599382480849,
+                "fields": [
+                  "ax",
+                  "gx"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.26559901671874997,
+                  "fields": [
+                    "ay",
+                    "az"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 11
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 53
+                }
+              },
+              "yes": {
+                "predict": 6,
+                "support": 1396
+              }
+            }
+          }
+        }
+      },
+      "4_single": {
+        "candidates": 42,
+        "cap": 4,
+        "test": {
+          "n": 2947,
+          "reads": 9889,
+          "total": 27549,
+          "usage": {
+            "2": 402,
+            "3": 1095,
+            "4": 1450
+          },
+          "wrong": 883
+        },
+        "train_total": 57621,
+        "tree": {
+          "ask": {
+            "cut": 0.9025634398437501,
+            "fields": [
+              "ax"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.05517979458538443,
+              "fields": [
+                "gz"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": -0.2871539640625,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.07843147287602334,
+                  "fields": [
+                    "gx"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.5797430782231338,
+                    "fields": [
+                      "gx"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 721
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 0.9588308976562501,
+                      "fields": [
+                        "ax"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 1663
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 215
+                    }
+                  }
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 99
+                }
+              },
+              "yes": {
+                "predict": 2,
+                "support": 599
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": -0.04059983087265625,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.99842062578125,
+                  "fields": [
+                    "ax"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.012007433059822449,
+                    "fields": [
+                      "gx"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.018049706007113295,
+                      "fields": [
+                        "gz"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 132
+                    },
+                    "yes": {
+                      "predict": 5,
+                      "support": 99
+                    }
+                  },
+                  "yes": {
+                    "predict": 4,
+                    "support": 310
+                  }
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 414
+                }
+              },
+              "yes": {
+                "predict": 5,
+                "support": 1262
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 0.25836277626585613,
+              "fields": [
+                "gz"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": -0.2871539640625,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.6192411147456163,
+                  "fields": [
+                    "gy"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 1,
+                  "support": 56
+                },
+                "yes": {
+                  "predict": 2,
+                  "support": 47
+                }
+              },
+              "yes": {
+                "predict": 2,
+                "support": 100
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.146601109375,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.61410933046875,
+                  "fields": [
+                    "ay"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 338
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.58229291640625,
+                    "fields": [
+                      "az"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 6,
+                    "support": 183
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": -0.12495431664062501,
+                      "fields": [
+                        "ay"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 187
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 10
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "predict": 6,
+                "support": 917
+              }
+            }
+          }
+        }
+      },
+      "8_median": {
+        "candidates": 6,
+        "cap": 8,
+        "test": {
+          "n": 2947,
+          "reads": 8589,
+          "total": 33089,
+          "usage": {
+            "2": 392,
+            "3": 2480,
+            "4": 10,
+            "5": 65
+          },
+          "wrong": 1225
+        },
+        "train_total": 76775,
+        "tree": {
+          "ask": {
+            "cut": 0.07843147287602334,
+            "fields": [
+              "gx"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.98399280703125,
+              "fields": [
+                "ax"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.05517979458538443,
+                "fields": [
+                  "gz"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 1,
+                "support": 1992
+              },
+              "yes": {
+                "predict": 5,
+                "support": 121
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": -0.12495431664062501,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.05517979458538443,
+                  "fields": [
+                    "gz"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.0197668196328125,
+                    "fields": [
+                      "az"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 6,
+                    "support": 150
+                  },
+                  "yes": {
+                    "predict": 3,
+                    "support": 117
+                  }
+                },
+                "yes": {
+                  "predict": 6,
+                  "support": 40
+                }
+              },
+              "yes": {
+                "predict": 2,
+                "support": 1256
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": -0.12495431664062501,
+              "fields": [
+                "ay"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.98399280703125,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 4,
+                "support": 962
+              },
+              "yes": {
+                "predict": 6,
+                "support": 1799
+              }
+            },
+            "yes": {
+              "predict": 5,
+              "support": 915
+            }
+          }
+        }
+      },
+      "8_pair": {
+        "candidates": 357,
+        "cap": 8,
+        "test": {
+          "n": 2947,
+          "reads": 10423,
+          "total": 27723,
+          "usage": {
+            "2": 537,
+            "3": 610,
+            "4": 1567,
+            "5": 147,
+            "6": 86
+          },
+          "wrong": 865
+        },
+        "train_total": 51110,
+        "tree": {
+          "ask": {
+            "cut": 0.6991070935166768,
+            "fields": [
+              "ax",
+              "gx"
+            ],
+            "op": "difference"
+          },
+          "no": {
+            "ask": {
+              "cut": -0.11161426339360249,
+              "fields": [
+                "ay",
+                "gx"
+              ],
+              "op": "difference"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.003035615657824375,
+                "fields": [
+                  "gx",
+                  "gz"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.1412389674915986,
+                  "fields": [
+                    "ay",
+                    "gz"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 71
+                },
+                "yes": {
+                  "predict": 5,
+                  "support": 213
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": -0.04059983087265625,
+                  "fields": [
+                    "ay"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 4,
+                  "support": 987
+                },
+                "yes": {
+                  "ask": {
+                    "cut": -0.0014289986322023208,
+                    "fields": [
+                      "gx",
+                      "gy"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 5,
+                    "support": 27
+                  },
+                  "yes": {
+                    "predict": 4,
+                    "support": 77
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.7804909708931668,
+                "fields": [
+                  "ax",
+                  "gz"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "predict": 5,
+                "support": 1243
+              },
+              "yes": {
+                "ask": {
+                  "cut": 1.2069348099765624,
+                  "fields": [
+                    "ax",
+                    "ay"
+                  ],
+                  "op": "difference"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.6293508715166687,
+                    "fields": [
+                      "ax",
+                      "gz"
+                    ],
+                    "op": "difference"
+                  },
+                  "no": {
+                    "predict": 2,
+                    "support": 41
+                  },
+                  "yes": {
+                    "predict": 3,
+                    "support": 14
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.07213310766029532,
+                    "fields": [
+                      "gx",
+                      "gz"
+                    ],
+                    "op": "distance"
+                  },
+                  "no": {
+                    "predict": 2,
+                    "support": 20
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 64
+                  }
+                }
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 0.9641704123250312,
+              "fields": [
+                "ax",
+                "gx"
+              ],
+              "op": "sum"
+            },
+            "no": {
+              "ask": {
+                "cut": 0.7271372447421875,
+                "fields": [
+                  "ax",
+                  "ay"
+                ],
+                "op": "sum"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.3487912885893404,
+                  "fields": [
+                    "ay",
+                    "gx"
+                  ],
+                  "op": "sum"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.4748491542465606,
+                    "fields": [
+                      "ay",
+                      "gx"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 543
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 0.146721759921875,
+                      "fields": [
+                        "ay",
+                        "az"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 358
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 174
+                    }
+                  }
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.8333772374999999,
+                    "fields": [
+                      "ax",
+                      "ay"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.4139231068175558,
+                      "fields": [
+                        "ay",
+                        "gx"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 366
+                    },
+                    "yes": {
+                      "predict": 3,
+                      "support": 38
+                    }
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 655
+                  }
+                }
+              },
+              "yes": {
+                "ask": {
+                  "cut": 0.21772907887499998,
+                  "fields": [
+                    "ay",
+                    "az"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "predict": 2,
+                  "support": 349
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.20718220250185357,
+                    "fields": [
+                      "az",
+                      "gy"
+                    ],
+                    "op": "sum"
+                  },
+                  "no": {
+                    "ask": {
+                      "cut": 0.7516686918159003,
+                      "fields": [
+                        "ay",
+                        "gz"
+                      ],
+                      "op": "distance"
+                    },
+                    "no": {
+                      "predict": 2,
+                      "support": 129
+                    },
+                    "yes": {
+                      "predict": 1,
+                      "support": 251
+                    }
+                  },
+                  "yes": {
+                    "predict": 2,
+                    "support": 272
+                  }
+                }
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.2772599382480849,
+                "fields": [
+                  "ax",
+                  "gx"
+                ],
+                "op": "difference"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.26559901671874997,
+                  "fields": [
+                    "ay",
+                    "az"
+                  ],
+                  "op": "distance"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 11
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 53
+                }
+              },
+              "yes": {
+                "predict": 6,
+                "support": 1396
+              }
+            }
+          }
+        }
+      },
+      "8_single": {
+        "candidates": 42,
+        "cap": 8,
+        "test": {
+          "n": 2947,
+          "reads": 9672,
+          "total": 27632,
+          "usage": {
+            "2": 402,
+            "3": 1312,
+            "4": 1233
+          },
+          "wrong": 898
+        },
+        "train_total": 57476,
+        "tree": {
+          "ask": {
+            "cut": 0.9025634398437501,
+            "fields": [
+              "ax"
+            ],
+            "op": "read"
+          },
+          "no": {
+            "ask": {
+              "cut": 0.05517979458538443,
+              "fields": [
+                "gz"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": -0.2871539640625,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.07843147287602334,
+                  "fields": [
+                    "gx"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.5797430782231338,
+                    "fields": [
+                      "gx"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 721
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": 0.9588308976562501,
+                      "fields": [
+                        "ax"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 1,
+                      "support": 1663
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 215
+                    }
+                  }
+                },
+                "yes": {
+                  "predict": 4,
+                  "support": 99
+                }
+              },
+              "yes": {
+                "predict": 2,
+                "support": 599
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": -0.04059983087265625,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "predict": 4,
+                "support": 955
+              },
+              "yes": {
+                "predict": 5,
+                "support": 1262
+              }
+            }
+          },
+          "yes": {
+            "ask": {
+              "cut": 0.25836277626585613,
+              "fields": [
+                "gz"
+              ],
+              "op": "read"
+            },
+            "no": {
+              "ask": {
+                "cut": -0.2871539640625,
+                "fields": [
+                  "ay"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.6192411147456163,
+                  "fields": [
+                    "gy"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "ask": {
+                    "cut": 0.45450986668144644,
+                    "fields": [
+                      "gx"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 3,
+                    "support": 17
+                  },
+                  "yes": {
+                    "predict": 1,
+                    "support": 39
+                  }
+                },
+                "yes": {
+                  "predict": 2,
+                  "support": 47
+                }
+              },
+              "yes": {
+                "predict": 2,
+                "support": 100
+              }
+            },
+            "yes": {
+              "ask": {
+                "cut": 0.146601109375,
+                "fields": [
+                  "ax"
+                ],
+                "op": "read"
+              },
+              "no": {
+                "ask": {
+                  "cut": 0.61410933046875,
+                  "fields": [
+                    "ay"
+                  ],
+                  "op": "read"
+                },
+                "no": {
+                  "predict": 6,
+                  "support": 338
+                },
+                "yes": {
+                  "ask": {
+                    "cut": 0.58229291640625,
+                    "fields": [
+                      "az"
+                    ],
+                    "op": "read"
+                  },
+                  "no": {
+                    "predict": 6,
+                    "support": 183
+                  },
+                  "yes": {
+                    "ask": {
+                      "cut": -0.12495431664062501,
+                      "fields": [
+                        "ay"
+                      ],
+                      "op": "read"
+                    },
+                    "no": {
+                      "predict": 4,
+                      "support": 187
+                    },
+                    "yes": {
+                      "predict": 2,
+                      "support": 10
+                    }
+                  }
+                }
+              },
+              "yes": {
+                "predict": 6,
+                "support": 917
+              }
+            }
+          }
+        }
+      },
+      "stop": {
+        "candidates": 42,
+        "cap": 0,
+        "test": {
+          "n": 2947,
+          "reads": 0,
+          "total": 48200,
+          "usage": {
+            "0": 2947
+          },
+          "wrong": 2410
+        },
+        "train_total": 118900,
+        "tree": {
+          "predict": 6,
+          "support": 7352
+        }
+      }
+    },
+    "penalty": 20,
+    "test": 2947,
+    "train": 7352
+  }
+}

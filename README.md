@@ -6,6 +6,20 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Discover an experiment when no one supplied a list of questions
+
+Suppose an instrument returned 1 at setting 0 and 3 at setting 1. You need its output at 6, but you cannot measure there. Which setting should you try?
+
+```sh
+python3 -m ambiguity_lab discover examples/forecast.json --given '[{"at":{"x":0},"reading":1},{"at":{"x":1},"reading":3}]'
+```
+
+Three formulas in the specified family still fit. The program generates an experiment at **2**. A reading of 5 predicts 13 at the target, 7 predicts 43, and 9 predicts 73. No one specified those questions or answers. The formula family and feasible range are explicit inputs.
+
+* [Design a probe, challenge a model or learn numeric questions](docs/DISCOVERY.md)
+* [Read the seven studies](research/round6/README.md) covering generated questions, uncertain priors, missing explanations, search cost, real measurements, feedback and transfer.
+* [Try a sentence](examples/scope-probe.json) or [inspect the questions learned on handwriting and motion data](research/round6/field.json).
+
 ## Find the cheapest observation that could change a decision
 
 ```sh
@@ -50,7 +64,7 @@ From a checkout, run `python3 -m research.round2.run` for all seven offline expe
 
 ## Try it in a minute
 
-Python 3.9 or newer. The source runs with the standard library. No keys, account, model or installation required.
+Python 3.9 or newer. The exact solvers run with the standard library. Learning numeric questions with `induce` uses optional NumPy. No keys, account, model or installation required.
 
 ```sh
 git clone https://github.com/45ck/ambiguity-lab.git
@@ -106,6 +120,6 @@ An optional Node.js test checks the offline explorer against Python. All other t
 
 ## Scope
 
-Ambiguity Lab is an exact reference tool for small, explicit cases. People supply the candidate readings, observation model and acceptable outcomes. An omitted reading, mistaken label or noisy answer can overturn the conclusion. The program cannot infer arbitrary intent from free text, confer authority or execute actions. The offline solver examples are synthetic. The second series separately analyses archived judgements. The research programme distinguishes computed results from hypotheses for future studies.
+Ambiguity Lab is an exact reference tool for small, explicit cases. People supply the decision problem and either a model, a bounded space of programs or labelled training examples. An omitted reading, mistaken label or noisy answer can overturn the conclusion. The program cannot infer arbitrary intent from free text, confer authority or execute actions. The offline solver examples are synthetic. The second series separately analyses archived judgements. The research programme distinguishes computed results from hypotheses for future studies.
 
 Released under the [MIT License](LICENSE).

@@ -1,0 +1,12 @@
+{
+  "axes": {"tenths": [-19, 19, 0]},
+  "worlds": [
+    {"id": "down", "response": ["//", "tenths", 10],
+     "losses": {"floor": 0, "ceiling": 12, "nearest": 12}},
+    {"id": "up", "response": ["-", 0, ["//", ["-", 0, "tenths"], 10]],
+     "losses": {"floor": 12, "ceiling": 0, "nearest": 12}},
+    {"id": "closest", "weight": 4, "response": ["//", ["+", "tenths", 5], 10],
+     "losses": {"floor": 12, "ceiling": 12, "nearest": 0}}
+  ],
+  "priors": {"mostly_down": {"down": 6, "up": 1, "closest": 1}}
+}

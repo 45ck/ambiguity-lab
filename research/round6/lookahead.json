@@ -1,0 +1,150 @@
+{
+  "20": {
+    "ax_myopic": {
+      "original": true,
+      "spend": 9547,
+      "total": 34967,
+      "wrong": 1271
+    },
+    "ax_optimal": {
+      "original": false,
+      "spend": 10503,
+      "total": 36823,
+      "wrong": 1316
+    },
+    "ay_myopic": {
+      "original": false,
+      "spend": 9917,
+      "total": 36377,
+      "wrong": 1323
+    },
+    "ay_optimal": {
+      "original": true,
+      "spend": 9917,
+      "total": 36377,
+      "wrong": 1323
+    },
+    "az_myopic": {
+      "original": false,
+      "spend": 11191,
+      "total": 38091,
+      "wrong": 1345
+    },
+    "az_optimal": {
+      "original": false,
+      "spend": 10767,
+      "total": 37667,
+      "wrong": 1345
+    },
+    "gx_myopic": {
+      "original": false,
+      "spend": 11008,
+      "total": 36808,
+      "wrong": 1290
+    },
+    "gx_optimal": {
+      "original": false,
+      "spend": 10490,
+      "total": 36350,
+      "wrong": 1293
+    },
+    "gy_myopic": {
+      "original": false,
+      "spend": 11046,
+      "total": 36606,
+      "wrong": 1278
+    },
+    "gy_optimal": {
+      "original": false,
+      "spend": 10511,
+      "total": 36011,
+      "wrong": 1275
+    },
+    "gz_myopic": {
+      "original": false,
+      "spend": 11063,
+      "total": 36363,
+      "wrong": 1265
+    },
+    "gz_optimal": {
+      "original": false,
+      "spend": 10477,
+      "total": 35917,
+      "wrong": 1272
+    }
+  },
+  "50": {
+    "ax_myopic": {
+      "original": true,
+      "spend": 11337,
+      "total": 77037,
+      "wrong": 1314
+    },
+    "ax_optimal": {
+      "original": false,
+      "spend": 11303,
+      "total": 76153,
+      "wrong": 1297
+    },
+    "ay_myopic": {
+      "original": false,
+      "spend": 10717,
+      "total": 75917,
+      "wrong": 1304
+    },
+    "ay_optimal": {
+      "original": true,
+      "spend": 10717,
+      "total": 75917,
+      "wrong": 1304
+    },
+    "az_myopic": {
+      "original": false,
+      "spend": 13212,
+      "total": 76812,
+      "wrong": 1272
+    },
+    "az_optimal": {
+      "original": false,
+      "spend": 13973,
+      "total": 78823,
+      "wrong": 1297
+    },
+    "gx_myopic": {
+      "original": false,
+      "spend": 13980,
+      "total": 78930,
+      "wrong": 1299
+    },
+    "gx_optimal": {
+      "original": false,
+      "spend": 13462,
+      "total": 78562,
+      "wrong": 1302
+    },
+    "gy_myopic": {
+      "original": false,
+      "spend": 12788,
+      "total": 79588,
+      "wrong": 1336
+    },
+    "gy_optimal": {
+      "original": false,
+      "spend": 12253,
+      "total": 78903,
+      "wrong": 1333
+    },
+    "gz_myopic": {
+      "original": false,
+      "spend": 12853,
+      "total": 78253,
+      "wrong": 1308
+    },
+    "gz_optimal": {
+      "original": false,
+      "spend": 12267,
+      "total": 78017,
+      "wrong": 1315
+    }
+  }
+}

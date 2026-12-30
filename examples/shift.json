@@ -1,0 +1,8 @@
+{
+  "axes": {"load": [0, 10, 1]},
+  "worlds": [
+    {"id": "steady", "weight": 99, "response": 0, "losses": {"accept": 0, "reject": 10}},
+    {"id": "unstable", "weight": 1, "response": ["<", 0, "load"], "losses": {"accept": 10, "reject": 0}}
+  ],
+  "priors": {"changed_batch": {"steady": 1, "unstable": 1}}
+}

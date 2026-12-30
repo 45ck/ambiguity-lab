@@ -1,0 +1,238 @@
+{
+  "counts": {
+    "cases": 180,
+    "changed_first": 27,
+    "higher_nominal": 44,
+    "no_spend_control": 60,
+    "policy_checks": 360,
+    "strictly_lower_regret": 44
+  },
+  "example": {
+    "budget": 2,
+    "input": {
+      "axes": {
+        "setting": [
+          0,
+          2,
+          0
+        ]
+      },
+      "priors": {
+        "shift1": {
+          "0": 12,
+          "1": 2,
+          "2": 9,
+          "3": 1
+        },
+        "shift2": {
+          "0": 8,
+          "1": 5,
+          "2": 6,
+          "3": 10
+        }
+      },
+      "worlds": [
+        {
+          "id": "0",
+          "losses": {
+            "0": 6,
+            "1": 9,
+            "2": 6
+          },
+          "response": [
+            "if",
+            [
+              "==",
+              "setting",
+              0
+            ],
+            1,
+            [
+              "if",
+              [
+                "==",
+                "setting",
+                1
+              ],
+              0,
+              0
+            ]
+          ],
+          "weight": 2
+        },
+        {
+          "id": "1",
+          "losses": {
+            "0": 7,
+            "1": 5,
+            "2": 11
+          },
+          "response": [
+            "if",
+            [
+              "==",
+              "setting",
+              0
+            ],
+            1,
+            [
+              "if",
+              [
+                "==",
+                "setting",
+                1
+              ],
+              0,
+              0
+            ]
+          ],
+          "weight": 5
+        },
+        {
+          "id": "2",
+          "losses": {
+            "0": 9,
+            "1": 11,
+            "2": 12
+          },
+          "response": [
+            "if",
+            [
+              "==",
+              "setting",
+              0
+            ],
+            1,
+            [
+              "if",
+              [
+                "==",
+                "setting",
+                1
+              ],
+              1,
+              0
+            ]
+          ],
+          "weight": 3
+        },
+        {
+          "id": "3",
+          "losses": {
+            "0": 10,
+            "1": 4,
+            "2": 5
+          },
+          "response": [
+            "if",
+            [
+              "==",
+              "setting",
+              0
+            ],
+            0,
+            [
+              "if",
+              [
+                "==",
+                "setting",
+                1
+              ],
+              1,
+              0
+            ]
+          ],
+          "weight": 7
+        }
+      ]
+    },
+    "output": {
+      "cheapest_change": {
+        "action": "0",
+        "advantage": "1/5",
+        "cost": 1,
+        "evidence": [
+          {
+            "at": {
+              "setting": 0
+            },
+            "price": 1,
+            "reading": 1
+          }
+        ],
+        "probability": "10/17"
+      },
+      "current": "1",
+      "generated": {
+        "constant": 1,
+        "examined": 3,
+        "informative": 2,
+        "partitions": 2
+      },
+      "nominal": {
+        "expected_total": {
+          "nominal": "104/17",
+          "shift1": "221/24",
+          "shift2": "7"
+        },
+        "tree": {
+          "action": "1",
+          "certain": false
+        },
+        "worst_regret": "11/6"
+      },
+      "prior_optima": {
+        "nominal": "104/17",
+        "shift1": "59/8",
+        "shift2": "7"
+      },
+      "risk_now": "104/17",
+      "robust": {
+        "expected_total": {
+          "nominal": "7",
+          "shift1": "65/8",
+          "shift2": "206/29"
+        },
+        "tree": {
+          "answers": {
+            "0": {
+              "action": "1",
+              "certain": true
+            },
+            "1": {
+              "action": "0",
+              "certain": false
+            }
+          },
+          "at": {
+            "setting": 0
+          },
+          "price": 1,
+          "question": "q0000"
+        },
+        "worst_regret": "15/17"
+      },
+      "search": {
+        "peak_frontier": 4,
+        "states": 8,
+        "work": 103
+      },
+      "survivors": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "unresolvable": [
+        [
+          "0",
+          "1"
+        ]
+      ]
+    }
+  },
+  "mean_regret": {
+    "nominal": "5000574741332070631009/8084463924119991408000",
+    "robust": "332843115831866403874223/1182595382820272343162240"
+  }
+}

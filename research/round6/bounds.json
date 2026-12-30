@@ -1,0 +1,39 @@
+{
+  "0": {
+    "counts": {
+      "better_than_singletons": 136,
+      "certified_before_three": 256,
+      "tasks": 256,
+      "wrong_myopic_first": 112
+    },
+    "depths": {
+      "1": 144,
+      "2": 112
+    },
+    "means": {
+      "best": "211/128",
+      "early_states": "7.5625",
+      "forced_myopic_extra": "7/32",
+      "full_states": "42.671875",
+      "singletons": "63/32"
+    }
+  },
+  "1": {
+    "counts": {
+      "better_than_singletons": 6,
+      "certified_before_three": 256,
+      "tasks": 256,
+      "wrong_myopic_first": 0
+    },
+    "depths": {
+      "1": 256
+    },
+    "means": {
+      "best": "363/128",
+      "early_states": "1.0",
+      "forced_myopic_extra": "0",
+      "full_states": "42.671875",
+      "singletons": "183/64"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "stationary": {
+    "per_seed": 1200,
+    "seeds": 100,
+    "totals": {
+      "cumulative": {
+        "A": 116300,
+        "B": 3700,
+        "early": 130980,
+        "errors": 7095,
+        "late": 130920,
+        "reads": 120000,
+        "total": 261900
+      },
+      "frozen": {
+        "A": 120000,
+        "early": 120340,
+        "errors": 6011,
+        "late": 119880,
+        "reads": 120000,
+        "total": 240220
+      },
+      "recent": {
+        "A": 116300,
+        "B": 3700,
+        "early": 130980,
+        "errors": 7095,
+        "late": 130920,
+        "reads": 120000,
+        "total": 261900
+      }
+    },
+    "wins_over_frozen": {
+      "cumulative": 0,
+      "frozen": 0,
+      "recent": 0
+    }
+  },
+  "switched": {
+    "per_seed": 1200,
+    "seeds": 100,
+    "totals": {
+      "cumulative": {
+        "A": 111851,
+        "B": 8149,
+        "early": 130980,
+        "errors": 22629,
+        "late": 441600,
+        "reads": 120000,
+        "total": 572580
+      },
+      "frozen": {
+        "A": 120000,
+        "early": 120340,
+        "errors": 23987,
+        "late": 479400,
+        "reads": 120000,
+        "total": 599740
+      },
+      "recent": {
+        "A": 68989,
+        "B": 51011,
+        "early": 130980,
+        "errors": 9743,
+        "late": 183880,
+        "reads": 120000,
+        "total": 314860
+      }
+    },
+    "wins_over_frozen": {
+      "cumulative": 55,
+      "frozen": 0,
+      "recent": 99
+    }
+  }
+}

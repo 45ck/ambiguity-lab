@@ -1,0 +1,66 @@
+{
+  "handwriting": {
+    "cumulative": {
+      "2_median": 55,
+      "2_single": 56,
+      "4_median": 206,
+      "4_single": 3181,
+      "early": 15563,
+      "errors": 842,
+      "late": 14545,
+      "reads": 13268,
+      "total": 30108
+    },
+    "frozen": {
+      "4_single": 3498,
+      "early": 14898,
+      "errors": 779,
+      "late": 14169,
+      "reads": 13487,
+      "total": 29067
+    },
+    "recent": {
+      "2_median": 55,
+      "2_single": 227,
+      "4_median": 535,
+      "4_single": 2681,
+      "early": 15502,
+      "errors": 941,
+      "late": 16250,
+      "reads": 12932,
+      "total": 31752
+    }
+  },
+  "phone": {
+    "cumulative": {
+      "2_median": 46,
+      "2_single": 52,
+      "4_median": 51,
+      "4_single": 2798,
+      "early": 15559,
+      "errors": 914,
+      "late": 12458,
+      "reads": 9737,
+      "total": 28017
+    },
+    "frozen": {
+      "4_single": 2947,
+      "early": 15420,
+      "errors": 883,
+      "late": 12129,
+      "reads": 9889,
+      "total": 27549
+    },
+    "recent": {
+      "2_median": 215,
+      "2_single": 783,
+      "4_median": 476,
+      "4_single": 1473,
+      "early": 15578,
+      "errors": 1037,
+      "late": 13327,
+      "reads": 8165,
+      "total": 28905
+    }
+  }
+}

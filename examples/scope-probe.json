@@ -1,0 +1,66 @@
+{
+  "axes": {
+    "e1f1": [
+      0,
+      1,
+      1
+    ],
+    "e1f2": [
+      0,
+      1,
+      1
+    ],
+    "e2f1": [
+      0,
+      1,
+      1
+    ],
+    "e2f2": [
+      0,
+      1,
+      1
+    ]
+  },
+  "worlds": [
+    {
+      "id": "each_has_a_file",
+      "losses": {
+        "each_has_a_file": 0,
+        "one_shared_file": 30
+      },
+      "response": [
+        "min",
+        [
+          "max",
+          "e1f1",
+          "e1f2"
+        ],
+        [
+          "max",
+          "e2f1",
+          "e2f2"
+        ]
+      ]
+    },
+    {
+      "id": "one_shared_file",
+      "losses": {
+        "each_has_a_file": 30,
+        "one_shared_file": 0
+      },
+      "response": [
+        "max",
+        [
+          "min",
+          "e1f1",
+          "e2f1"
+        ],
+        [
+          "min",
+          "e1f2",
+          "e2f2"
+        ]
+      ]
+    }
+  ]
+}

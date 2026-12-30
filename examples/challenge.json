@@ -1,0 +1,9 @@
+{
+  "axes": {"day": [0, 7, 1]},
+  "forecast": {
+    "order": 2,
+    "coefficients": [0, 1],
+    "target": {"day": 7},
+    "mistake": 40
+  }
+}
