@@ -1,0 +1,2844 @@
+{
+  "json_zero": {
+    "initial": 39,
+    "checks": 24,
+    "original": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "program": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "alternative": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "examined": 65,
+    "trace": [
+      {
+        "word": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "original": true,
+        "split": false,
+        "answer": false
+      }
+    ],
+    "status": "split",
+    "census": [
+      {
+        "length": 1,
+        "count": 3,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 2,
+        "count": 9,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 3,
+        "count": 27,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 4,
+        "count": 81,
+        "valid": 1,
+        "unseen": 80,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            1,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 5,
+        "count": 243,
+        "valid": 1,
+        "unseen": 243,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            3,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            3,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              1,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 729,
+        "valid": 1,
+        "unseen": 729,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            8,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            8,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 2187,
+        "valid": 1,
+        "unseen": 2187,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            20,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            20,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 8,
+        "count": 6561,
+        "valid": 1,
+        "unseen": 6561,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            50,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            50,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 9,
+        "count": 19683,
+        "valid": 1,
+        "unseen": 19683,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            126,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            126,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      }
+    ]
+  },
+  "xml": {
+    "initial": 39,
+    "checks": 24,
+    "original": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "program": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "alternative": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "examined": 65,
+    "trace": [
+      {
+        "word": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "original": true,
+        "split": false,
+        "answer": true
+      }
+    ],
+    "status": "kept",
+    "census": [
+      {
+        "length": 1,
+        "count": 3,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 2,
+        "count": 9,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 3,
+        "count": 27,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 4,
+        "count": 81,
+        "valid": 2,
+        "unseen": 80,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            1
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 5,
+        "count": 243,
+        "valid": 4,
+        "unseen": 243,
+        "unseen_valid": 4,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            3
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            3
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              1,
+              2,
+              1
+            ],
+            "actual": true
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 729,
+        "valid": 9,
+        "unseen": 729,
+        "unseen_valid": 9,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            8
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            8
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "actual": true
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 2187,
+        "valid": 21,
+        "unseen": 2187,
+        "unseen_valid": 21,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            20
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            20
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "actual": true
+          }
+        }
+      },
+      {
+        "length": 8,
+        "count": 6561,
+        "valid": 51,
+        "unseen": 6561,
+        "unseen_valid": 51,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            50
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            50
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "actual": true
+          }
+        }
+      },
+      {
+        "length": 9,
+        "count": 19683,
+        "valid": 127,
+        "unseen": 19683,
+        "unseen_valid": 127,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            126
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            126
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              2,
+              1
+            ],
+            "actual": true
+          }
+        }
+      }
+    ]
+  },
+  "limited_xml": {
+    "initial": 39,
+    "checks": 24,
+    "original": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "program": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "alternative": {
+      "kind": "grammar",
+      "roots": [
+        2
+      ],
+      "literal": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "join": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "classes": [
+        [
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ]
+        ],
+        [
+          [
+            2
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "width": 3
+    },
+    "examined": 65,
+    "trace": [
+      {
+        "word": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "original": true,
+        "split": false,
+        "answer": true
+      }
+    ],
+    "status": "kept",
+    "census": [
+      {
+        "length": 1,
+        "count": 3,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 2,
+        "count": 9,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 3,
+        "count": 27,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 4,
+        "count": 81,
+        "valid": 2,
+        "unseen": 80,
+        "unseen_valid": 1,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            1
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 5,
+        "count": 243,
+        "valid": 3,
+        "unseen": 243,
+        "unseen_valid": 3,
+        "errors": {
+          "original": [
+            1,
+            0
+          ],
+          "alternative": [
+            0,
+            2
+          ],
+          "program": [
+            1,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            1,
+            0
+          ],
+          "alternative": [
+            0,
+            2
+          ],
+          "program": [
+            1,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              1,
+              2,
+              1
+            ],
+            "actual": true
+          },
+          "original": {
+            "word": [
+              0,
+              2,
+              2,
+              2,
+              1
+            ],
+            "actual": false
+          },
+          "program": {
+            "word": [
+              0,
+              2,
+              2,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 729,
+        "valid": 5,
+        "unseen": 729,
+        "unseen_valid": 5,
+        "errors": {
+          "original": [
+            4,
+            0
+          ],
+          "alternative": [
+            0,
+            4
+          ],
+          "program": [
+            4,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            4,
+            0
+          ],
+          "alternative": [
+            0,
+            4
+          ],
+          "program": [
+            4,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "actual": true
+          },
+          "original": {
+            "word": [
+              0,
+              0,
+              1,
+              2,
+              2,
+              1
+            ],
+            "actual": false
+          },
+          "program": {
+            "word": [
+              0,
+              0,
+              1,
+              2,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 2187,
+        "valid": 9,
+        "unseen": 2187,
+        "unseen_valid": 9,
+        "errors": {
+          "original": [
+            12,
+            0
+          ],
+          "alternative": [
+            0,
+            8
+          ],
+          "program": [
+            12,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            12,
+            0
+          ],
+          "alternative": [
+            0,
+            8
+          ],
+          "program": [
+            12,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ],
+            "actual": true
+          },
+          "original": {
+            "word": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              1
+            ],
+            "actual": false
+          },
+          "program": {
+            "word": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 8,
+        "count": 6561,
+        "valid": 16,
+        "unseen": 6561,
+        "unseen_valid": 16,
+        "errors": {
+          "original": [
+            35,
+            0
+          ],
+          "alternative": [
+            0,
+            15
+          ],
+          "program": [
+            35,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            35,
+            0
+          ],
+          "alternative": [
+            0,
+            15
+          ],
+          "program": [
+            35,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "actual": true
+          },
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              1
+            ],
+            "actual": false
+          },
+          "program": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              2,
+              2,
+              1
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 9,
+        "count": 19683,
+        "valid": 29,
+        "unseen": 19683,
+        "unseen_valid": 29,
+        "errors": {
+          "original": [
+            98,
+            0
+          ],
+          "alternative": [
+            0,
+            28
+          ],
+          "program": [
+            98,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            98,
+            0
+          ],
+          "alternative": [
+            0,
+            28
+          ],
+          "program": [
+            98,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "alternative": {
+            "word": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              2,
+              1
+            ],
+            "actual": true
+          },
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            "actual": false
+          },
+          "program": {
+            "word": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              1,
+              1
+            ],
+            "actual": false
+          }
+        }
+      }
+    ]
+  },
+  "json_revisited": {
+    "initial": 155,
+    "checks": 24,
+    "original": {
+      "kind": "layered",
+      "width": 5,
+      "token": 4,
+      "limit": null,
+      "syntax": {
+        "kind": "grammar",
+        "roots": [
+          4
+        ],
+        "literal": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "join": [
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            4,
+            1,
+            6
+          ],
+          [
+            4,
+            5,
+            3
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            6,
+            4,
+            3
+          ]
+        ],
+        "classes": [
+          [
+            [
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              1
+            ]
+          ],
+          [
+            [
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              3
+            ]
+          ],
+          [
+            [
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              4,
+              2
+            ],
+            [
+              1,
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "program": {
+      "kind": "layered",
+      "width": 5,
+      "token": 4,
+      "limit": null,
+      "syntax": {
+        "kind": "grammar",
+        "roots": [
+          4
+        ],
+        "literal": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "join": [
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            7
+          ],
+          [
+            4,
+            1,
+            8
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            4,
+            6,
+            3
+          ],
+          [
+            5,
+            0,
+            4
+          ],
+          [
+            6,
+            1,
+            4
+          ],
+          [
+            7,
+            4,
+            2
+          ],
+          [
+            8,
+            4,
+            3
+          ]
+        ],
+        "classes": [
+          [
+            [
+              0
+            ]
+          ],
+          [
+            [
+              1
+            ]
+          ],
+          [
+            [
+              2
+            ]
+          ],
+          [
+            [
+              3
+            ]
+          ],
+          [
+            [
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              4,
+              2
+            ],
+            [
+              1,
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "alternative": {
+      "kind": "layered",
+      "width": 5,
+      "token": 4,
+      "limit": null,
+      "syntax": {
+        "kind": "grammar",
+        "roots": [
+          4
+        ],
+        "literal": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "join": [
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            7
+          ],
+          [
+            4,
+            1,
+            8
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            4,
+            6,
+            3
+          ],
+          [
+            5,
+            0,
+            4
+          ],
+          [
+            6,
+            1,
+            4
+          ],
+          [
+            7,
+            4,
+            2
+          ],
+          [
+            8,
+            4,
+            3
+          ]
+        ],
+        "classes": [
+          [
+            [
+              0
+            ]
+          ],
+          [
+            [
+              1
+            ]
+          ],
+          [
+            [
+              2
+            ]
+          ],
+          [
+            [
+              3
+            ]
+          ],
+          [
+            [
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              4,
+              2
+            ],
+            [
+              1,
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "examined": 853,
+    "trace": [
+      {
+        "word": [
+          0,
+          0,
+          2,
+          4,
+          2
+        ],
+        "original": true,
+        "split": false,
+        "answer": false
+      }
+    ],
+    "status": "split",
+    "selection_cost": {
+      "queries": 24,
+      "actions": 284
+    },
+    "census": [
+      {
+        "length": 1,
+        "count": 5,
+        "valid": 1,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 2,
+        "count": 25,
+        "valid": 2,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 3,
+        "count": 125,
+        "valid": 3,
+        "unseen": 0,
+        "unseen_valid": 0,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 4,
+        "count": 625,
+        "valid": 5,
+        "unseen": 625,
+        "unseen_valid": 5,
+        "errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            0,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {}
+      },
+      {
+        "length": 5,
+        "count": 3125,
+        "valid": 7,
+        "unseen": 3124,
+        "unseen_valid": 7,
+        "errors": {
+          "original": [
+            2,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            1,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              4,
+              0,
+              2,
+              2
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 15625,
+        "valid": 11,
+        "unseen": 15625,
+        "unseen_valid": 11,
+        "errors": {
+          "original": [
+            8,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            8,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 78125,
+        "valid": 15,
+        "unseen": 78125,
+        "unseen_valid": 15,
+        "errors": {
+          "original": [
+            29,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            29,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "actual": false
+          }
+        }
+      },
+      {
+        "length": 8,
+        "count": 390625,
+        "valid": 23,
+        "unseen": 390625,
+        "unseen_valid": 23,
+        "errors": {
+          "original": [
+            88,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "unseen_errors": {
+          "original": [
+            88,
+            0
+          ],
+          "alternative": [
+            0,
+            0
+          ],
+          "program": [
+            0,
+            0
+          ]
+        },
+        "first_unseen_error": {
+          "original": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              2
+            ],
+            "actual": false
+          }
+        }
+      }
+    ]
+  }
+}
