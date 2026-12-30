@@ -3,6 +3,7 @@
 from .conditional import adopt, conditions, translate
 from .core import Limit, Problem, Tree
 from .discovery import design, discover, run_design, synthesize
+from .expansions import count_expansions, test_expansions
 from .induction import fit, predict
 from .invention import apply_operator, design_language, experiment
 from .languages import compile_language, induce
@@ -21,6 +22,7 @@ __all__ = [
     "challenge",
     "compile_language",
     "conditions",
+    "count_expansions",
     "design",
     "design_language",
     "discover",
@@ -36,5 +38,6 @@ __all__ = [
     "run_design",
     "separating_tests",
     "synthesize",
+    "test_expansions",
     "translate",
 ]

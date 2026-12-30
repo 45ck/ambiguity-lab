@@ -10,6 +10,7 @@ def split_fragments(program):
     """Keep start classes intact, undo the equivalences of incomplete fragments."""
     require(program["kind"] in ("grammar", "layered"), "need a grammar or a layered grammar")
     grammar = program.get("syntax", program)
+    require("classes" in grammar, "need learned fragment classes")
     members, classes, roots = {}, {}, []
     for i, group in enumerate(grammar["classes"]):
         fragments = [tuple(w) for w in group]
