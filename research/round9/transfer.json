@@ -1,0 +1,2958 @@
+{
+  "fixed": [
+    {
+      "method": "greedy"
+    },
+    {
+      "method": "future",
+      "depth": 0
+    },
+    {
+      "method": "future",
+      "depth": 1
+    },
+    {
+      "method": "future",
+      "depth": 2
+    },
+    {
+      "method": "future",
+      "depth": 3
+    },
+    {
+      "method": "suffix",
+      "length": 1
+    },
+    {
+      "method": "suffix",
+      "length": 2
+    },
+    {
+      "method": "suffix",
+      "length": 3
+    },
+    {
+      "method": "suffix",
+      "length": 4
+    },
+    {
+      "method": "literal"
+    }
+  ],
+  "families": {
+    "count": [
+      {
+        "tokens": "a   ",
+        "support": 341,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 31,
+              "to": [
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                2,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                0,
+                2,
+                2,
+                2
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "3": {
+            "errors": 506,
+            "unknown": 506,
+            "cases": 512,
+            "states": 3
+          },
+          "4": {
+            "errors": 511,
+            "unknown": 511,
+            "cases": 512,
+            "states": 2
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "removed": {
+            "errors": 452,
+            "unknown": 452,
+            "cases": 512,
+            "states": 5
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 340,
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          }
+        }
+      },
+      {
+        "tokens": " bb ",
+        "support": 341,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 30,
+              "to": [
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                1,
+                2,
+                2,
+                1
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                2,
+                0,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 3
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 2
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "removed": {
+            "errors": 510,
+            "unknown": 510,
+            "cases": 512,
+            "states": 5
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 340,
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          }
+        }
+      },
+      {
+        "tokens": " abc",
+        "support": 341,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 29,
+              "to": [
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                1,
+                2,
+                2,
+                2
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                2,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 3
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 2
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 5
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 340,
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          }
+        }
+      },
+      {
+        "tokens": "x x ",
+        "support": 341,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 28,
+              "to": [
+                1,
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                2,
+                1,
+                2,
+                1
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                0,
+                2,
+                0,
+                2
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 3
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 2
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 341
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          },
+          "removed": {
+            "errors": 511,
+            "unknown": 511,
+            "cases": 512,
+            "states": 5
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 340,
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "equivalent",
+            "trace": [],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 3
+            }
+          }
+        }
+      }
+    ],
+    "stride": [
+      {
+        "tokens": "a   ",
+        "support": 1365,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 31,
+              "to": [
+                1,
+                2,
+                2,
+                2
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "output": 31,
+              "to": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                4,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                5,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                2,
+                4,
+                4,
+                4
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 168,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 495,
+            "unknown": 495,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 1365
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 348,
+            "errors": 145,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "length",
+                  "mod2"
+                ],
+                [
+                  "roles",
+                  "even",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 31,
+                "after": 17,
+                "answer": 31
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 31,
+                "after": 17,
+                "answer": 17
+              }
+            ],
+            "before": {
+              "errors": 168,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      },
+      {
+        "tokens": " bb ",
+        "support": 1365,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 30,
+              "to": [
+                1,
+                2,
+                2,
+                1
+              ]
+            },
+            {
+              "output": 30,
+              "to": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                2,
+                4,
+                4,
+                2
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                5,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                4,
+                1,
+                1,
+                4
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 210,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 1365
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 617,
+            "errors": 172,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "length",
+                  "mod2"
+                ],
+                [
+                  "roles",
+                  "even",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "before": 30,
+                "after": 18,
+                "answer": 30
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "before": 30,
+                "after": 18,
+                "answer": 18
+              }
+            ],
+            "before": {
+              "errors": 210,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      },
+      {
+        "tokens": " abc",
+        "support": 1365,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 29,
+              "to": [
+                1,
+                2,
+                2,
+                2
+              ]
+            },
+            {
+              "output": 29,
+              "to": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                2,
+                4,
+                4,
+                4
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                5,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                4,
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 208,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 1365
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 617,
+            "errors": 154,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "length",
+                  "mod2"
+                ],
+                [
+                  "roles",
+                  "even",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "before": 29,
+                "after": 19,
+                "answer": 29
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                "before": 29,
+                "after": 19,
+                "answer": 19
+              }
+            ],
+            "before": {
+              "errors": 208,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      },
+      {
+        "tokens": "x x ",
+        "support": 1365,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 28,
+              "to": [
+                1,
+                2,
+                1,
+                2
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                3,
+                3,
+                3,
+                3
+              ]
+            },
+            {
+              "output": 28,
+              "to": [
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                4,
+                1,
+                4,
+                1
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                5,
+                5,
+                5,
+                5
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                2,
+                4,
+                2,
+                4
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 211,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 1365
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 348,
+            "errors": 164,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "length",
+                  "mod2"
+                ],
+                [
+                  "roles",
+                  "even",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 28,
+                "after": 20,
+                "answer": 28
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 28,
+                "after": 20,
+                "answer": 20
+              }
+            ],
+            "before": {
+              "errors": 211,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      }
+    ],
+    "runs": [
+      {
+        "tokens": "a   ",
+        "support": 5461,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 31,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                1,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "output": 31,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 31,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 31,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                8,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                8,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                8,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                8,
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                12,
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                12,
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "output": 17,
+              "to": [
+                12,
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "output": 31,
+              "to": [
+                12,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 16,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 500,
+            "unknown": 500,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 5461
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 418,
+            "errors": 155,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "last"
+                ],
+                [
+                  "roles",
+                  "runs",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 31,
+                "after": 17,
+                "answer": 31
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 31,
+                "after": 17,
+                "answer": 17
+              }
+            ],
+            "before": {
+              "errors": 16,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      },
+      {
+        "tokens": " bb ",
+        "support": 5461,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 30,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 30,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                5,
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                5,
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "output": 30,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                5,
+                7,
+                8,
+                6
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                5,
+                7,
+                8,
+                6
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                9,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                9,
+                7,
+                8,
+                10
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                9,
+                11,
+                12,
+                10
+              ]
+            },
+            {
+              "output": 18,
+              "to": [
+                9,
+                11,
+                12,
+                10
+              ]
+            },
+            {
+              "output": 30,
+              "to": [
+                1,
+                11,
+                12,
+                4
+              ]
+            },
+            {
+              "output": 30,
+              "to": [
+                1,
+                11,
+                12,
+                4
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 152,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 5461
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 623,
+            "errors": 175,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "last"
+                ],
+                [
+                  "roles",
+                  "runs",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "before": 30,
+                "after": 18,
+                "answer": 30
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "before": 30,
+                "after": 18,
+                "answer": 18
+              }
+            ],
+            "before": {
+              "errors": 152,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      },
+      {
+        "tokens": " abc",
+        "support": 5461,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 29,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 29,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                5,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                5,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                5,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                9,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                9,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                9,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "output": 19,
+              "to": [
+                9,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "output": 29,
+              "to": [
+                1,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "output": 29,
+              "to": [
+                1,
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "output": 29,
+              "to": [
+                1,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 178,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 508,
+            "unknown": 508,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 5461
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 623,
+            "errors": 164,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "last"
+                ],
+                [
+                  "roles",
+                  "runs",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "before": 29,
+                "after": 19,
+                "answer": 29
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  1,
+                  1
+                ],
+                "before": 29,
+                "after": 19,
+                "answer": 19
+              }
+            ],
+            "before": {
+              "errors": 178,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      },
+      {
+        "tokens": "x x ",
+        "support": 5461,
+        "machine": {
+          "width": 4,
+          "states": [
+            {
+              "output": 28,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                1,
+                5,
+                3,
+                6
+              ]
+            },
+            {
+              "output": 28,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                1,
+                5,
+                3,
+                6
+              ]
+            },
+            {
+              "output": 28,
+              "to": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                7,
+                5,
+                8,
+                6
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                7,
+                5,
+                8,
+                6
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                7,
+                9,
+                8,
+                10
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                7,
+                9,
+                8,
+                10
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                11,
+                9,
+                12,
+                10
+              ]
+            },
+            {
+              "output": 20,
+              "to": [
+                11,
+                9,
+                12,
+                10
+              ]
+            },
+            {
+              "output": 28,
+              "to": [
+                11,
+                2,
+                12,
+                4
+              ]
+            },
+            {
+              "output": 28,
+              "to": [
+                11,
+                2,
+                12,
+                4
+              ]
+            }
+          ]
+        },
+        "scores": {
+          "0": {
+            "errors": 127,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "1": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "2": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "3": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "4": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 4
+          },
+          "5": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "6": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "7": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "8": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "9": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 5461
+          },
+          "selected": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "proposed": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 13
+          },
+          "expanded": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 6
+          },
+          "removed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "reversed": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0
+          },
+          "series7": {
+            "queries": 418,
+            "errors": 149,
+            "unknown": 0,
+            "cases": 512,
+            "states": 3
+          }
+        },
+        "reconsider": {
+          "ordinary": {
+            "active": {
+              "method": "partition",
+              "paths": [
+                [
+                  "input",
+                  "last"
+                ],
+                [
+                  "roles",
+                  "runs",
+                  "nonzero",
+                  "length",
+                  "mod3"
+                ]
+              ]
+            },
+            "status": "kept",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 28,
+                "after": 20,
+                "answer": 28
+              }
+            ],
+            "before": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            }
+          },
+          "constructed": {
+            "active": {
+              "method": "greedy"
+            },
+            "status": "switched",
+            "trace": [
+              {
+                "word": [
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0
+                ],
+                "before": 28,
+                "after": 20,
+                "answer": 20
+              }
+            ],
+            "before": {
+              "errors": 127,
+              "unknown": 0,
+              "cases": 512,
+              "states": 13
+            },
+            "after": {
+              "errors": 0,
+              "unknown": 0,
+              "cases": 512,
+              "states": 6
+            }
+          }
+        }
+      }
+    ]
+  }
+}
