@@ -1,0 +1,941 @@
+{
+  "profile": "echo",
+  "initial_prediction": "['a']",
+  "probe": {
+    "cases": 3279,
+    "differences": 72,
+    "probe": "010021",
+    "readings": {
+      "silent": "[]",
+      "echo": "['a']"
+    }
+  },
+  "initial_queries": 96,
+  "cases": 2048,
+  "arms": {
+    "ordinary": [
+      {
+        "cap": 96,
+        "queries": 96,
+        "actions": 432,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": false,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 240,
+        "queries": 240,
+        "actions": 1070,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": false,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 384,
+        "queries": 384,
+        "actions": 1790,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": false,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 768,
+        "queries": 768,
+        "actions": 4090,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": true,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 1536,
+        "queries": 1536,
+        "actions": 9132,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": true,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      }
+    ],
+    "diagnostic": [
+      {
+        "cap": 96,
+        "queries": 96,
+        "actions": 432,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": false,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 240,
+        "queries": 240,
+        "actions": 1071,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": true,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 384,
+        "queries": 384,
+        "actions": 1791,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": true,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 768,
+        "queries": 768,
+        "actions": 4090,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": true,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      },
+      {
+        "cap": 1536,
+        "queries": 1536,
+        "actions": 9132,
+        "states": 3,
+        "status": "query limit",
+        "probe_seen": true,
+        "unresolved": 0,
+        "model": {
+          "width": 3,
+          "states": [
+            {
+              "access": [],
+              "signature": [
+                "['>']",
+                "['>']"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 1
+                },
+                {
+                  "output": "['a']",
+                  "to": 0
+                },
+                {
+                  "output": "['>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0
+              ],
+              "signature": [
+                "[]",
+                "['<', '>']"
+              ],
+              "edges": [
+                {
+                  "output": "['<']",
+                  "to": 1
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "['<', '>']",
+                  "to": 0
+                }
+              ]
+            },
+            {
+              "access": [
+                0,
+                1
+              ],
+              "signature": [
+                "[]",
+                "[]"
+              ],
+              "edges": [
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 2
+                },
+                {
+                  "output": "[]",
+                  "to": 0
+                }
+              ]
+            }
+          ],
+          "tests": [
+            [
+              1,
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        "errors": 0
+      }
+    ]
+  }
+}
