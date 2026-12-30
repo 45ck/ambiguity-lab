@@ -8,6 +8,7 @@ from .invention import apply_operator, design_language, experiment
 from .languages import compile_language, induce
 from .observe import Decision, follow
 from .progression import challenge, explore, predict_sequence, separating_tests
+from .refinement import refine_categories
 from .revision import evolve
 
 __all__ = [
@@ -31,6 +32,7 @@ __all__ = [
     "induce",
     "predict",
     "predict_sequence",
+    "refine_categories",
     "run_design",
     "separating_tests",
     "synthesize",

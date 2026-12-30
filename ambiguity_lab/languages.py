@@ -75,6 +75,11 @@ def partitions(accepted, observed):
 def grammar(accepted, observed):
     """Each constituent is assigned a learned sort. Shared sorts permit recursive calls."""
     classes, members = partitions(accepted, observed)
+    return productions(classes, members, accepted)
+
+
+def productions(classes, members, accepted):
+    """Rebuild the productions implied by a chosen partition of observed fragments."""
     ids = {x: i for i, x in enumerate(sorted(members, key=order))}
 
     def sort(x):
