@@ -6,6 +6,19 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Learn a better way to build a model
+
+Two 14-state models give opposite answers on the same input. The new learner observes how a calendar changes, turns its transitions into an operation and combines that operation with another rule. It tests the resulting procedure on separate tasks before using it to build a model on a new alphabet.
+
+```sh
+python3 -m ambiguity_lab rebuild examples/builder.json --baseline --predict '[1,0,1,0,1,0,1,0,1,0,1,0,1]'
+python3 -m ambiguity_lab rebuild examples/builder.json --predict '[1,0,1,0,1,0,1,0,1,0,1,0,1]'
+```
+
+The first answer is 0. The second is 1, the correct answer after seven advances. Across eight ordinary software tasks the learner kept the existing procedure every time. The [report](research/round9/README.md) shows where the extra search helps, how a skipped search affects later work, and why passing every check can still hide an error.
+
+[Use your own observations](docs/REBUILD.md) · [Compare results](research/round9/results.csv) · [Study plan](research/round9/PLAN.md)
+
 ## Invent a language and an experiment
 
 Two explanations accept exactly the same short examples. One copies a string. The other reverses it. The learner constructs both programs, then invents an experiment on which they disagree.
