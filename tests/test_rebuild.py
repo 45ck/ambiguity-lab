@@ -23,6 +23,7 @@ class RebuildCommand(unittest.TestCase):
         p = subprocess.run(
             [sys.executable, "-B", "-m", "ambiguity_lab", "rebuild", *args],
             input=stdin,
+            check=False,
             cwd=ROOT,
             text=True,
             capture_output=True,
