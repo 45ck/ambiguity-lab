@@ -5,6 +5,7 @@ import json
 import sys
 from pathlib import Path
 
+from . import laboratory
 from .core import Problem, require
 from .discovery import design, synthesize
 from .induction import learn
@@ -227,12 +228,22 @@ def main(argv=None):
     )
     discovery_cli(modes.add_parser("discover", help="Generate experiments from response models"))
     induction_cli(modes.add_parser("induce", help="Learn numeric questions with NumPy"))
+    laboratory.register(
+        modes.add_parser("explore", help="Discover predictive states through local experiments")
+    )
     scope = modes.add_parser("scope", help="Find a quantifier-scope counterexample")
     scope.add_argument("--reviewers", type=int, default=2)
     scope.add_argument("--papers", type=int, default=2)
     modes.add_parser("studies", help="Recompute the research tables as JSON")
     args = parser.parse_args(argv)
     try:
+        if args.mode == "explore":
+            session = laboratory.session(args)
+            if args.json:
+                print(json.dumps(session, indent=2))
+            else:
+                laboratory.render(session)
+            return 0
         if args.mode == "studies":
             from .studies import results
 

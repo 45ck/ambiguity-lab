@@ -41,3 +41,7 @@ Use the same pinned UCI HAR archive used in earlier series, with its official pa
 ## Rejecting a revision
 
 The grouping example got worse even though all pairwise state contrasts replayed. Compare the latest explanation with selecting an earlier one by a separate 24-query panel of length 10. No evaluation answer can enter this choice. Use randomly drawn and periodic probes, exclude training queries, and charge their full cost. Compare spending all 120 queries on continued exploration, selection after 96, and the original 96. Repeat with fresh length-14 trials and all input permutations. This follow-up is exploratory because we have seen these interfaces before.
+
+## An unplanned natural experiment
+
+Reproducing the study with another interpreter exposed different markup callback behaviour. Capture both local components on every input of length one through seven. Compute a shortest distinguishing sequence, verify whether the 96-query identity-order revised sessions had identical learning transcripts, then supply the new sequence after the original training transcript. Compare continuing with ordinary breadth search at matched query caps of 96, 120, 160, 240 and 384. Score on 2,048 fresh random sequences of length 15 with seed 29691. Exclude these labels from training. This comparison is exploratory and includes the cost of discovering the diagnostic separately.

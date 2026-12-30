@@ -1,46 +1,15 @@
 """Can independent trials prevent a revision that fits past answers from hurting prediction?"""
 
-from itertools import permutations, product
-from random import Random
+from itertools import permutations
 
 from ambiguity_lab.components import COMPONENTS
+from ambiguity_lab.panel import checks, samples
 from ambiguity_lab.progression import challenge, predict_sequence
 from ambiguity_lab.rewrites import compose, rewrite
 
 from .methods import CAP, DEPTH, WIDTH
 from .second import PANEL
 from .transfer import fit_one, plans
-
-
-def samples(length, seed, random_count):
-    rng = Random(seed)
-    randoms = [tuple(rng.randrange(WIDTH) for _ in range(length)) for _ in range(random_count)]
-    patterns = sorted(
-        {(block * length)[:length] for n in (1, 2, 3) for block in product(range(WIDTH), repeat=n)}
-    )
-    rng.shuffle(patterns)
-    return randoms, patterns
-
-
-def checks(history):
-    randoms, patterns = samples(DEPTH, 3912, 128)
-    seen = {tuple(q["sequence"]) for q in history["trace"]}
-    chosen = []
-    for w in randoms:
-        if w not in seen:
-            chosen.append(w)
-            seen.add(w)
-        if len(chosen) == 12:
-            break
-    for w in patterns + randoms:
-        if w not in seen:
-            chosen.append(w)
-            seen.add(w)
-        if len(chosen) == 24:
-            break
-    if len(chosen) != 24:
-        raise AssertionError("insufficient validation supply")
-    return chosen
 
 
 def run(record, edits):
