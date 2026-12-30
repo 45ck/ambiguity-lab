@@ -44,3 +44,9 @@ Run the entire progression with a shared cache and at most 512 new calls. Use st
 The edit language removed edge spaces but missed 228 cases with repeated internal spaces. When selection errors persist, try replacing a required boundary in a learned edit by a neighbouring symbol. Eliminate variants inconsistent with the logged acquisition. Generate a new question from competing outputs for sources up to length four. Allow up to four additional queries inside the same discovery budget and accept only strict improvement.
 
 Leave the preceding comparison frozen with this step disabled. Use a fresh selection panel and longer evaluation sequences for the motivating example. Add controls that keep interior runs, collapse them to one, or allow two repetitions. These controls deliberately test the length limit. Their short responses through three source symbols are identical. This is a mechanism check after seeing the earlier failure.
+
+## Challenging a perfect fit
+
+The limit-two control had no selection errors. Test a separate optional audit on an apparently consistent edit program. Invent progressively wider local contexts by repeating the source of a learned shortening rule, preserve those context tokens, and ask about differing predictions between flanking symbols. Use one, two or four context levels and at most eight additional trials per arm. Retain the old program on incomplete separation. Require compatibility with the available training and selection readings. Only include probes through length 16.
+
+Use the previous selection seed for reconstruction, then test lengths 21 to 40 with a new seed 74159. Include run limits two through five, an effectively unbounded case, and a case where the rule depends on the presence of a different token. These are deliberately constructed controls to find a stopping failure, not new independent software systems. This audit is outside the earlier comparisons and is opt-in.

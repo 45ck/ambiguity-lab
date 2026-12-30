@@ -71,3 +71,89 @@ def internal_probe(program, data, read, budget):
     if len(node.get("models", [])) == 1:
         return hypotheses[node["models"][0]], report
     return program, report
+
+
+def audit_edits(program, examples, read, *, levels=4, budget=8):
+    """Test progressively wider contexts of learned boundary edits, even after zero misses.
+
+    The caller supplies prior measurements for consistency and deduplication. Never change
+    the incumbent on an interrupted or ambiguous branch.
+    """
+    from .core import positive, require
+    from .languages import evidence
+
+    require(
+        program["kind"] == "edits"
+        and positive(levels)
+        and levels <= 6
+        and positive(budget)
+        and budget <= 32
+        and callable(read),
+        "expected edits and bounded audit",
+    )
+    width = program["width"]
+    data = evidence(width, examples)
+    base = compile_edits(program)
+    require(all(base(w) == y for w, y in data.items()), "resolve observed contradictions first")
+    hypotheses = {"old": program}
+    sources = set()
+    symbols = [k for k in range(width) if k not in program["anchor"]]
+    used = set()
+    for rule in program["rules"]:
+        x = tuple(rule["old"])
+        y = tuple(rule["new"])
+        if not (rule["left"] or rule["right"]) or not x or x in used or len(y) >= len(x):
+            continue
+        used.add(x)
+        for level in range(1, levels + 1):
+            context = x * level
+            before = context + x
+            after = context + y
+            if len(before) > 7:
+                break
+            extra = {"old": list(before), "new": list(after), "left": False, "right": False}
+            m = {**program, "rules": program["rules"] + [extra]}
+            predict = compile_edits(m)
+            if all(predict(w) == v for w, v in data.items()):
+                hypotheses[f"extension_{len(hypotheses)}"] = m
+            for a, b in product(symbols, repeat=2):
+                sources.add((a,) + before + (b,))
+    outputs = {}
+    for name, h in hypotheses.items():
+        rules = [(tuple(r["old"]), tuple(r["new"]), r["left"], r["right"]) for r in h["rules"]]
+        for x in sorted(sources):
+            y = reduce_word(rules, x)
+            if y is not None:
+                w = x + tuple(program["anchor"]) + y
+                if len(w) <= 16 and w not in data:
+                    outputs[w] = {"source": list(x), "proposer": name}
+    plan = decision_tree(hypotheses, dict.fromkeys(hypotheses, 0), outputs)
+    trace = []
+    chosen = "old"
+    status = "no distinction"
+    if plan:
+        node = plan["root"]
+        while "word" in node and len(trace) < budget:
+            q = tuple(node["word"])
+            entry = {"word": node["word"], "yes": node["expects_yes"], "no": node["expects_no"]}
+            trace.append(entry)
+            answer = read(q)
+            require(type(answer) is bool, "expected a boolean audit result")
+            entry["answer"] = answer
+            node = node["yes" if answer else "no"]
+        if "word" in node:
+            status = "query limit"
+        elif len(node["models"]) != 1:
+            status = "ambiguous"
+        else:
+            chosen = node["models"][0]
+            status = "retained" if chosen == "old" else "revised"
+    return {
+        "status": status,
+        "program": hypotheses[chosen],
+        "candidates": len(hypotheses),
+        "plan": plan,
+        "trace": trace,
+        "queries": len(trace),
+        "actions": sum(len(t["word"]) for t in trace),
+    }
