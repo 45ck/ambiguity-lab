@@ -45,3 +45,5 @@ The grouping example got worse even though all pairwise state contrasts replayed
 ## An unplanned natural experiment
 
 Reproducing the study with another interpreter exposed different markup callback behaviour. Capture both local components on every input of length one through seven. Compute a shortest distinguishing sequence, verify whether the 96-query identity-order revised sessions had identical learning transcripts, then supply the new sequence after the original training transcript. Compare continuing with ordinary breadth search at matched query caps of 96, 120, 160, 240 and 384. Score on 2,048 fresh random sequences of length 15 with seed 29691. Exclude these labels from training. This comparison is exploratory and includes the cost of discovering the diagnostic separately.
+
+The ten-step search halted during a contradiction after 204 queries in one runtime. Retain that failure. Repeat at depth 24 with caps 96, 240, 384, 768 and 1,536 and a fresh 2,048 length-26 sequence panel (seed 19671). A failure that survives the new limit stays unresolved.

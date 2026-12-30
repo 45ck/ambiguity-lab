@@ -51,7 +51,7 @@ def detect(verify=False):
 
 
 def path_for(name, profile):
-    if name in ("second", "selection") and profile == "echo":
+    if name in ("second", "selection", "shift", "extended") and profile == "echo":
         return HERE / f"{name}-echo.json"
     return HERE / f"{name}.json"
 
