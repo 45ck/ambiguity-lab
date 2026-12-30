@@ -1,0 +1,350 @@
+{
+  "identifier": {
+    "calls": 5253,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ],
+      "proposed": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 5
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 5
+        }
+      ]
+    }
+  },
+  "title": {
+    "calls": 294,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        }
+      ],
+      "proposed": [
+        {
+          "errors": 128,
+          "unknown": 128,
+          "cases": 128,
+          "states": 0
+        },
+        {
+          "errors": 128,
+          "unknown": 128,
+          "cases": 128,
+          "states": 0
+        }
+      ]
+    }
+  },
+  "uppercase": {
+    "calls": 510,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ],
+      "proposed": [
+        {
+          "errors": 128,
+          "unknown": 128,
+          "cases": 128,
+          "states": 0
+        },
+        {
+          "errors": 128,
+          "unknown": 128,
+          "cases": 128,
+          "states": 0
+        }
+      ]
+    }
+  },
+  "numeric": {
+    "calls": 318,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ],
+      "proposed": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 3
+        }
+      ]
+    }
+  },
+  "integer": {
+    "calls": 507,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 4
+        }
+      ]
+    }
+  },
+  "csv": {
+    "calls": 517,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 5
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 5
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 5
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 5
+        }
+      ]
+    }
+  },
+  "shell_words": {
+    "calls": 573,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 2
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 2
+        }
+      ],
+      "retained": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 2
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 2
+        }
+      ],
+      "proposed": [
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 2
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 2
+        }
+      ]
+    }
+  },
+  "json": {
+    "calls": 284,
+    "scores": {
+      "greedy": [
+        {
+          "errors": 102,
+          "unknown": 0,
+          "cases": 128,
+          "states": 8
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 8
+        }
+      ],
+      "retained": [
+        {
+          "errors": 102,
+          "unknown": 0,
+          "cases": 128,
+          "states": 8
+        },
+        {
+          "errors": 0,
+          "unknown": 0,
+          "cases": 128,
+          "states": 8
+        }
+      ],
+      "proposed": [
+        {
+          "errors": 128,
+          "unknown": 128,
+          "cases": 128,
+          "states": 0
+        },
+        {
+          "errors": 128,
+          "unknown": 128,
+          "cases": 128,
+          "states": 0
+        }
+      ]
+    }
+  }
+}
