@@ -115,7 +115,7 @@ def run():
             "initial": len(known) + len(checks),
             "prior": before["trace"],
             "scoped": trial["trace"],
-            "extra_unique": len(set(tuple(e["word"]) for e in trial["trace"] + before["trace"])),
+            "extra_unique": len({tuple(e["word"]) for e in trial["trace"] + before["trace"]}),
             "limits": trial["sample"].labels,
             "selected": selected,
             "panels": panels,

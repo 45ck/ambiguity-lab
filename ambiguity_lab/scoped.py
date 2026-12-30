@@ -2,7 +2,7 @@
 
 from .builders import Sample, build, complete
 from .core import positive, require
-from .languages import evidence, word
+from .languages import word
 
 
 def measure_depths(known, read, *, depth=5, largest=4):
@@ -11,7 +11,13 @@ def measure_depths(known, read, *, depth=5, largest=4):
         callable(read) and positive(depth) and depth <= 16 and positive(largest) and largest <= 8,
         "invalid scope experiment",
     )
-    data = evidence(3, known)
+    data = {}
+    for raw, y in known:
+        w = word(raw, 3)
+        require(
+            type(y) is bool and data.setdefault(w, y) == y, "need consistent Boolean observations"
+        )
+        require(len(data) <= 4096, "too many observations")
     atoms = [w for w, y in data.items() if len(w) == 1 and y]
     frames = [w for w, y in data.items() if len(w) == 2 and y]
     require(
