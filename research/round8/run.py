@@ -8,6 +8,7 @@ from . import (
     audit,
     conditional,
     context,
+    expansions,
     lexical,
     revision,
     software,
@@ -26,6 +27,7 @@ STUDIES = {
     "audit": audit.run,
     "lexical": lexical.run,
     "twins": twins.run,
+    "expansions": expansions.run,
 }
 
 
