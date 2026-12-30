@@ -1,0 +1,2165 @@
+{
+  "period": {
+    "broader": {
+      "builder": null,
+      "effort": {
+        "columns": 1800,
+        "transform_rows": 1080300,
+        "programs": 108419,
+        "graphs": 9738,
+        "total_fits": 0,
+        "pruned": 98614
+      },
+      "partitions": 919,
+      "witnesses": 67,
+      "truncated": true,
+      "training_states": null,
+      "steps_used": null
+    },
+    "trials": [
+      {
+        "marks": [
+          3
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 71,
+          "actions": 465,
+          "construction": 71,
+          "trace": [
+            {
+              "word": [],
+              "purpose": "start",
+              "answer": 181
+            },
+            {
+              "word": [
+                0
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                1
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                2
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                3
+              ],
+              "purpose": "token",
+              "answer": 301
+            },
+            {
+              "word": [
+                4
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            }
+          ]
+        },
+        "scores": {
+          "old": {
+            "errors": 37,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "different",
+            "witness": [
+              3,
+              0,
+              3,
+              0,
+              3,
+              0,
+              3,
+              0,
+              3,
+              0,
+              3,
+              0,
+              3
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      },
+      {
+        "marks": [
+          0,
+          4
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 71,
+          "actions": 465,
+          "construction": 71
+        },
+        "scores": {
+          "old": {
+            "errors": 67,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "different",
+            "witness": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      },
+      {
+        "marks": [
+          1,
+          2,
+          4
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 71,
+          "actions": 465,
+          "construction": 71
+        },
+        "scores": {
+          "old": {
+            "errors": 72,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "different",
+            "witness": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      },
+      {
+        "marks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 71,
+          "actions": 465,
+          "construction": 71
+        },
+        "scores": {
+          "old": {
+            "errors": 68,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "different",
+            "witness": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 14,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      }
+    ]
+  },
+  "saturation": {
+    "broader": {
+      "builder": null,
+      "effort": {
+        "columns": 1800,
+        "transform_rows": 1065150,
+        "programs": 107101,
+        "graphs": 7867,
+        "total_fits": 0,
+        "pruned": 99189
+      },
+      "partitions": 922,
+      "witnesses": 45,
+      "truncated": true,
+      "training_states": null,
+      "steps_used": null
+    },
+    "trials": [
+      {
+        "marks": [
+          3
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 61,
+          "actions": 340,
+          "construction": 61,
+          "trace": [
+            {
+              "word": [],
+              "purpose": "start",
+              "answer": 181
+            },
+            {
+              "word": [
+                0
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                1
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                2
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                3
+              ],
+              "purpose": "token",
+              "answer": 301
+            },
+            {
+              "word": [
+                4
+              ],
+              "purpose": "token",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 301
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                1
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                2
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3
+              ],
+              "purpose": "transition",
+              "answer": 181
+            },
+            {
+              "word": [
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                3,
+                0,
+                4
+              ],
+              "purpose": "transition",
+              "answer": 181
+            }
+          ]
+        },
+        "scores": {
+          "old": {
+            "errors": 65,
+            "unknown": 0,
+            "cases": 512,
+            "states": 11,
+            "comparison": "different",
+            "witness": [
+              3,
+              0,
+              3,
+              0,
+              0
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      },
+      {
+        "marks": [
+          0,
+          4
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 61,
+          "actions": 340,
+          "construction": 61
+        },
+        "scores": {
+          "old": {
+            "errors": 144,
+            "unknown": 0,
+            "cases": 512,
+            "states": 11,
+            "comparison": "different",
+            "witness": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      },
+      {
+        "marks": [
+          1,
+          2,
+          4
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 61,
+          "actions": 340,
+          "construction": 61
+        },
+        "scores": {
+          "old": {
+            "errors": 150,
+            "unknown": 0,
+            "cases": 512,
+            "states": 11,
+            "comparison": "different",
+            "witness": [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      },
+      {
+        "marks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "sample_calls": 1056,
+        "acquisition": {
+          "status": "complete",
+          "conflict": null,
+          "queries": 61,
+          "actions": 340,
+          "construction": 61
+        },
+        "scores": {
+          "old": {
+            "errors": 164,
+            "unknown": 0,
+            "cases": 512,
+            "states": 11,
+            "comparison": "different",
+            "witness": [
+              0,
+              0,
+              0,
+              4,
+              4
+            ]
+          },
+          "new": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "renumber": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          },
+          "one_edge": {
+            "errors": 512,
+            "unknown": 512,
+            "cases": 512,
+            "states": 0,
+            "comparison": "incomplete"
+          },
+          "active": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 512,
+            "states": 12,
+            "comparison": "equivalent",
+            "witness": null
+          }
+        }
+      }
+    ]
+  }
+}
