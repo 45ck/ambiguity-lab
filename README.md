@@ -6,6 +6,19 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Discover a missing variable
+
+A fresh file returns the same byte four times. On the fifth read the prediction fails. Give the learner only control numbers and the last output from each experiment. It discovers five distinguishable histories and generates tests that separate them.
+
+```sh
+python3 -m ambiguity_lab explore reader --predict 00000 --check
+python3 -m ambiguity_lab explore groups --policy revised --compare
+```
+
+The second command shows why more detail can hurt. A nine-state model missed 128 of 417 longer sequences. Checking earlier explanations recovered a simpler one that missed 19.
+
+[Try 13 systems or connect a local evaluator](docs/EXPLORE.md) · [Read the discovery experiments](research/round7/README.md) · [See the two runtime behaviours](research/round7/profiles.py)
+
 ## Discover an experiment when no one supplied a list of questions
 
 Suppose an instrument returned 1 at setting 0 and 3 at setting 1. You need its output at 6, but you cannot measure there. Which setting should you try?
