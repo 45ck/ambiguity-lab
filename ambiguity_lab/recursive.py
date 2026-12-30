@@ -27,7 +27,12 @@ def check_library(library):
         "invalid instruction names",
     )
     for machine in library.values():
-        validate(machine)
+        if isinstance(machine, dict):
+            from .registers import validate_loop
+
+            validate_loop(machine)
+        else:
+            validate(machine)
 
 
 @dataclass
@@ -155,7 +160,7 @@ def search(rows, library=None, policy=BREADTH, *, expansions=10, depth=5, budget
         values = []
         cost = 0
         for x in parent.payload:
-            y = apply(op, x, library)
+            y = apply(op, x, library, meter)
             cost += 1 + len(x)
             meter.add("read", 1 + len(x))
             if y is None:

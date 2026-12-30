@@ -85,7 +85,7 @@ def stream(table, x):
     return "".join(out)
 
 
-def apply(op, x, library):
+def apply(op, x, library, meter=None):
     if op == "reverse":
         return x[::-1]
     if op == "flip":
@@ -107,13 +107,17 @@ def apply(op, x, library):
     if op == "sort":
         n = x.count("0")
         return "0" * n + "1" * (len(x) - n)
+    if isinstance(library[op], dict):
+        from .registers import loop_value
+
+        return loop_value(library[op], x, Meter() if meter is None else meter)
     return stream(library[op], x)
 
 
 def execute(code, x, library, meter):
     for op in code:
         meter.add("read", 1 + len(x))
-        x = apply(op, x, library)
+        x = apply(op, x, library, meter)
         if x is None:
             meter.add("overflow", MAX_WORD + 1)
             break

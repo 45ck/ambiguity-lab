@@ -145,5 +145,27 @@ def solve(rows, rule, policy=(), library=None, **limits):
     if proposal:
         result.update(program=proposal["code"], machine=proposal["machine"], action="invented")
     result["work"] += meter.total
-    result["counts"].update(meter.counts)
+    for k, v in meter.counts.items():
+        result["counts"][k] = result["counts"].get(k, 0) + v
+    return result
+
+
+def escalate(rows, rule, loop_rule, policy=(), library=None, **limits):
+    """Optionally pay for a growing register if the earlier stages did not fit."""
+    result = solve(rows, rule, policy, library, **limits)
+    if result["program"] is not None:
+        return result
+    from .registers import infer_loop
+
+    meter = Meter()
+    features = {} if isinstance(loop_rule, dict) and "buy" in loop_rule else signals(rows, meter)
+    if decide(loop_rule, features, meter):
+        loop = infer_loop(rows, meter)
+        if loop:
+            result.update(action="register", program=["p"], machine=loop)
+        else:
+            result.update(action="register_failed")
+    result["work"] += meter.total
+    for k, v in meter.counts.items():
+        result["counts"][k] = result["counts"].get(k, 0) + v
     return result
