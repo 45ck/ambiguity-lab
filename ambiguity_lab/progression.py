@@ -135,16 +135,26 @@ class _Lab:
         changes = []
         pending = None
         status = "candidate pool exhausted"
-        source = iter(proposals)
+
+        def stream():
+            # A generator can react to counterexamples, never to the teacher or scores.
+            failures = tuple(tuple(c["sequence"]) for c in changes)
+            return iter(proposals(failures))
+
+        source = stream() if callable(proposals) else iter(proposals)
         model = self.fit()
         versions.append({"queries": len(self.log), "model": model})
+        dirty = True
         try:
             while True:
                 # Recheck every previous observation, including probes generated
                 # during the last refit. A complete fit cannot ignore a conflict.
-                witness = next(
-                    (w for w, y in self.cache.items() if predict_sequence(model, w) != y), None
-                )
+                witness = None
+                if dirty:
+                    witness = next(
+                        (w for w, y in self.cache.items() if predict_sequence(model, w) != y), None
+                    )
+                    dirty = False
                 if witness is None:
                     if len(self.cache) >= self.budget:
                         raise _Stop("query limit")
@@ -181,8 +191,11 @@ class _Lab:
                 if len(new["states"]) <= len(model["states"]):
                     raise AssertionError("refinement did not add a state")
                 model = new
+                dirty = True
                 versions.append({"queries": len(self.log), "model": model})
                 changes.append(pending)
+                if callable(proposals):
+                    source = stream()
                 pending = None
         except _Stop as exc:
             status = str(exc)
@@ -205,7 +218,9 @@ def explore(width, read, *, budget=96, depth=8, proposals=None, proposal_limit=1
 
     A reader must start from the same condition on every call and return the
     final response only. Interrupted revisions retain the last complete model
-    and an explicit pending contradiction. No conformance guarantee is implied.
+    and an explicit pending contradiction. A callable proposals receives
+    only the previous counterexample sequences at each revision. It returns
+    an iterable of candidate experiments. No conformance guarantee is implied.
     """
     require(
         positive(width)
