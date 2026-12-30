@@ -6,6 +6,19 @@ A long video earned 1,600 watch hours. A Short earned 90,000 views. Which did be
 
 [Explore the examples](docs/explorer.html) by opening the downloaded HTML file in a browser. It runs locally. The first example changes the context of a single mark. The second lets you change the evidence, generate a controlled English instruction and see every remaining reading.
 
+## Invent a language and an experiment
+
+Two explanations accept exactly the same short examples. One copies a string. The other reverses it. The learner constructs both programs, then invents an experiment on which they disagree.
+
+```sh
+python3 -m ambiguity_lab invent examples/unknown-language.json --predict '[0,1,0,1,2,0,1,0,1]'
+python3 -m research.round8.demo collapse_spaces
+```
+
+In the second example the system tries its own rules against live software. An experiment with two spaces between letters exposes a missing rule. In another study, using learned edits to propose the next experiments took 1,616 additional queries across 28 runs. Trying the unchanged input first took 3,404 for the same final prediction score.
+
+[Try a local evaluator](docs/INVENT.md) · [Read the full study](research/round8/README.md) · [Compare results by interface](research/round8/results.csv)
+
 ## Discover a missing variable
 
 A fresh file returns the same byte four times. On the fifth read the prediction fails. Give the learner only control numbers and the last output from each experiment. It discovers five distinguishable histories and generates tests that separate them.
