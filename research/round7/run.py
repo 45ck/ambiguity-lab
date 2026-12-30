@@ -4,7 +4,17 @@ import argparse
 import json
 from pathlib import Path
 
-from . import controls, methods, profiles, revise, second, selection, shift, transfer
+from . import (
+    controls,
+    frontier,
+    methods,
+    profiles,
+    revise,
+    second,
+    selection,
+    shift,
+    transfer,
+)
 
 HERE = Path(__file__).resolve().parent
 
@@ -45,6 +55,7 @@ def verify(folder, write=False):
     check("selection", selection.run(record, edits))
     check("shift", shift.run())
     check("extended", shift.run(extended=True))
+    check("frontier", frontier.run())
     if folder is None:
         print("Motion replay omitted. Supply --raw with the directory containing pinned har.zip.")
     else:

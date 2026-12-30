@@ -1,0 +1,927 @@
+{
+  "profile": "echo",
+  "length": 27,
+  "cases": 2048,
+  "studies": {
+    "768": {
+      "ordinary": [
+        {
+          "seed": null,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 4090,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ],
+      "diagnostic": [
+        {
+          "seed": null,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 4090,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ],
+      "random": [
+        {
+          "seed": 461,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5372,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 462,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5316,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 463,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5350,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 464,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5336,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 465,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5370,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 466,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5311,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ],
+      "both": [
+        {
+          "seed": 461,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5368,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 462,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5316,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 463,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5346,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 464,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5334,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 465,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5371,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 466,
+          "stages": [
+            [
+              10,
+              768,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 5307,
+          "questions": 768,
+          "new_questions": 672,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ]
+    },
+    "1536": {
+      "ordinary": [
+        {
+          "seed": null,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 9132,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ],
+      "diagnostic": [
+        {
+          "seed": null,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 9132,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ],
+      "random": [
+        {
+          "seed": 461,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11377,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 462,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11304,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 463,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11293,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 464,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11331,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 465,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11379,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 466,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11257,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ],
+      "both": [
+        {
+          "seed": 461,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11377,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 462,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11301,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 463,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11292,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 464,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11330,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 465,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11377,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        },
+        {
+          "seed": 466,
+          "stages": [
+            [
+              10,
+              1536,
+              "query limit"
+            ]
+          ],
+          "curve": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              14,
+              36,
+              2
+            ],
+            [
+              24,
+              73,
+              3
+            ]
+          ],
+          "actions": 11257,
+          "questions": 1536,
+          "new_questions": 1440,
+          "unresolved": 0,
+          "errors": 0
+        }
+      ]
+    }
+  },
+  "panel_cost": {
+    "queries": 6558,
+    "actions": 42648
+  }
+}
