@@ -4,7 +4,17 @@ import argparse
 import json
 from pathlib import Path
 
-from . import audit, conditional, context, lexical, revision, software, study, tasks, twins
+from . import (
+    audit,
+    conditional,
+    context,
+    lexical,
+    revision,
+    software,
+    study,
+    tasks,
+    twins,
+)
 
 HERE = Path(__file__).resolve().parent
 STUDIES = {
