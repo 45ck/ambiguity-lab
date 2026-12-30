@@ -1,0 +1,4963 @@
+{
+  "json": {
+    "initial": 155,
+    "selection": 24,
+    "selection_cost": {
+      "queries": 24,
+      "actions": 284
+    },
+    "programs": {
+      "before": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4,
+            5
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              7
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              6,
+              3
+            ],
+            [
+              5,
+              0,
+              2
+            ],
+            [
+              6,
+              1,
+              4
+            ],
+            [
+              7,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ],
+              [
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": []
+      },
+      "probe_0": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      },
+      "probe_1": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": true
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {},
+            "status": "no limit detected",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 1,
+            "actions": 4
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 4,
+        "queries": 1
+      },
+      "probe_2": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": true
+          },
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": true
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {},
+            "status": "no limit detected",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 2,
+            "actions": 9
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 9,
+        "queries": 2
+      }
+    },
+    "census": [
+      {
+        "length": 1,
+        "count": 5,
+        "accepted": 1,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 2,
+        "count": 25,
+        "accepted": 2,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 3,
+        "count": 125,
+        "accepted": 3,
+        "misses": {
+          "before": 2,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 4,
+        "count": 625,
+        "accepted": 5,
+        "misses": {
+          "before": 8,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 624,
+        "accepted_unqueried": 4,
+        "unqueried_misses": {
+          "before": 8,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 5,
+        "count": 3125,
+        "accepted": 7,
+        "misses": {
+          "before": 29,
+          "probe_0": 2,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "unqueried": 3124,
+        "accepted_unqueried": 6,
+        "unqueried_misses": {
+          "before": 29,
+          "probe_0": 2,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 15625,
+        "accepted": 11,
+        "misses": {
+          "before": 92,
+          "probe_0": 8,
+          "probe_1": 8,
+          "probe_2": 8
+        },
+        "unqueried": 15625,
+        "accepted_unqueried": 11,
+        "unqueried_misses": {
+          "before": 92,
+          "probe_0": 8,
+          "probe_1": 8,
+          "probe_2": 8
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 78125,
+        "accepted": 15,
+        "misses": {
+          "before": 288,
+          "probe_0": 29,
+          "probe_1": 29,
+          "probe_2": 29
+        },
+        "unqueried": 78125,
+        "accepted_unqueried": 15,
+        "unqueried_misses": {
+          "before": 288,
+          "probe_0": 29,
+          "probe_1": 29,
+          "probe_2": 29
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      }
+    ]
+  },
+  "zero": {
+    "initial": 155,
+    "selection": 24,
+    "selection_cost": {
+      "queries": 24,
+      "actions": 284
+    },
+    "programs": {
+      "before": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              6
+            ],
+            [
+              4,
+              5,
+              3
+            ],
+            [
+              5,
+              1,
+              4
+            ],
+            [
+              6,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": []
+      },
+      "probe_0": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              6
+            ],
+            [
+              4,
+              5,
+              3
+            ],
+            [
+              5,
+              1,
+              4
+            ],
+            [
+              6,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      },
+      "probe_1": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              6
+            ],
+            [
+              4,
+              5,
+              3
+            ],
+            [
+              5,
+              1,
+              4
+            ],
+            [
+              6,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      },
+      "probe_2": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              6
+            ],
+            [
+              4,
+              5,
+              3
+            ],
+            [
+              5,
+              1,
+              4
+            ],
+            [
+              6,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      }
+    },
+    "census": [
+      {
+        "length": 1,
+        "count": 5,
+        "accepted": 1,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 2,
+        "count": 25,
+        "accepted": 1,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 3,
+        "count": 125,
+        "accepted": 2,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 4,
+        "count": 625,
+        "accepted": 2,
+        "misses": {
+          "before": 1,
+          "probe_0": 1,
+          "probe_1": 1,
+          "probe_2": 1
+        },
+        "unqueried": 624,
+        "accepted_unqueried": 2,
+        "unqueried_misses": {
+          "before": 1,
+          "probe_0": 1,
+          "probe_1": 1,
+          "probe_2": 1
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              4,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              4,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              4,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              4,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 5,
+        "count": 3125,
+        "accepted": 4,
+        "misses": {
+          "before": 3,
+          "probe_0": 3,
+          "probe_1": 3,
+          "probe_2": 3
+        },
+        "unqueried": 3124,
+        "accepted_unqueried": 4,
+        "unqueried_misses": {
+          "before": 3,
+          "probe_0": 3,
+          "probe_1": 3,
+          "probe_2": 3
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 15625,
+        "accepted": 4,
+        "misses": {
+          "before": 11,
+          "probe_0": 11,
+          "probe_1": 11,
+          "probe_2": 11
+        },
+        "unqueried": 15625,
+        "accepted_unqueried": 4,
+        "unqueried_misses": {
+          "before": 11,
+          "probe_0": 11,
+          "probe_1": 11,
+          "probe_2": 11
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 78125,
+        "accepted": 8,
+        "misses": {
+          "before": 30,
+          "probe_0": 30,
+          "probe_1": 30,
+          "probe_2": 30
+        },
+        "unqueried": 78125,
+        "accepted_unqueried": 8,
+        "unqueried_misses": {
+          "before": 30,
+          "probe_0": 30,
+          "probe_1": 30,
+          "probe_2": 30
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      }
+    ]
+  },
+  "cap_3": {
+    "initial": 155,
+    "selection": 24,
+    "selection_cost": {
+      "queries": 24,
+      "actions": 284
+    },
+    "programs": {
+      "before": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4,
+            5
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              7
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              6,
+              3
+            ],
+            [
+              5,
+              0,
+              2
+            ],
+            [
+              6,
+              1,
+              4
+            ],
+            [
+              7,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ],
+              [
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": []
+      },
+      "probe_0": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      },
+      "probe_1": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": 3,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": false
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {
+              "bounded": 0
+            },
+            "status": "limit retained",
+            "selected": [
+              0,
+              "run_probe",
+              "bounded"
+            ],
+            "queries": 1,
+            "actions": 4
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 4,
+        "queries": 1
+      },
+      "probe_2": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": 3,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": false
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {
+              "bounded": 0
+            },
+            "status": "limit retained",
+            "selected": [
+              0,
+              "run_probe",
+              "bounded"
+            ],
+            "queries": 1,
+            "actions": 4
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 4,
+        "queries": 1
+      }
+    },
+    "census": [
+      {
+        "length": 1,
+        "count": 5,
+        "accepted": 1,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 2,
+        "count": 25,
+        "accepted": 2,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 3,
+        "count": 125,
+        "accepted": 3,
+        "misses": {
+          "before": 2,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 4,
+        "count": 625,
+        "accepted": 4,
+        "misses": {
+          "before": 9,
+          "probe_0": 1,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 624,
+        "accepted_unqueried": 4,
+        "unqueried_misses": {
+          "before": 8,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 5,
+        "count": 3125,
+        "accepted": 6,
+        "misses": {
+          "before": 30,
+          "probe_0": 3,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "unqueried": 3124,
+        "accepted_unqueried": 6,
+        "unqueried_misses": {
+          "before": 29,
+          "probe_0": 2,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 15625,
+        "accepted": 8,
+        "misses": {
+          "before": 95,
+          "probe_0": 11,
+          "probe_1": 8,
+          "probe_2": 8
+        },
+        "unqueried": 15625,
+        "accepted_unqueried": 8,
+        "unqueried_misses": {
+          "before": 95,
+          "probe_0": 11,
+          "probe_1": 8,
+          "probe_2": 8
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 78125,
+        "accepted": 12,
+        "misses": {
+          "before": 291,
+          "probe_0": 32,
+          "probe_1": 29,
+          "probe_2": 29
+        },
+        "unqueried": 78125,
+        "accepted_unqueried": 12,
+        "unqueried_misses": {
+          "before": 291,
+          "probe_0": 32,
+          "probe_1": 29,
+          "probe_2": 29
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      }
+    ]
+  },
+  "cap_4": {
+    "initial": 155,
+    "selection": 24,
+    "selection_cost": {
+      "queries": 24,
+      "actions": 284
+    },
+    "programs": {
+      "before": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4,
+            5
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              7
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              6,
+              3
+            ],
+            [
+              5,
+              0,
+              2
+            ],
+            [
+              6,
+              1,
+              4
+            ],
+            [
+              7,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ],
+              [
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": []
+      },
+      "probe_0": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      },
+      "probe_1": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": true
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {},
+            "status": "no limit detected",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 1,
+            "actions": 4
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 4,
+        "queries": 1
+      },
+      "probe_2": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": 4,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": true
+          },
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": false
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {
+              "bounded": 0
+            },
+            "status": "limit retained",
+            "selected": [
+              0,
+              "run_probe",
+              "bounded"
+            ],
+            "queries": 2,
+            "actions": 9
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 9,
+        "queries": 2
+      }
+    },
+    "census": [
+      {
+        "length": 1,
+        "count": 5,
+        "accepted": 1,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 2,
+        "count": 25,
+        "accepted": 2,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 3,
+        "count": 125,
+        "accepted": 3,
+        "misses": {
+          "before": 2,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 4,
+        "count": 625,
+        "accepted": 5,
+        "misses": {
+          "before": 8,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 624,
+        "accepted_unqueried": 4,
+        "unqueried_misses": {
+          "before": 8,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 5,
+        "count": 3125,
+        "accepted": 6,
+        "misses": {
+          "before": 30,
+          "probe_0": 3,
+          "probe_1": 3,
+          "probe_2": 2
+        },
+        "unqueried": 3124,
+        "accepted_unqueried": 6,
+        "unqueried_misses": {
+          "before": 29,
+          "probe_0": 2,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 15625,
+        "accepted": 10,
+        "misses": {
+          "before": 93,
+          "probe_0": 9,
+          "probe_1": 9,
+          "probe_2": 8
+        },
+        "unqueried": 15625,
+        "accepted_unqueried": 10,
+        "unqueried_misses": {
+          "before": 93,
+          "probe_0": 9,
+          "probe_1": 9,
+          "probe_2": 8
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 78125,
+        "accepted": 12,
+        "misses": {
+          "before": 291,
+          "probe_0": 32,
+          "probe_1": 32,
+          "probe_2": 29
+        },
+        "unqueried": 78125,
+        "accepted_unqueried": 12,
+        "unqueried_misses": {
+          "before": 291,
+          "probe_0": 32,
+          "probe_1": 32,
+          "probe_2": 29
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      }
+    ]
+  },
+  "root_only_3": {
+    "initial": 155,
+    "selection": 24,
+    "selection_cost": {
+      "queries": 24,
+      "actions": 284
+    },
+    "programs": {
+      "before": {
+        "program": {
+          "kind": "grammar",
+          "roots": [
+            4,
+            5
+          ],
+          "literal": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "join": [
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              2,
+              4,
+              2
+            ],
+            [
+              4,
+              0,
+              2
+            ],
+            [
+              4,
+              1,
+              7
+            ],
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              6,
+              3
+            ],
+            [
+              5,
+              0,
+              2
+            ],
+            [
+              6,
+              1,
+              4
+            ],
+            [
+              7,
+              4,
+              3
+            ]
+          ],
+          "classes": [
+            [
+              [
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4,
+                2
+              ],
+              [
+                1,
+                4,
+                3
+              ],
+              [
+                4,
+                4,
+                4
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ]
+            ],
+            [
+              [
+                4,
+                3
+              ]
+            ]
+          ],
+          "width": 5
+        },
+        "trace": []
+      },
+      "probe_0": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": null,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 0,
+        "queries": 0
+      },
+      "probe_1": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": 3,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": false
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {
+              "bounded": 0
+            },
+            "status": "limit retained",
+            "selected": [
+              0,
+              "run_probe",
+              "bounded"
+            ],
+            "queries": 1,
+            "actions": 4
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 4,
+        "queries": 1
+      },
+      "probe_2": {
+        "program": {
+          "kind": "layered",
+          "width": 5,
+          "token": 4,
+          "limit": 3,
+          "syntax": {
+            "kind": "grammar",
+            "roots": [
+              4
+            ],
+            "literal": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "join": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                4,
+                0,
+                2
+              ],
+              [
+                4,
+                1,
+                6
+              ],
+              [
+                4,
+                5,
+                3
+              ],
+              [
+                5,
+                1,
+                4
+              ],
+              [
+                6,
+                4,
+                3
+              ]
+            ],
+            "classes": [
+              [
+                [
+                  0
+                ],
+                [
+                  0,
+                  4
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  2
+                ],
+                [
+                  1,
+                  4,
+                  3
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  4,
+                  3
+                ]
+              ]
+            ]
+          }
+        },
+        "trace": [
+          {
+            "word": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "output": false
+          }
+        ],
+        "history": [
+          {
+            "stage": "initial",
+            "candidate_errors": {
+              "literal": 12,
+              "adjacent": 12,
+              "grammar": 0
+            },
+            "status": "fit",
+            "selected": [
+              0,
+              "initial",
+              "grammar"
+            ],
+            "queries": 0,
+            "actions": 0
+          },
+          {
+            "stage": "lexical",
+            "candidate_errors": {
+              "run_4": 0
+            },
+            "status": "tested",
+            "selected": [
+              0,
+              "lexical",
+              "run_4"
+            ],
+            "queries": 0,
+            "actions": 0,
+            "prior_conflicts": 2
+          },
+          {
+            "stage": "run_probe",
+            "candidate_errors": {
+              "bounded": 0
+            },
+            "status": "limit retained",
+            "selected": [
+              0,
+              "run_probe",
+              "bounded"
+            ],
+            "queries": 1,
+            "actions": 4
+          }
+        ],
+        "observed_errors": 0,
+        "actions": 4,
+        "queries": 1
+      }
+    },
+    "census": [
+      {
+        "length": 1,
+        "count": 5,
+        "accepted": 1,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 2,
+        "count": 25,
+        "accepted": 2,
+        "misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 3,
+        "count": 125,
+        "accepted": 3,
+        "misses": {
+          "before": 2,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 0,
+        "accepted_unqueried": 0,
+        "unqueried_misses": {
+          "before": 0,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {}
+      },
+      {
+        "length": 4,
+        "count": 625,
+        "accepted": 4,
+        "misses": {
+          "before": 9,
+          "probe_0": 1,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "unqueried": 624,
+        "accepted_unqueried": 4,
+        "unqueried_misses": {
+          "before": 8,
+          "probe_0": 0,
+          "probe_1": 0,
+          "probe_2": 0
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 5,
+        "count": 3125,
+        "accepted": 6,
+        "misses": {
+          "before": 30,
+          "probe_0": 3,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "unqueried": 3124,
+        "accepted_unqueried": 6,
+        "unqueried_misses": {
+          "before": 29,
+          "probe_0": 2,
+          "probe_1": 2,
+          "probe_2": 2
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 6,
+        "count": 15625,
+        "accepted": 10,
+        "misses": {
+          "before": 93,
+          "probe_0": 9,
+          "probe_1": 10,
+          "probe_2": 10
+        },
+        "unqueried": 15625,
+        "accepted_unqueried": 10,
+        "unqueried_misses": {
+          "before": 93,
+          "probe_0": 9,
+          "probe_1": 10,
+          "probe_2": 10
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              2,
+              0,
+              2,
+              2
+            ],
+            "expected": false
+          }
+        }
+      },
+      {
+        "length": 7,
+        "count": 78125,
+        "accepted": 14,
+        "misses": {
+          "before": 289,
+          "probe_0": 30,
+          "probe_1": 31,
+          "probe_2": 31
+        },
+        "unqueried": 78125,
+        "accepted_unqueried": 14,
+        "unqueried_misses": {
+          "before": 289,
+          "probe_0": 30,
+          "probe_1": 31,
+          "probe_2": 31
+        },
+        "first_unqueried_miss": {
+          "before": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              2,
+              4
+            ],
+            "expected": false
+          },
+          "probe_0": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_1": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          },
+          "probe_2": {
+            "word": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              4,
+              2
+            ],
+            "expected": false
+          }
+        }
+      }
+    ]
+  }
+}

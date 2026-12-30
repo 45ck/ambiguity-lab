@@ -4,7 +4,7 @@ import unittest
 from ambiguity_lab import compile_language, evolve
 from ambiguity_lab.lexical import layers
 from research.round8.lexical import cases, train
-from research.round8.tasks import starting, panel
+from research.round8.tasks import panel, starting
 
 
 class Lexical(unittest.TestCase):
@@ -13,7 +13,7 @@ class Lexical(unittest.TestCase):
         checks, _, _ = panel(task, 4057, 11, 14, 12)
         for shift in range(5):
 
-            def relabel(w):
+            def relabel(w, shift=shift):
                 return tuple((x + shift) % 5 for x in w)
 
             r = evolve(
