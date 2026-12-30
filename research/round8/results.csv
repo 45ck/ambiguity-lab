@@ -1,0 +1,97 @@
+study,panel,interface,comparison,orders,paired_predictions,before_misses,after_misses,net_corrected,after_uniform_misses,additional_queries,additional_actions
+controls,all,copy,invented vs start,4,1024,0,0,0,0,8,40
+controls,all,copy,staged vs start,4,1024,0,0,0,0,96,1136
+controls,all,mirror,invented vs start,4,1024,488,0,488,0,4,20
+controls,all,mirror,staged vs start,4,1024,488,0,488,0,96,1136
+controls,all,three,invented vs start,4,1024,448,0,448,0,16,128
+controls,all,three,staged vs start,4,1024,448,0,448,0,292,1832
+controls,all,permuted,invented vs start,4,1024,448,0,448,0,16,128
+controls,all,permuted,staged vs start,4,1024,448,0,448,0,292,1832
+controls,all,nest,invented vs start,4,1024,484,0,484,0,5,25
+controls,all,nest,staged vs start,4,1024,484,0,484,0,96,1136
+controls,all,edge,invented vs start,4,1024,508,448,60,60,12,48
+controls,all,edge,staged vs start,4,1024,508,0,508,0,280,1728
+controls,all,late,invented vs start,4,1024,488,488,0,0,8,40
+controls,all,late,staged vs start,4,1024,488,488,0,0,96,1136
+software,all,xml_names,invented vs start,4,1024,0,0,0,0,8,40
+software,all,xml_names,staged vs start,4,1024,0,0,0,0,96,1152
+software,all,xml_layers,invented vs start,4,1024,0,0,0,0,0,0
+software,all,xml_layers,staged vs start,4,1024,0,0,0,0,96,1152
+software,all,json,invented vs start,4,1024,512,512,0,0,0,0
+software,all,json,staged vs start,4,1024,512,0,512,0,96,1152
+software,all,html_escape,invented vs start,4,1024,0,0,0,0,8,40
+software,all,html_escape,staged vs start,4,1024,0,0,0,0,96,1152
+software,all,unicode_nfd,invented vs start,4,1024,0,0,0,0,7,35
+software,all,unicode_nfd,staged vs start,4,1024,0,0,0,0,96,1152
+software,all,deque,invented vs start,4,1024,492,0,492,0,4,20
+software,all,deque,staged vs start,4,1024,492,0,492,0,96,1152
+software,all,capitalise,invented vs start,4,1024,512,512,0,0,4,20
+software,all,capitalise,staged vs start,4,1024,512,512,0,0,736,3225
+software,all,group_runs,invented vs start,4,1024,496,496,0,0,8,40
+software,all,group_runs,staged vs start,4,1024,496,312,184,20,456,2226
+software,all,relative_path,invented vs start,4,1024,0,0,0,0,8,40
+software,all,relative_path,staged vs start,4,1024,0,0,0,0,96,1208
+software,all,two_views,invented vs start,4,1024,496,0,496,0,16,128
+software,all,two_views,staged vs start,4,1024,496,0,496,0,764,3040
+software,all,identifier,invented vs start,4,1024,0,0,0,0,0,0
+software,all,identifier,staged vs start,4,1024,0,0,0,0,96,1192
+software,all,integer,invented vs start,4,1024,0,0,0,0,0,0
+software,all,integer,staged vs start,4,1024,0,0,0,0,96,1200
+conditional,revisited,capitalise,cap 24,4,1024,512,512,0,0,96,460
+conditional,revisited,capitalise,cap 512,4,1024,512,0,512,0,576,3328
+conditional,revisited,group_runs,cap 24,4,1024,480,480,0,0,96,488
+conditional,revisited,group_runs,cap 512,4,1024,480,0,480,0,288,1752
+conditional,fresh,word_title,cap 24,4,1024,512,512,0,0,96,465
+conditional,fresh,word_title,cap 512,4,1024,512,0,512,0,776,4528
+conditional,fresh,running_maximum,cap 24,4,1024,512,512,0,0,96,566
+conditional,fresh,running_maximum,cap 512,4,1024,512,0,512,0,181,1161
+conditional,fresh,leading_trim,cap 24,4,1024,484,484,0,0,96,536
+conditional,fresh,leading_trim,cap 512,4,1024,484,0,484,0,128,756
+conditional,fresh,tab_stops,cap 24,4,1024,384,0,384,0,82,518
+conditional,fresh,tab_stops,cap 512,4,1024,384,0,384,0,82,518
+conditional,fresh,both_ends_trim,cap 24,4,1024,484,484,0,0,32,144
+conditional,fresh,both_ends_trim,cap 512,4,1024,484,484,0,0,32,144
+conditional,fresh,sorted,cap 24,4,1024,512,512,0,0,59,327
+conditional,fresh,sorted,cap 512,4,1024,512,512,0,0,59,327
+conditional,fresh,swap_case,cap 24,4,1024,0,0,0,0,0,0
+conditional,fresh,swap_case,cap 512,4,1024,0,0,0,0,0,0
+revision,revisited,both_ends_trim,reuse,4,1024,488,0,488,0,552,3396
+revision,revisited,both_ends_trim,identity,4,1024,488,0,488,0,489,2729
+revision,revisited,sorted,reuse,4,1024,508,0,508,0,277,1601
+revision,revisited,sorted,identity,4,1024,508,381,127,0,1959,12228
+revision,fresh,collapse_spaces,reuse,4,1024,488,228,260,0,568,3508
+revision,fresh,collapse_spaces,identity,4,1024,488,228,260,0,527,2951
+revision,fresh,trailing_trim,reuse,4,1024,468,0,468,0,257,1449
+revision,fresh,trailing_trim,identity,4,1024,468,0,468,0,442,2471
+revision,fresh,partition,reuse,4,1024,508,0,508,0,249,1473
+revision,fresh,partition,identity,4,1024,508,0,508,0,1485,9261
+revision,fresh,composition,reuse,4,1024,304,0,304,0,201,1223
+revision,fresh,composition,identity,4,1024,304,0,304,0,405,2351
+revision,fresh,pair_replacement,reuse,4,1024,304,0,304,0,201,1223
+revision,fresh,pair_replacement,identity,4,1024,304,0,304,0,405,2351
+revision,fresh,single_prefix,reuse,4,1024,0,0,0,0,140,786
+revision,fresh,single_prefix,identity,4,1024,0,0,0,0,140,786
+revision,fresh,reverse,reuse,4,1024,0,0,0,0,0,0
+revision,fresh,reverse,identity,4,1024,0,0,0,0,0,0
+context,follow-up,space,interior,4,1024,232,0,232,0,572,3540
+context,follow-up,limit_1,interior,4,1024,264,0,264,0,556,3428
+context,follow-up,limit_2,interior,4,1024,72,72,0,0,552,3396
+context,follow-up,limit_99,interior,4,1024,0,0,0,0,552,3396
+audit,control,2,levels 1,4,1024,124,124,0,0,0,0
+audit,control,2,levels 2,4,1024,124,0,124,0,4,40
+audit,control,2,levels 4,4,1024,124,0,124,0,8,92
+audit,control,3,levels 1,4,1024,60,60,0,0,0,0
+audit,control,3,levels 2,4,1024,60,60,0,0,4,40
+audit,control,3,levels 4,4,1024,60,0,60,0,8,92
+audit,control,4,levels 1,4,1024,16,16,0,0,0,0
+audit,control,4,levels 2,4,1024,16,16,0,0,4,40
+audit,control,4,levels 4,4,1024,16,0,16,0,8,108
+audit,control,5,levels 1,4,1024,0,0,0,0,0,0
+audit,control,5,levels 2,4,1024,0,0,0,0,4,40
+audit,control,5,levels 4,4,1024,0,0,0,0,8,108
+audit,control,99,levels 1,4,1024,0,0,0,0,0,0
+audit,control,99,levels 2,4,1024,0,0,0,0,4,40
+audit,control,99,levels 4,4,1024,0,0,0,0,8,108
+audit,control,conditional,levels 1,4,1024,0,0,0,0,0,0
+audit,control,conditional,levels 2,4,1024,0,70,-70,0,4,40
+audit,control,conditional,levels 4,4,1024,0,70,-70,0,8,100
