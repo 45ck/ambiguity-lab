@@ -30,7 +30,8 @@ def relation(tokens, transform, *, source=None):
         result = transform(render(left))
         right = []
         while result:
-            for i, t in enumerate(tokens):
+            # Match an entire encoded symbol before any shorter prefix.
+            for i, t in sorted(enumerate(tokens), key=lambda pair: -len(pair[1])):
                 if i != 2 and result.startswith(t):
                     right.append(i)
                     result = result[len(t) :]
