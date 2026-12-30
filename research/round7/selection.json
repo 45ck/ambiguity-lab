@@ -1,0 +1,2150 @@
+{
+  "per_run": 417,
+  "runs": 78,
+  "studies": {
+    "reader": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "chosen": 4,
+        "initial": 27,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          477,
+          717,
+          665
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "chosen": 4,
+        "initial": 27,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          477,
+          717,
+          665
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          3,
+          3,
+          3,
+          3,
+          0
+        ],
+        "chosen": 4,
+        "initial": 27,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          477,
+          717,
+          665
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "chosen": 4,
+        "initial": 27,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          500,
+          740,
+          688
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          3,
+          3,
+          3,
+          3,
+          0
+        ],
+        "chosen": 4,
+        "initial": 27,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          500,
+          740,
+          688
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          4,
+          4,
+          4,
+          4,
+          0
+        ],
+        "chosen": 4,
+        "initial": 27,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          500,
+          740,
+          688
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "inspector": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          7,
+          0,
+          0,
+          1,
+          0
+        ],
+        "chosen": 4,
+        "initial": 132,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          469,
+          709,
+          677
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          6,
+          0,
+          0,
+          1,
+          0
+        ],
+        "chosen": 4,
+        "initial": 132,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          470,
+          710,
+          677
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        "chosen": 4,
+        "initial": 132,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          472,
+          712,
+          677
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          4,
+          0,
+          0,
+          0
+        ],
+        "chosen": 3,
+        "initial": 132,
+        "last": 12,
+        "checked": 12,
+        "continued": 0,
+        "actions": [
+          474,
+          714,
+          677
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          6,
+          0,
+          0,
+          1,
+          0
+        ],
+        "chosen": 4,
+        "initial": 132,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          474,
+          714,
+          677
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          6,
+          0,
+          0,
+          0
+        ],
+        "chosen": 3,
+        "initial": 132,
+        "last": 12,
+        "checked": 12,
+        "continued": 0,
+        "actions": [
+          474,
+          714,
+          677
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "newline": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          7,
+          0
+        ],
+        "chosen": 1,
+        "initial": 103,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          7,
+          0
+        ],
+        "chosen": 1,
+        "initial": 103,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 103,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 103,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 103,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          6,
+          0
+        ],
+        "chosen": 1,
+        "initial": 103,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "signature": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          14,
+          3,
+          0
+        ],
+        "chosen": 2,
+        "initial": 242,
+        "last": 4,
+        "checked": 4,
+        "continued": 4,
+        "actions": [
+          469,
+          709,
+          636
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          14,
+          3,
+          0
+        ],
+        "chosen": 2,
+        "initial": 242,
+        "last": 13,
+        "checked": 13,
+        "continued": 13,
+        "actions": [
+          523,
+          763,
+          620
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          14,
+          4,
+          1
+        ],
+        "chosen": 2,
+        "initial": 242,
+        "last": 4,
+        "checked": 4,
+        "continued": 4,
+        "actions": [
+          469,
+          709,
+          636
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          10,
+          3,
+          0
+        ],
+        "chosen": 2,
+        "initial": 242,
+        "last": 4,
+        "checked": 4,
+        "continued": 4,
+        "actions": [
+          469,
+          709,
+          636
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          14,
+          0
+        ],
+        "chosen": 1,
+        "initial": 242,
+        "last": 13,
+        "checked": 13,
+        "continued": 13,
+        "actions": [
+          530,
+          770,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          10,
+          0
+        ],
+        "chosen": 1,
+        "initial": 242,
+        "last": 13,
+        "checked": 13,
+        "continued": 13,
+        "actions": [
+          530,
+          770,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "transaction": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          5,
+          0
+        ],
+        "chosen": 1,
+        "initial": 72,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 72,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 72,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          3,
+          0
+        ],
+        "chosen": 1,
+        "initial": 72,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 72,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 72,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "cursor": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          9,
+          0,
+          0,
+          0
+        ],
+        "chosen": 3,
+        "initial": 192,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          446,
+          686,
+          657
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        "chosen": 4,
+        "initial": 192,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          422,
+          662,
+          623
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          9,
+          3,
+          0,
+          0
+        ],
+        "chosen": 3,
+        "initial": 192,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          427,
+          667,
+          626
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          7,
+          4,
+          1,
+          0
+        ],
+        "chosen": 3,
+        "initial": 192,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          427,
+          667,
+          626
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          8,
+          4,
+          1,
+          1,
+          0
+        ],
+        "chosen": 4,
+        "initial": 192,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          422,
+          662,
+          623
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          8,
+          3,
+          1,
+          1,
+          0
+        ],
+        "chosen": 4,
+        "initial": 192,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          422,
+          662,
+          623
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "stateless": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          525,
+          765,
+          615
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          8,
+          7,
+          1
+        ],
+        "chosen": 2,
+        "initial": 139,
+        "last": 9,
+        "checked": 9,
+        "continued": 9,
+        "actions": [
+          406,
+          646,
+          550
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          11,
+          8,
+          0
+        ],
+        "chosen": 2,
+        "initial": 139,
+        "last": 9,
+        "checked": 9,
+        "continued": 9,
+        "actions": [
+          404,
+          644,
+          544
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          10,
+          8,
+          2
+        ],
+        "chosen": 2,
+        "initial": 139,
+        "last": 9,
+        "checked": 9,
+        "continued": 9,
+        "actions": [
+          406,
+          646,
+          544
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          10,
+          8,
+          1
+        ],
+        "chosen": 2,
+        "initial": 139,
+        "last": 9,
+        "checked": 9,
+        "continued": 9,
+        "actions": [
+          406,
+          646,
+          539
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          8,
+          6,
+          3
+        ],
+        "chosen": 2,
+        "initial": 139,
+        "last": 9,
+        "checked": 9,
+        "continued": 9,
+        "actions": [
+          400,
+          640,
+          531
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          7,
+          6,
+          2
+        ],
+        "chosen": 2,
+        "initial": 139,
+        "last": 9,
+        "checked": 9,
+        "continued": 9,
+        "actions": [
+          399,
+          639,
+          522
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "shorten": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          6,
+          0,
+          0
+        ],
+        "chosen": 2,
+        "initial": 131,
+        "last": 2,
+        "checked": 2,
+        "continued": 2,
+        "actions": [
+          413,
+          653,
+          568
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          6,
+          0,
+          1
+        ],
+        "chosen": 1,
+        "initial": 131,
+        "last": 2,
+        "checked": 14,
+        "continued": 2,
+        "actions": [
+          413,
+          653,
+          559
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          6,
+          0,
+          0
+        ],
+        "chosen": 2,
+        "initial": 131,
+        "last": 2,
+        "checked": 2,
+        "continued": 2,
+        "actions": [
+          395,
+          635,
+          552
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          8,
+          1,
+          0
+        ],
+        "chosen": 2,
+        "initial": 131,
+        "last": 2,
+        "checked": 2,
+        "continued": 2,
+        "actions": [
+          394,
+          634,
+          541
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          4,
+          0
+        ],
+        "chosen": 1,
+        "initial": 131,
+        "last": 14,
+        "checked": 14,
+        "continued": 14,
+        "actions": [
+          408,
+          648,
+          560
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          7,
+          1
+        ],
+        "chosen": 1,
+        "initial": 131,
+        "last": 14,
+        "checked": 14,
+        "continued": 14,
+        "actions": [
+          405,
+          645,
+          557
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          4,
+          7,
+          6
+        ],
+        "chosen": 0,
+        "initial": 19,
+        "last": 128,
+        "checked": 19,
+        "continued": 128,
+        "actions": [
+          415,
+          655,
+          541
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          5,
+          8,
+          7
+        ],
+        "chosen": 0,
+        "initial": 19,
+        "last": 128,
+        "checked": 19,
+        "continued": 128,
+        "actions": [
+          415,
+          655,
+          538
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          4,
+          6
+        ],
+        "chosen": 0,
+        "initial": 19,
+        "last": 128,
+        "checked": 19,
+        "continued": 128,
+        "actions": [
+          402,
+          642,
+          540
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          1,
+          4,
+          3
+        ],
+        "chosen": 0,
+        "initial": 19,
+        "last": 128,
+        "checked": 19,
+        "continued": 128,
+        "actions": [
+          399,
+          639,
+          526
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          2,
+          5,
+          5
+        ],
+        "chosen": 0,
+        "initial": 19,
+        "last": 128,
+        "checked": 19,
+        "continued": 128,
+        "actions": [
+          399,
+          639,
+          526
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          3,
+          5
+        ],
+        "chosen": 0,
+        "initial": 19,
+        "last": 128,
+        "checked": 19,
+        "continued": 128,
+        "actions": [
+          402,
+          642,
+          539
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "unicode_le": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          22,
+          11,
+          4
+        ],
+        "chosen": 2,
+        "initial": 332,
+        "last": 35,
+        "checked": 35,
+        "continued": 35,
+        "actions": [
+          386,
+          626,
+          499
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          17,
+          5,
+          1
+        ],
+        "chosen": 2,
+        "initial": 332,
+        "last": 35,
+        "checked": 35,
+        "continued": 35,
+        "actions": [
+          386,
+          626,
+          493
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          20,
+          11,
+          11,
+          6,
+          3
+        ],
+        "chosen": 4,
+        "initial": 332,
+        "last": 31,
+        "checked": 31,
+        "continued": 31,
+        "actions": [
+          408,
+          648,
+          511
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          20,
+          12,
+          12,
+          6,
+          1
+        ],
+        "chosen": 4,
+        "initial": 332,
+        "last": 31,
+        "checked": 31,
+        "continued": 31,
+        "actions": [
+          410,
+          650,
+          508
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          17,
+          7,
+          5,
+          1
+        ],
+        "chosen": 3,
+        "initial": 332,
+        "last": 34,
+        "checked": 34,
+        "continued": 34,
+        "actions": [
+          377,
+          617,
+          479
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          22,
+          13,
+          11,
+          1
+        ],
+        "chosen": 3,
+        "initial": 332,
+        "last": 34,
+        "checked": 34,
+        "continued": 34,
+        "actions": [
+          377,
+          617,
+          482
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "markup": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          10,
+          3,
+          0
+        ],
+        "chosen": 2,
+        "initial": 196,
+        "last": 20,
+        "checked": 20,
+        "continued": 20,
+        "actions": [
+          432,
+          672,
+          588
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          13,
+          2,
+          1
+        ],
+        "chosen": 2,
+        "initial": 196,
+        "last": 20,
+        "checked": 20,
+        "continued": 20,
+        "actions": [
+          428,
+          668,
+          579
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          9,
+          0
+        ],
+        "chosen": 1,
+        "initial": 196,
+        "last": 20,
+        "checked": 20,
+        "continued": 20,
+        "actions": [
+          429,
+          669,
+          592
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          7,
+          4,
+          0
+        ],
+        "chosen": 2,
+        "initial": 196,
+        "last": 20,
+        "checked": 20,
+        "continued": 20,
+        "actions": [
+          415,
+          655,
+          568
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          7,
+          4,
+          1
+        ],
+        "chosen": 2,
+        "initial": 196,
+        "last": 20,
+        "checked": 20,
+        "continued": 20,
+        "actions": [
+          419,
+          659,
+          585
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          7,
+          0
+        ],
+        "chosen": 1,
+        "initial": 196,
+        "last": 20,
+        "checked": 20,
+        "continued": 20,
+        "actions": [
+          425,
+          665,
+          580
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ],
+    "constant": [
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          458,
+          698,
+          609
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          458,
+          698,
+          609
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          458,
+          698,
+          609
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          458,
+          698,
+          609
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          458,
+          698,
+          609
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "selection_errors": [
+          0
+        ],
+        "chosen": 0,
+        "initial": 0,
+        "last": 0,
+        "checked": 0,
+        "continued": 0,
+        "actions": [
+          458,
+          698,
+          609
+        ],
+        "queries": [
+          96,
+          120,
+          120
+        ]
+      }
+    ]
+  },
+  "changed": 7,
+  "gains": 6,
+  "harms": 1,
+  "actions": [
+    35691,
+    54411,
+    46622
+  ],
+  "queries": [
+    7488,
+    9360,
+    9360
+  ],
+  "errors": {
+    "initial": 9510,
+    "last": 1253,
+    "checked": 611,
+    "continued": 1229
+  }
+}

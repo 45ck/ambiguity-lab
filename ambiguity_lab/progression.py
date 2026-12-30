@@ -235,3 +235,36 @@ def explore(width, read, *, budget=96, depth=8, proposals=None, proposal_limit=1
     )
     words = breadth(width, depth) if proposals is None else proposals
     return _Lab(width, read, budget, depth).run(words, proposal_limit)
+
+
+def challenge(history, read, probes):
+    """Select among completed explanations using new, independent queries.
+
+    Choose the latest version on an exact tie. This is model selection.
+    Its error count is not an estimate from a separate test population.
+    """
+    versions = history["versions"]
+    seen = {tuple(r["sequence"]) for r in history["trace"]}
+    words = [tuple(w) for w in probes]
+    require(
+        words and len(set(words)) == len(words) and not seen.intersection(words),
+        "need distinct new validation probes",
+    )
+    predictions = [[predict_sequence(v["model"], w) for v in versions] for w in words]
+    labels = []
+    for word in words:
+        y = read(word)
+        require(label(y), "the teacher must return a nonempty printable string")
+        labels.append(y)
+    misses = [sum(row[i] != y for row, y in zip(predictions, labels)) for i in range(len(versions))]
+    selected = min(range(len(misses)), key=lambda i: (misses[i], -i))
+    return {
+        "selected": selected,
+        "errors": misses,
+        "queries": len(words),
+        "actions": sum(map(len, words)),
+        "checks": [
+            {"sequence": list(w), "predictions": p, "output": y}
+            for w, p, y in zip(words, predictions, labels)
+        ],
+    }
