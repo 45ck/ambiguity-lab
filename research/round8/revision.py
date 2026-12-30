@@ -41,11 +41,21 @@ def trial(t, o, checks, reuse):
 
     given = {w: read(w) for w in starting(t.width)}
     r = evolve(
-        t.width, given.items(), [(anon(w), y) for w, y in checks], read, budget=512, reuse=reuse
+        t.width,
+        given.items(),
+        [(anon(w), y) for w, y in checks],
+        read,
+        budget=512,
+        reuse=reuse,
+        extend=False,
     )
     if r["queries"] + len(given) != len(seen):
         raise AssertionError("missing interaction charge")
-    row = {k: v for k, v in r.items() if k not in ("program", "before_revision", "trace")}
+    row = {
+        k: v
+        for k, v in r.items()
+        if k not in ("program", "context", "before_context", "before_revision", "trace")
+    }
     row["order"] = list(o)
     if o == tuple(range(t.width)) and reuse:
         row["program"] = r["program"]

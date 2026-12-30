@@ -164,7 +164,7 @@ def rewrites(width, training, read, budget, reuse):
     return record
 
 
-def evolve(width, examples, checks, read, *, budget=512, reuse=True):
+def evolve(width, examples, checks, read, *, budget=512, reuse=True, extend=True):
     """Use a shared cache and at most budget new oracle calls. Checks also drive stopping."""
     require(
         positive(budget) and budget <= 4096 and callable(read),
@@ -230,12 +230,23 @@ def evolve(width, examples, checks, read, *, budget=512, reuse=True):
         assess("revision", {"edits": r["program"]} if "program" in r else {}, r["status"])
         history[-1]["tested_programs"] = r.get("programs", 0)
         history[-1]["accepted_after_rule_prediction"] = r.get("accepted_after_rule_prediction", 0)
+    before_context = best[3]
+    context = None
+    if extend and best[0] and best[1] == "revision" and len(log) < budget:
+        from .contexts import internal_probe
+
+        proposed, context = internal_probe(
+            before_context, cache, measure, min(4, budget - len(log))
+        )
+        assess("context", {"local": proposed}, "tested" if context["trials"] else "no distinction")
     winner = best[3]
     f = compile_language(winner)
     return {
         "selected": best[1],
         "program": winner,
         "before_revision": before_revision,
+        "before_context": before_context,
+        "context": context,
         "selection_errors": best[0],
         "history": history,
         "observed_errors": sum(f(w) != y for w, y in cache.items()),
