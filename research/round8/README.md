@@ -4,7 +4,7 @@
 
 On seven fresh software tasks, using learned edits to propose new trials took **1,616 additional queries versus 3,404** when trying the unchanged input first. Both methods missed 228 of 7,168 matched predictions. Including the same short examples and selection checks, the saving fell from 52.5% to **27.8%**. On the whitespace task alone, reusing rules cost more.
 
-[Run the demo](../../docs/INVENT.md) · [96 comparisons by interface](results.csv) · [Study plan and changes](PLAN.md) · [Reproduction](#reproduce)
+[Run the demo](../../docs/INVENT.md) · [96 matched comparisons](results.csv) · [46 exhaustive results](census.csv) · [The parser experiment](#same-evidence-opposite-decisions) · [Study plan and changes](PLAN.md) · [Reproduction](#reproduce)
 
 ## A new experiment, step by step
 
@@ -32,6 +32,7 @@ We introduced the context search **after** observing 228 misses on the original 
 | Incremental emission of zero to two symbols and grouping by measured signatures | Number of states, access histories, transition structure and emitted fragments | Remove the learned memory while preserving the acquired answers |
 | Bounded search over sequences of replacements and guards | Which spans to rewrite, how to replace them, where they apply and in what order | Compare the same synthesis with and without using its interim predictions to acquire examples |
 | A way to replace a boundary condition by a local one | Context-sensitive alternatives and the shortest useful contrast within the proposed pool | Wider probes, an unchanged control and a case where the audit hurts |
+| Repeated-token reduction, splitting of fragment categories and a counter for self-calls | The repeated symbol, new category partitions, distinguishing experiments and local limits | Exhaustive parser comparisons including hidden ceilings and a limit confined to the outermost level |
 
 We supplied the interpreters and primitives. The programs they construct are serialisable data. The machine chooses specific rules, operands, compositions, queries and whether a candidate improves its checks. Human investigators introduced new search mechanisms in response to failures. The experiments demonstrate invention within a changing set of supplied primitives. We have no evidence that the learner can autonomously replace that entire set, invent sensors or establish a unique causal account.
 
@@ -125,6 +126,8 @@ The two motivating failures fell from 996 to zero errors on a new sample. With r
 | Reverse | 0 | 0 |
 | **Total** | **1,616** | **3,404** |
 
+Removing stable partition, the largest contributor, leaves 1,367 versus 1,919 extra calls at equal error. Including the supplied observations and checks for those six tasks gives 3,959 versus 4,511, a 12.2% saving.
+
 With 2,352 initial observations and 672 supplied checks in each arm, totals were 4,640 versus 6,428. Additional actions were 9,662 versus 20,171. These are measurements in this panel, with a large contribution from partitioning. They exclude the cost of creating the experimental setup and do not imply a comparable reduction in compute or elapsed time elsewhere.
 
 ### A stronger audit can make a correct model worse
@@ -137,15 +140,72 @@ The optional audit grows candidate contexts of shortening rules and uses disting
 
 **Use the new operator when independent checks support its effect and its acquisition price is acceptable.** A successful short contrast justifies distinguishing the hypotheses it tested. Before making a wider intervention automatic, test whether changing unrelated context reverses that decision. In the current implementation the wider audit is opt-in.
 
+## From an apparent perfect fit to a separating experiment
+
+[Repetition layer](lexical.json) · [Category experiment](twins.json) · [Counting grammars](expansions.json) · [46 results on unqueried words](census.csv)
+
+### What the longer tests missed
+
+Running all 26 local demos uncovered a contradiction. The JSON learner passed both longer panels yet accepted `[]1` and `1[]`, two inputs already labelled invalid. It treated the evidence that `11` is valid as permission to put whole values side by side. The long examples mostly tested nesting.
+
+The revised controller searches for a token whose adjacent copies can be reduced to one without erasing an observed distinction. It induces a grammar on the reduced examples and restores the repetition rule at prediction time. When the original grammar contradicts evidence, the controller can break a selection tie in favour of a layer that resolves **all** observed contradictions. This used no new measurements. The selected token followed the digit under all five cyclic renamings.
+
+We enumerated all 97,655 nonempty sequences through length seven over `[`, `{"v":`, `]`, `}` and `1`. Only 44 were valid. Errors fell from 419 to 39. On the previously unexamined seventh length they fell from 288 to 29. Replacing `1` with `0` left the grammar unchanged and gave 45 errors. Short runs of zero already had negative evidence.
+
+A separate optional probe asks about the shortest unknown pure repetition. One or two calls uncovered constructed number limits of three and four digits. A top-level limit fooled the probe. Applying that limit everywhere raised errors from 41 to 43 on the 97,498 inputs unqueried by any arm. The [census](census.csv) excludes all short examples and the union of probe words in each comparison. The full counts above include those words. These findings prompted the following experiment.
+
+### Same evidence, opposite decisions
+
+```sh
+python3 -m research.round8.twins
+```
+
+Two actual parsers saw different renderings of the same three tokens. They returned identical answers on every nonempty word through length three and 24 longer checks. The learner derived the same categories in both runs. It then constructed a stricter alternative by separating partial fragments while retaining equivalent whole words. Both programs fit all 63 known answers.
+
+The first disagreement was the 65th word in length and token order, `[0,2,2,1]`. The search compared predictions locally. Only this one word required a new measurement. Every shorter word had already been measured, proving minimal token length for these two alternatives at equal token cost.
+
+| Interface | Rendering | Reply | Errors if always keeping | Errors if always splitting | Errors after choosing |
+|---|---|---|---:|---:|---:|
+| JSON | `[00]` | Reject | 207 | 0 | **0** |
+| XML | `<a><x/><x/></a>` | Accept | 0 | 207 | **0** |
+| XML with a constructed two-child limit | Same XML | Accept | 150 | 57 | **150** |
+
+Each row covers all 29,483 unqueried words through length nine. Only six of those were valid for JSON, 213 for XML and 63 for the limited variant. Always keeping made false acceptances, while always splitting made false rejections. All six permutations of the alphabet preserved the decisions. The two-child control accepted the decisive word yet required a third representation.
+
+The learned rules explain why. Write `S` for a whole phrase and `L` and `R` for the two learned partial categories. The original record gives `L → 0 | L S`, `R → 1 | S R` and `S → 2 | L R`. Each additional self-call introduces another whole phrase. Expanding both sides therefore permits any number of children between `0` and `1`. Splitting the partial categories leaves `S → 2 | 0 1 | 0 S 1` after substitution. This permits at most one child. The derivation describes the learned programs on this alphabet. Neither program implements a full real-world data format.
+
+On the five-token JSON revisit the same search generated `[[]1]`. One rejection selected the split grammar on top of the repetition layer. It made zero errors over 488,124 unqueried words through length eight, of which 61 were valid. On the new eighth length alone it removed 88 errors across 390,625 inputs. The two earlier studies remain unchanged for comparison.
+
+### How a third representation emerged
+
+The [constructor](../../ambiguity_lab/expansions.py) replaces each partial category with states that count direct self-calls. A binary production combines the child counts and charges one for repeating its own partial category. A whole phrase checks the total and resets the count for its parent. The learner can therefore cap the number of siblings while still allowing deeper nesting. We supplied the counting mechanism and candidate range. The machine found the categories, the rules to count, the distinguishing input at each stage and the surviving limit. The implementation never sees an XML node.
+
+Starting at zero through four plus the original grammar, the system discards candidates contradicted by the examples. It compares the smallest and largest remaining alternatives and tests their shortest disagreement. The default search examines at most 4,096 words per step. A larger budget stops early when only one candidate remains.
+
+| Fixture | Errors with one question | Errors with up to four | Calls used in the second arm |
+|---|---:|---:|---:|
+| JSON with zero | 0 | 0 | 1 |
+| XML | 0 | 0 | 4 |
+| Two children | 416 | 0 | 2 |
+| Three children | 234 | 0 | 3 |
+| Four children | 106 | 0 | 4 |
+| Five children | 38 | 38 | 4 |
+| Two children at the root only | 318 | 98 | 2 |
+
+Each comparison covers 88,529 common unqueried inputs through length ten. The 59,049 new length-ten words alone exposed 30 false acceptances under the hidden limit of five and 69 false rejections under the root-only limit. All other rows had zero errors on this length. The two-, three- and four-child cases reuse one XML reader with artificial restrictions. Their results measure one mechanism under changed conditions.
+
+**A lone surviving candidate can still be wrong.** The four-question experiment exhausted its finite alternatives before reaching five. A separate [regression test](../../tests/test_expansions.py) recovered five under all six token orders when we included it, allowed five calls and searched all 9,840 words through length eight. The default search prefix missed the distinction under some renamings. The root-only control is different. Nested `[0,0,2,2,2,1,1]` and unnested `[0,2,2,2,1]` have different replies there. Supplying both observations eliminates every common-limit candidate. The API then returns a conflict and no program. If scope may vary, check the same behaviour inside another context before trusting a global rule.
+
 ## Reproduce
 
-Run from the repository root with the Python standard library. The command recomputes and compares all six evidence files, without updating them. The test suite also includes optional archival checks from earlier series.
+Run from the repository root with the Python standard library. The command recomputes and compares all nine evidence files, without updating them. The test suite also includes optional archival checks from earlier series.
 
 ```sh
 python3 -m research.round8.run
 python3 -m research.round8.run --study software
 python3 -m research.round8.run --emit audit
 python3 -m research.round8.table
+python3 -m research.round8.census
 python3 -m unittest discover -s tests
 ```
 

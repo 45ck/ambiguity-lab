@@ -13,9 +13,12 @@ Two explanations accept exactly the same short examples. One copies a string. Th
 ```sh
 python3 -m ambiguity_lab invent examples/unknown-language.json --predict '[0,1,0,1,2,0,1,0,1]'
 python3 -m research.round8.demo collapse_spaces
+python3 -m research.round8.twins
 ```
 
 In the second example the system tries its own rules against live software. An experiment with two spaces between letters exposes a missing rule. In another study, using learned edits to propose the next experiments took 1,616 additional queries across 28 runs. Trying the unchanged input first took 3,404 for the same final prediction score.
+
+The third example starts with two parsers that agree on all 63 known inputs. A single four-token question leads the system to keep its original grammar for XML and split categories for JSON. An artificial limit of two children defeats that decision. The [follow-up](research/round8/README.md#how-a-third-representation-emerged) shows how the learner builds and tests intermediate grammars.
 
 [Try a local evaluator](docs/INVENT.md) · [Read the full study](research/round8/README.md) · [Compare results by interface](research/round8/results.csv)
 
