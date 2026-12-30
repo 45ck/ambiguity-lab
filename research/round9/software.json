@@ -1,0 +1,544 @@
+{
+  "identifier": {
+    "search": {
+      "builder": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "first"
+          ]
+        ]
+      },
+      "effort": {
+        "columns": 500,
+        "transform_rows": 314244,
+        "programs": 3192,
+        "graphs": 1577,
+        "total_fits": 51,
+        "pruned": 1639
+      },
+      "partitions": 267,
+      "witnesses": 29,
+      "truncated": true,
+      "training_states": 6,
+      "steps_used": 1
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "tie",
+      "rows": [
+        {
+          "support": 364,
+          "before": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 3
+          },
+          "after": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 4
+          },
+          "consistent": true
+        }
+      ]
+    },
+    "accepted": 386,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      },
+      "proposed": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 5
+      }
+    }
+  },
+  "title": {
+    "search": {
+      "builder": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "length",
+            "nonzero",
+            "length",
+            "mod3"
+          ],
+          [
+            "outputs",
+            "last"
+          ]
+        ]
+      },
+      "effort": {
+        "columns": 500,
+        "transform_rows": 304668,
+        "programs": 3806,
+        "graphs": 1176,
+        "total_fits": 13,
+        "pruned": 2607
+      },
+      "partitions": 273,
+      "witnesses": 38,
+      "truncated": true,
+      "training_states": 6,
+      "steps_used": 3
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "incomplete or inconsistent",
+      "rows": [
+        {
+          "support": 364,
+          "before": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 4
+          },
+          "after": {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          "consistent": false
+        }
+      ]
+    },
+    "accepted": 0,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 4
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 4
+      },
+      "proposed": {
+        "errors": 512,
+        "unknown": 512,
+        "cases": 512,
+        "states": 0
+      }
+    }
+  },
+  "uppercase": {
+    "search": {
+      "builder": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "length",
+            "nonzero",
+            "length",
+            "mod3"
+          ],
+          [
+            "outputs",
+            "last"
+          ]
+        ]
+      },
+      "effort": {
+        "columns": 500,
+        "transform_rows": 304668,
+        "programs": 3806,
+        "graphs": 1325,
+        "total_fits": 12,
+        "pruned": 2460
+      },
+      "partitions": 273,
+      "witnesses": 39,
+      "truncated": true,
+      "training_states": 6,
+      "steps_used": 3
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "incomplete or inconsistent",
+      "rows": [
+        {
+          "support": 364,
+          "before": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 3
+          },
+          "after": {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          "consistent": false
+        }
+      ]
+    },
+    "accepted": 1,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      },
+      "proposed": {
+        "errors": 512,
+        "unknown": 512,
+        "cases": 512,
+        "states": 0
+      }
+    }
+  },
+  "numeric": {
+    "search": {
+      "builder": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "length",
+            "nonzero",
+            "length",
+            "mod3"
+          ],
+          [
+            "outputs",
+            "last"
+          ]
+        ]
+      },
+      "effort": {
+        "columns": 500,
+        "transform_rows": 304668,
+        "programs": 3806,
+        "graphs": 1325,
+        "total_fits": 12,
+        "pruned": 2460
+      },
+      "partitions": 273,
+      "witnesses": 39,
+      "truncated": true,
+      "training_states": 6,
+      "steps_used": 3
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "tie",
+      "rows": [
+        {
+          "support": 364,
+          "before": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 3
+          },
+          "after": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 3
+          },
+          "consistent": true
+        }
+      ]
+    },
+    "accepted": 0,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      },
+      "proposed": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 3
+      }
+    }
+  },
+  "integer": {
+    "search": {
+      "builder": null,
+      "effort": {
+        "columns": 500,
+        "transform_rows": 303786,
+        "programs": 3852,
+        "graphs": 1105,
+        "total_fits": 0,
+        "pruned": 2711
+      },
+      "partitions": 273,
+      "witnesses": 36,
+      "truncated": true,
+      "training_states": null,
+      "steps_used": null
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "no proposal",
+      "rows": []
+    },
+    "accepted": 0,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 4
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 4
+      }
+    }
+  },
+  "csv": {
+    "search": {
+      "builder": null,
+      "effort": {
+        "columns": 500,
+        "transform_rows": 299376,
+        "programs": 3901,
+        "graphs": 1053,
+        "total_fits": 0,
+        "pruned": 2817
+      },
+      "partitions": 274,
+      "witnesses": 31,
+      "truncated": true,
+      "training_states": null,
+      "steps_used": null
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "no proposal",
+      "rows": []
+    },
+    "accepted": 149,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 5
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 5
+      }
+    }
+  },
+  "shell_words": {
+    "search": {
+      "builder": {
+        "method": "partition",
+        "paths": [
+          [
+            "outputs",
+            "last"
+          ]
+        ]
+      },
+      "effort": {
+        "columns": 500,
+        "transform_rows": 301014,
+        "programs": 3386,
+        "graphs": 870,
+        "total_fits": 45,
+        "pruned": 2518
+      },
+      "partitions": 269,
+      "witnesses": 47,
+      "truncated": true,
+      "training_states": 4,
+      "steps_used": 1
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "tie",
+      "rows": [
+        {
+          "support": 364,
+          "before": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 2
+          },
+          "after": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 2
+          },
+          "consistent": true
+        }
+      ]
+    },
+    "accepted": 260,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 2
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 2
+      },
+      "proposed": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 2
+      }
+    }
+  },
+  "json": {
+    "search": {
+      "builder": {
+        "method": "partition",
+        "paths": [
+          [
+            "input",
+            "length",
+            "nonzero",
+            "length",
+            "mod3"
+          ],
+          [
+            "outputs",
+            "last"
+          ]
+        ]
+      },
+      "effort": {
+        "columns": 500,
+        "transform_rows": 304668,
+        "programs": 3806,
+        "graphs": 1325,
+        "total_fits": 12,
+        "pruned": 2460
+      },
+      "partitions": 273,
+      "witnesses": 39,
+      "truncated": true,
+      "training_states": 6,
+      "steps_used": 3
+    },
+    "decision": {
+      "active": {
+        "method": "greedy"
+      },
+      "previous": null,
+      "status": "incomplete or inconsistent",
+      "rows": [
+        {
+          "support": 364,
+          "before": {
+            "errors": 0,
+            "unknown": 0,
+            "cases": 128,
+            "states": 8
+          },
+          "after": {
+            "errors": 128,
+            "unknown": 128,
+            "cases": 128,
+            "states": 0
+          },
+          "consistent": false
+        }
+      ]
+    },
+    "accepted": 0,
+    "scores": {
+      "greedy": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 8
+      },
+      "retained": {
+        "errors": 0,
+        "unknown": 0,
+        "cases": 512,
+        "states": 8
+      },
+      "proposed": {
+        "errors": 512,
+        "unknown": 512,
+        "cases": 512,
+        "states": 0
+      }
+    }
+  }
+}
