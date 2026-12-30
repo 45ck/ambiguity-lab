@@ -1,0 +1,16 @@
+# Inventing a language and its experiments
+
+[Series 7](../round7/README.md) learned tests inside a fixed finite-state representation. Our question is whether a learner can construct reusable executable syntax and operations from small observations, then decide whether using them is worth the cost.
+
+## Claims and ways to lose
+
+1. Supply anonymous token indices, a binary response to each reset trial, a small initial sample, computation limits and general induction machinery. Withhold task names, meanings of tokens and the evaluator implementation from the learner. Infer categories, productions, dependencies between slots and their direction. Keep the resulting programs inspectable and runnable on new words.
+2. Test whether recursion and simultaneous updates do more than rename examples. Compare exact lookup, a regular predictor, the previous active learner, expansion to observed depth only, the induced grammar, and the new coupled representation. Find an explicit pair a simpler representation collapses. Test extrapolation and variable renaming. Any claim about a restricted language needs a stated bound or an argument independent of the benchmark.
+3. Invent transformations of earlier queries. A program can reuse a learned constituent in a new context or change several parts of a word at once. Test programs on new inputs. Compare with breadth, fixed edits, prior procedures, a broken binding control and ablations. Count each distinct request, primitive actions, independent selection labels and time spent on discovery separately. Compare at shared resource limits.
+4. Separate acquisition, selection and final testing. Selection may reject both inventions. Preserve per-task score changes, ties, errors and regressions. Include a simpler regular case and a rule whose first exception is outside discovery. Never expose final outcomes to induction or selection. Keep failed experiments. A useful task-specific procedure is different from a universally better discovery method.
+
+## Evaluation sequence
+
+Develop on constructed repetition, nesting, mirror, copying and finite controls. Freeze the learner and evaluation design in Git before scoring the real panel. Include distinct larger alphabets, several action permutations, unseen compositions and longer words. Independently implemented library behaviours will include data formats, structural parsing and text transformations. All inputs will be local synthetic values. No network requests, user data or external effect belongs in a teacher. Read-only observations of software support claims about those interfaces only.
+
+Use a separate labelled panel of short new examples to select between the models. In a second comparison, price selecting among acquisition strategies by charging for all tried branches. Use disjoint longer sequences for final evaluation. Score positive and negative trials separately, including near misses. Repeated alphabets and words for a task do not constitute independent systems. Preserve the boundary between investigator-designed mechanisms and the actual discovered rules. A human extension after seeing the final scores needs a new test panel.
