@@ -8,6 +8,7 @@ from .invention import apply_operator, design_language, experiment
 from .languages import compile_language, induce
 from .observe import Decision, follow
 from .progression import challenge, explore, predict_sequence, separating_tests
+from .revision import evolve
 
 __all__ = [
     "Decision",
@@ -22,6 +23,7 @@ __all__ = [
     "design",
     "design_language",
     "discover",
+    "evolve",
     "experiment",
     "explore",
     "fit",
