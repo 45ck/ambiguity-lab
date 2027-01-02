@@ -214,4 +214,49 @@ An optional Node.js test checks the offline explorer against Python. All other t
 
 Ambiguity Lab is an exact reference tool for small, explicit cases. People supply the decision problem and either a model, a bounded space of programs or labelled training examples. An omitted reading, mistaken label or noisy answer can overturn the conclusion. The program cannot infer arbitrary intent from free text, confer authority or execute actions. The offline solver examples are synthetic. The second series separately analyses archived judgements. The research programme distinguishes computed results from hypotheses for future studies.
 
+## Theories and assumptions
+
+Full entries, with scope, evidence and what would refute each, are in [THEORIES.md](THEORIES.md).
+
+- T-01: Shared-acceptable-action stop rule for error-free action by a decision maker whose observations leave several cases indistinguishable
+- T-02: Expected-gain-over-price condition for buying one more observation before choosing an action, for an expected-cost decision maker
+- T-03: Question-count advantage of answer-dependent ordering over the best fixed order that may skip irrelevant questions, for binary decisions on fair independent bits at equal price
+- T-04: Failure of one-observation-at-a-time selection when observations are informative only in combination
+- T-05: Loss of the advantage of exact multi-step observation planning when the fitted probabilities are applied to new people or collections
+- T-06: Higher disagreement among further readers on language items where a small first panel of readers already disagreed
+- T-07: Gain in later reader agreement from showing an explicit interpretation only on items where a three-reader pilot split, compared with random rewriting at the same rate
+- T-08: Prevention of more consequential mistakes than are introduced by asking one question chosen by expected loss reduction, for people or agents at equal asking rate, on fresh tasks
+- T-09: Reduction of consequential misunderstandings without extra delay or refusal from an agent instruction to state the wanted result, find the smallest distinguishing example, check evidence and only then ask
+- T-10: Fewer user questions and lower total cost from conditional answers than from clarification, for requests where a table of answers is acceptable and cheap
+- T-11: Higher tool-task success at the price of more steps for tool agents allowed to ask about missing, wrong or unclear instructions
+- T-12: False settlement of a decision by agreeing observers when the true case is missing from the candidate list or the observers' records are wrongly joined
+- T-13: Impossibility of detecting an unlisted explanation that agrees with a listed one at every observation the investigator is able to make, and detectability of specified alternatives by a deliberate audit
+- T-14: Failure of passively observed correlations alone to determine which of two variables causes the other
+- T-15: Underdetermination of a whole-grid path property by the counts of all its two-by-two patches once patch positions are discarded
+- T-16: No added independent evidence from polling a sensor faster than its source updates or from repeating a reading whose error persists
+- T-17: Possible loss of classification accuracy from adding a second physical sensor to a fitted classifier on held-out people
+- T-18: Inability of majority pooling to let one better-informed late voter change a group answer when earlier votes are not tied
+- T-19: Strong dependence of a small language model's chosen interpretation on the order in which answer options are listed
+- T-20: Perfect scores on true or false ambiguity probes obtainable from the question template alone when each template has a fixed gold answer
+- T-21: Dependence of the smallest error-free one-word vocabulary size on how much side information the listener already has, and loss of a learned code when listener views change
+- T-22: Missed interaction errors by boundary examples chosen only to catch previously known defects in a handed-over rule
+- T-23: Frequent disagreement between relevance, surprise and engagement leaders among candidate stories for the same prompt
+- T-24: Lower worst-case regret across uncertain case frequencies from minimax-regret observation plans, paid for with higher cost under the nominal frequencies
+- T-25: Saving from generated combined-reading questions only when a combined reading is priced below acquiring its parts
+- T-26: Discovery of hidden history differences from counterexamples by a learner that can reset a deterministic system and try chosen action sequences
+- T-27: Fewer queries to reach the same prediction accuracy from proposing trials with learned rules or a reused diagnostic experiment, excluding the cost of finding them
+- T-28: Extension of the set of predictable functions by learned growing-memory or synchronised-field operations beyond every fixed finite composition of the starting operations
+- T-29: Transfer of learned model-building procedures to longer inputs and wider alphabets where a greedy state-merging builder fails, within deliberately related task families
+- T-30: Survival of errors past any finite set of checks when system behaviour changes under a condition that no check exercises
+- T-31: Higher later search cost from skipping procedure search on already solved tasks when later related tasks need the skipped building blocks
+- T-32: No reliable gain from further rounds of a learner improving its own search order beyond the first adopted improvement, on fresh composed tasks
+- A-01: Closed candidate set assumption that the true case is among the listed interpretations or worlds
+- A-02: Supplied acceptable-action sets and losses are correct and complete for each listed case
+- A-03: Deterministic truthful stable answers assumption for the zero-error solver, with questions that do not change the thing being asked about
+- A-04: Assigned prices, case weights and error costs stand in for the real costs and frequencies in every cost comparison
+- A-05: Conditional independence of separate observation errors given the true case
+- A-06: Archived crowd votes and archived records can stand in for new readers answering the same items
+- A-07: Small authored and generated cases are informative enough to suggest which policies are worth testing on real tasks
+- A-08: The system under study behaves as a deterministic resettable process representable by a bounded state machine or program within the supplied operations
+
 Released under the [MIT License](LICENSE).
